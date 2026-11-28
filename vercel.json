@@ -3,7 +3,6 @@
   "framework": null,
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
-  "trailingSlash": true,
   "functions": {
     "api/diagnostico.js": {
       "includeFiles": "public/diagnostico-do-gargalo.pdf"
@@ -24,6 +23,21 @@
       "source": "/blog/quanto-custa-implementar-ia-pequena-empresa/",
       "destination": "/quanto-custa/",
       "statusCode": 301
+    },
+    {
+      "source": "/:pagina(agencia-de-ia-ribeirao-preto|agencia-de-marketing-bebedouro|agendar|agentes-de-ia|automacao-whatsapp|blog|diagnostico|diagnostico-ia-empresa|feed-hub|ia-para-pequenas-empresas|quanto-custa)",
+      "destination": "/:pagina/",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog/:post([a-z0-9-]+)",
+      "destination": "/blog/:post/",
+      "statusCode": 308
+    },
+    {
+      "source": "/cases/:caso([a-z0-9-]+)",
+      "destination": "/cases/:caso/",
+      "statusCode": 308
     }
   ]
 }
