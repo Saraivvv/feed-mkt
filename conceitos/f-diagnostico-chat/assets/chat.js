@@ -302,14 +302,14 @@ function renderContato(fim) {
     <p id="erro" class="erro" role="alert"></p><button class="primario" type="submit">Pedir PDF e análise do meu caso ↗</button>
     <p class="aviso">Sem custo para receber o material.</p>
     <a class="secundario" id="whatsapp-link" href="${linkWhatsApp()}" target="_blank" rel="noopener noreferrer">Levar meu resultado para o WhatsApp ↗</a>
-    <p class="aviso">Abre uma mensagem pronta. Você decide quando enviar. A equipe atende de segunda a sexta, das 8h às 20h.</p>
+    <p class="aviso">Abre uma mensagem pronta. Você decide quando enviar. A equipe atende de segunda a sexta, das 9h às 17h.</p>
   </form>`;
   fim.append(el);
 }
 function confirmar({pdfSent}) {
   const form=$('#contato');form.querySelectorAll('input,button').forEach(el=>el.disabled=true);
   const el=document.createElement('article');el.className='mensagem';el.id='confirmacao';
-  el.innerHTML=`${autor()}<div class="confirmacao"><p class="eyebrow">Pedido recebido</p><h2>${escapar(contato.nome.split(/\s+/)[0])}, a equipe recebeu seu diagnóstico.</h2><p>Seus dados e suas respostas chegaram à Feed para o Guilherme olhar seu caso.</p><p>${pdfSent?'O material complementar em PDF foi enviado para <strong>'+escapar(contato.email)+'</strong>. Confira também a caixa de spam.':'O envio do PDF por e-mail não foi concluído. Seu pedido já está com a equipe; você pode baixar o material aqui.'}</p><div class="acoes"><a class="primario" href="assets/diagnostico-do-gargalo.pdf" download>Baixar o PDF completo ↓</a><a class="secundario" href="${linkWhatsApp()}" target="_blank" rel="noopener noreferrer">Conversar no WhatsApp ↗</a></div><p class="aviso">A equipe atende de segunda a sexta, das 8h às 20h. Nenhuma conversa foi agendada.</p></div>`;
+  el.innerHTML=`${autor()}<div class="confirmacao"><p class="eyebrow">Pedido recebido</p><h2>${escapar(contato.nome.split(/\s+/)[0])}, a equipe recebeu seu diagnóstico.</h2><p>Seus dados e suas respostas chegaram à Feed para o Guilherme olhar seu caso.</p><p>${pdfSent?'O material complementar em PDF foi enviado para <strong>'+escapar(contato.email)+'</strong>. Confira também a caixa de spam.':'O envio do PDF por e-mail não foi concluído. Seu pedido já está com a equipe; você pode baixar o material aqui.'}</p><div class="acoes"><a class="primario" href="assets/diagnostico-do-gargalo.pdf" download>Baixar o PDF completo ↓</a><a class="secundario" href="${linkWhatsApp()}" target="_blank" rel="noopener noreferrer">Conversar no WhatsApp ↗</a></div><p class="aviso">A equipe atende de segunda a sexta, das 9h às 17h. Nenhuma conversa foi agendada.</p></div>`;
   fecharContato();
   $('#fim').append(el);el.scrollIntoView({block:'start'});anunciar('A equipe recebeu seu diagnóstico. '+(pdfSent?'O PDF foi enviado por e-mail.':'O PDF está disponível para baixar.'));
   el.insertAdjacentHTML('beforeend','<button class="texto-botao" data-ir="diagnostico">Voltar ao diagnóstico ↑</button>');

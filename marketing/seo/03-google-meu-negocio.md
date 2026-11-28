@@ -12,7 +12,7 @@
 - **E-mail:** emailmkt@agenciafeed.com
 - **Endereço:** preencher com o endereço fiscal. Se atendem só remoto/visita, configurar como "empresa de serviço em domicílio" (sem endereço público) e definir área de atendimento
 - **Área de atendimento:** Bebedouro, Ribeirão Preto, Barretos, Jaboticabal, Sertãozinho, Monte Azul Paulista, Viradouro, Taquaritinga e região (até 20 cidades)
-- **Horário:** segunda a sexta, 9h às 18h (ajustar ao real)
+- **Horário:** segunda a sexta, 9h às 17h (validado pelo Guilherme em 28/11/2026)
 
 ## Descrição (máx. 750 caracteres)
 

@@ -19,7 +19,7 @@ O resultado visual não é enviado como autoridade: o servidor valida e recalcul
 
 Durante o POST, o formulário e a edição das respostas ficam bloqueados, com estado de envio. Falha de rede, timeout ou erro de API mantém os dados e permite repetir com a mesma chave. A confirmação exige `leadSaved === true`; o texto de PDF enviado exige `pdfSent === true`. Se só o PDF falhar, o pedido continua confirmado e o material permanece disponível para download, sem pedir novo envio.
 
-O PDF é material complementar, não um relatório personalizado das notas. A política usa `/privacidade.html`. O link do WhatsApp apenas prepara uma mensagem: a pessoa decide enviá-la. A equipe atende de segunda a sexta, das 8h às 20h, sem promessa de prazo de análise nem agendamento automático.
+O PDF é material complementar, não um relatório personalizado das notas. A política usa `/privacidade.html`. O link do WhatsApp apenas prepara uma mensagem: a pessoa decide enviá-la. A equipe atende de segunda a sexta, das 9h às 17h (validado pelo Guilherme em 28/11/2026; antes constava 8h às 20h), sem promessa de prazo de análise nem agendamento automático.
 
 ## Verificação
 

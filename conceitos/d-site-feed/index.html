@@ -60,8 +60,8 @@
     "hoursAvailable": {
       "@type": "OpeningHoursSpecification",
       "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-      "opens": "08:00",
-      "closes": "20:00"
+      "opens": "09:00",
+      "closes": "17:00"
     }
   },
   "identifier": {
@@ -99,7 +99,7 @@
     "@type": "OfferCatalog",
     "name": "Serviços da Feed",
     "itemListElement": [
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Diagnóstico do Gargalo (gratuito)", "url": "https://agenciafeed.com/diagnostico" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Diagnóstico do Gargalo (gratuito)", "url": "https://agenciafeed.com/diagnostico/" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Automação de atendimento no WhatsApp", "url": "https://agenciafeed.com/automacao-whatsapp/" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Agentes de IA para empresas (adicional opcional)", "url": "https://agenciafeed.com/agentes-de-ia/" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Funil de vendas e CRM com proposta em PDF", "url": "https://agenciafeed.com/#funil" } },
@@ -126,7 +126,7 @@
   "operatingSystem": "Android, iOS",
   "applicationCategory": "BusinessApplication",
   "url": "https://play.google.com/store/apps/details?id=com.agenciafeed.hub",
-  "installUrl": "https://play.google.com/store/apps/details?id=com.agenciafeed.hub",
+  "installUrl": ["https://play.google.com/store/apps/details?id=com.agenciafeed.hub", "https://apps.apple.com/br/app/feed-hub/id6836615831"],
   "datePublished": "2026-11-09",
   "inLanguage": "pt-BR",
   "publisher": { "@id": "https://agenciafeed.com/#organization" }
@@ -209,7 +209,7 @@
       "name": "E se der problema, quem me atende?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Quando o projeto tem manutenção, a Feed acompanha depois da entrega. A operação e a parte técnica ficam com o Guilherme, e o administrativo com a Roseane. A equipe da Feed atende de segunda a sexta, das 8h às 20h, pelo WhatsApp e pelo telefone (16) 99294-8473. O Agente que atende os seus clientes funciona 24 horas."
+        "text": "Quando o projeto tem manutenção, a Feed acompanha depois da entrega. A operação e a parte técnica ficam com o Guilherme, e o administrativo com a Roseane. A equipe da Feed atende de segunda a sexta, das 9h às 17h, pelo WhatsApp e pelo telefone (16) 99294-8473. O Agente que atende os seus clientes funciona 24 horas."
       }
     },
     {
@@ -225,7 +225,7 @@
       "name": "O que é o diagnóstico gratuito?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Você conversa com o Tuiê, responde oito perguntas e vê onde sua operação pede atenção, antes de deixar qualquer contato. Se quiser, recebe também o PDF complementar por e-mail. Depois, se fizer sentido, você conversa com o Guilherme sobre o seu caso. Não custa nada. Comece em <a href=\"https://agenciafeed.com/diagnostico\">agenciafeed.com/diagnostico</a>."
+        "text": "Você conversa com o Tuiê, responde oito perguntas e vê onde sua operação pede atenção, antes de deixar qualquer contato. Se quiser, recebe também o PDF complementar por e-mail. Depois, se fizer sentido, você conversa com o Guilherme sobre o seu caso. Não custa nada. Comece em <a href=\"https://agenciafeed.com/diagnostico/\">agenciafeed.com/diagnostico</a>."
       }
     }
   ]
@@ -1205,7 +1205,7 @@ html:not(.js) .d-indice{display:none}
     </div>
   </div>
   <div class="heroi-cena" data-nosnippet>
-    <div class="hf"><script>if(window.WebGL2RenderingContext&&location.protocol!=='file:')document.documentElement.classList.add('f3d')</script><div class="fone" data-pega><div class="tela"><img src="assets/tela-atendimento.webp" alt="Feed Hub no celular, com dados de demonstração: a cliente pergunta no WhatsApp e o Agente responde"><span class="reflexo"></span></div><img class="moldura" src="assets/fone.webp" alt=""></div></div>
+    <div class="hf"><script>if(window.WebGL2RenderingContext&&location.protocol!=='file:')document.documentElement.classList.add('f3d')</script><div class="fone" data-pega><div class="tela"><img src="assets/tela-atendimento.webp" width="1080" height="2430" alt="Feed Hub no celular, com dados de demonstração: a cliente pergunta no WhatsApp e o Agente responde"><span class="reflexo"></span></div><img class="moldura" src="assets/fone.webp" width="760" height="1638" alt=""></div></div>
     <div class="avisos">
       <a class="aviso ev2" href="#agente" style="--d:.55s"><svg aria-hidden="true"><use href="#i-wa" color="#25D366"/></svg><span><small>Agente respondeu</small><b>na hora, 22:47</b></span></a>
       <a class="aviso ev1" href="#trafego" style="--d:.75s"><svg aria-hidden="true"><use href="#i-ig"/></svg><span><small>Anúncio no ar</small><b>Meta e Google</b></span></a>
@@ -1269,8 +1269,6 @@ html:not(.js) .d-indice{display:none}
       </div>
       <div class="livro-pe">
         <p class="livro-leg" aria-live="polite"><span><b>Toque numa peça.</b> Cada uma mostra o que entra no manual.</span></p>
-        <!-- NA SUBIDA: este link vira /portfolio/lume-de-papel/ (a página do projeto no site, sem target). Até lá abre o manual completo publicado. -->
-        <a class="btn btn-linha" href="https://claude.ai/artifact/TohhykXmc93XcMPVqjTRSk" target="_blank" rel="noopener">Ver o projeto completo<svg aria-hidden="true"><use href="#i-seta"/></svg></a>
       </div>
     </div>
   </div>
@@ -1300,7 +1298,7 @@ html:not(.js) .d-indice{display:none}
             <p class="post-leg"><b>lumedepapel</b> Capa azul ou verde. Você escolhe, a gente embrulha.</p>
           </div>
         </div></div>
-        <img class="moldura" src="assets/fone.webp" alt="">
+        <img class="moldura" src="assets/fone.webp" width="760" height="1638" alt="">
       </div></div>
       <div class="g-card" data-m="1,.5" aria-label="Demonstração: resultado patrocinado da Lume de Papel no Google">
         <p class="g-busca"><svg aria-hidden="true"><use href="#i-g"/></svg>cadernos para presente</p>
@@ -1436,10 +1434,10 @@ html:not(.js) .d-indice{display:none}
             </div>
             <div class="chat-campo">Responder a Lia...<i></i></div>
           </div>
-          <img data-em="2" src="assets/tela-funil.webp" alt="Tela do Funil no Feed Hub, com dados de demonstração: Lia Ventora na etapa Novo contato, com o próximo passo" loading="lazy">
+          <img data-em="2" src="assets/tela-funil.webp" width="1080" height="2430" alt="Tela do Funil no Feed Hub, com dados de demonstração: Lia Ventora na etapa Novo contato, com o próximo passo" loading="lazy">
           <span class="reflexo"></span>
         </div>
-        <img class="moldura" src="assets/fone.webp" alt="">
+        <img class="moldura" src="assets/fone.webp" width="760" height="1638" alt="">
       </div>
       <div class="pdf" aria-label="Proposta de exemplo em PDF">
         <p class="pdf-topo"><svg viewBox="0 0 609 104" role="img" aria-label="Lume de Papel"><use href="#lume-logo"/></svg></p>
@@ -1528,9 +1526,9 @@ html:not(.js) .d-indice{display:none}
     <p class="sub" data-rv>O Feed Hub é o app onde a sua equipe atende, vende e aprova tudo o que a Feed instala. Está no Google Play desde 09/11/2026.</p>
   </div>
   <div class="leque" data-m="1,.2" data-sy data-nosnippet>
-    <div class="lq" data-pos="e" data-leg="Aprovar|Aprove seus posts pelo celular."><div class="fone"><div class="tela"><img src="assets/tela-aprovar.webp" alt="Tela Aprovar do Feed Hub, com dados de demonstração" loading="lazy"></div><img class="moldura" src="assets/fone.webp" alt=""></div></div>
-    <div class="lq" data-pos="d" data-leg="Funil|Cada oportunidade no seu lugar."><div class="fone"><div class="tela"><img src="assets/tela-funil.webp" alt="Tela Funil do Feed Hub, com dados de demonstração" loading="lazy"></div><img class="moldura" src="assets/fone.webp" alt=""></div></div>
-    <div class="lq" data-pos="c" data-leg="Início|Veja primeiro o que precisa de você."><div class="fone"><div class="tela"><img src="assets/tela-inicio.webp" alt="Tela de Início do Feed Hub, com dados de demonstração" loading="lazy"><span class="reflexo"></span></div><img class="moldura" src="assets/fone.webp" alt=""></div></div>
+    <div class="lq" data-pos="e" data-leg="Aprovar|Aprove seus posts pelo celular."><div class="fone"><div class="tela"><img src="assets/tela-aprovar.webp" width="1080" height="2430" alt="Tela Aprovar do Feed Hub, com dados de demonstração" loading="lazy"></div><img class="moldura" src="assets/fone.webp" width="760" height="1638" alt=""></div></div>
+    <div class="lq" data-pos="d" data-leg="Funil|Cada oportunidade no seu lugar."><div class="fone"><div class="tela"><img src="assets/tela-funil.webp" width="1080" height="2430" alt="Tela Funil do Feed Hub, com dados de demonstração" loading="lazy"></div><img class="moldura" src="assets/fone.webp" width="760" height="1638" alt=""></div></div>
+    <div class="lq" data-pos="c" data-leg="Início|Veja primeiro o que precisa de você."><div class="fone"><div class="tela"><img src="assets/tela-inicio.webp" width="1080" height="2430" alt="Tela de Início do Feed Hub, com dados de demonstração" loading="lazy"><span class="reflexo"></span></div><img class="moldura" src="assets/fone.webp" width="760" height="1638" alt=""></div></div>
   </div>
   <div class="wrap">
     <p class="leque-leg" aria-live="polite"><small>Início</small>Veja primeiro o que precisa de você.</p>
@@ -1542,7 +1540,7 @@ html:not(.js) .d-indice{display:none}
         <p data-rv><span class="so-largo">Chegou cliente, tem post para aprovar ou um contato esfriou: o aviso chega na hora. </span>Abra um aviso e veja de onde ele vem.</p>
       </div>
       <div class="avisa-cena">
-        <div class="bf"><div class="fone" data-pega><div class="tela"><img src="assets/tela-bloqueio.webp" alt="Tela de bloqueio do celular, onde chegam os avisos do Feed Hub" loading="lazy"><span class="reflexo"></span></div><img class="moldura" src="assets/fone.webp" alt=""></div></div>
+        <div class="bf"><div class="fone" data-pega><div class="tela"><img src="assets/tela-bloqueio.webp" width="1080" height="2430" alt="Tela de bloqueio do celular, onde chegam os avisos do Feed Hub" loading="lazy"><span class="reflexo"></span></div><img class="moldura" src="assets/fone.webp" width="760" height="1638" alt=""></div></div>
         <ul class="notifs" aria-label="Avisos do Feed Hub, com dados de demonstração" data-nosnippet>
           <li><a class="notif" href="#agente"><img src="assets/icone.webp" alt="" width="40" height="40" loading="lazy"><span><span class="n-app"><span>Feed Hub · Atendimento</span><span>agora<svg aria-hidden="true"><use href="#i-seta"/></svg></span></span><b class="n-tit">Lia Ventora</b><span class="n-txt">O Agente deixou o resumo pronto: 2 cadernos azuis para sexta.</span></span></a></li>
           <li><a class="notif" href="#redes"><img src="assets/icone.webp" alt="" width="40" height="40" loading="lazy"><span><span class="n-app"><span>Feed Hub · Instagram</span><span>agora<svg aria-hidden="true"><use href="#i-seta"/></svg></span></span><b class="n-tit">1 peça aguarda sua aprovação</b><span class="n-txt">Aprovou, a Feed publica. Leva menos de um minuto.</span></span></a></li>
@@ -1639,7 +1637,7 @@ html:not(.js) .d-indice{display:none}
       <details><summary>Quanto custa contratar a Feed?<i aria-hidden="true"></i></summary><p>Depende do que a sua operação precisa, por isso cada proposta é feita sob medida. Os planos mensais começam em R$ 997 por mês. O valor exato sai depois do Diagnóstico do Gargalo, que é grátis, numa proposta com escopo, prazo e valor do seu caso.</p></details>
       <details><summary>Já contratei agência e não deu certo. O que muda com a Feed?<i aria-hidden="true"></i></summary><p>A Feed começa pelo Diagnóstico do Gargalo, encontra onde a sua operação trava e instala o que resolve, rodando na sua rotina. Monta, conecta e treina quem vai usar. Antes de fechar com qualquer fornecedor, vale ler <a href="https://agenciafeed.com/blog/como-escolher-fornecedor-ia/">como escolher fornecedor de IA</a>.</p></details>
       <details><summary>Minha empresa é pequena demais para isso?<i aria-hidden="true"></i></summary><p>Não. A Feed trabalha com pequenas e médias empresas. A solução parte do que a sua operação precisa e pode ser um serviço pontual. Veja como funciona a <a href="https://agenciafeed.com/ia-para-pequenas-empresas/">IA para pequenas empresas</a>.</p></details>
-      <details><summary>E se der problema, quem me atende?<i aria-hidden="true"></i></summary><p>Quando o projeto tem manutenção, a Feed acompanha depois da entrega. A operação e a parte técnica ficam com o Guilherme, e o administrativo com a Roseane. A equipe da Feed atende de segunda a sexta, das 8h às 20h, pelo WhatsApp e pelo telefone (16) 99294-8473. O Agente que atende os seus clientes funciona 24 horas.</p></details>
+      <details><summary>E se der problema, quem me atende?<i aria-hidden="true"></i></summary><p>Quando o projeto tem manutenção, a Feed acompanha depois da entrega. A operação e a parte técnica ficam com o Guilherme, e o administrativo com a Roseane. A equipe da Feed atende de segunda a sexta, das 9h às 17h, pelo WhatsApp e pelo telefone (16) 99294-8473. O Agente que atende os seus clientes funciona 24 horas.</p></details>
       <details><summary>A Feed atende só a região de Ribeirão Preto?<i aria-hidden="true"></i></summary><p>A base é Ribeirão Preto e região, no interior de SP, com atendimento presencial quando faz sentido. Fora da região, o atendimento é remoto, em qualquer lugar do Brasil.</p></details>
       <details><summary>O que é o diagnóstico gratuito?<i aria-hidden="true"></i></summary><p>Você conversa com o Tuiê, responde oito perguntas e vê onde sua operação pede atenção, antes de deixar qualquer contato. Se quiser, recebe também o PDF complementar por e-mail. Depois, se fizer sentido, você conversa com o Guilherme sobre o seu caso. Não custa nada. Comece em <a href="https://agenciafeed.com/diagnostico/">agenciafeed.com/diagnostico</a>.</p></details>
     </div>
@@ -1686,7 +1684,7 @@ html:not(.js) .d-indice{display:none}
       <img class="logo" src="assets/logo-branca.png" alt="Feed" width="112" height="37" loading="lazy">
       <p style="margin-top:18px">Feed Marketing e Comunicação • CNPJ 53.877.987/0001-93</p>
       <address>Ribeirão Preto e região, interior de São Paulo. Atendimento remoto em todo o Brasil.</address>
-      <p>Atendimento de segunda a sexta, das 8h às 20h.</p>
+      <p>Atendimento de segunda a sexta, das 9h às 17h.</p>
       <nav class="rodape-links" aria-label="Contato e links do rodapé"><a href="tel:+5516992948473">(16) 99294-8473</a><a href="https://wa.me/5516992948473" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:emailmkt@agenciafeed.com">emailmkt@agenciafeed.com</a><a href="https://agenciafeed.com/blog/">Blog</a><a href="https://agenciafeed.com/privacidade.html">Política de Privacidade</a></nav>
       <small>© 2026 FEED MKT. Todos os direitos reservados.</small>
     </div>

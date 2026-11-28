@@ -7,7 +7,7 @@ O perfil não é uma ficha de cadastro, é uma vitrine que o Google usa para dec
 ## 1. Completar agora, uma vez só
 
 - **Descrição, serviços e categorias secundárias:** textos prontos na página de setup.
-- **Horário:** confirmar se 09:00 às 17:00 é o real. Horário errado gera reclamação.
+- **Horário:** segunda a sexta, 09:00 às 17:00 (validado pelo Guilherme em 28/11/2026). Horário errado gera reclamação.
 - **Atributos:** atendimento online, orçamento gratuito, empresa liderada pelos proprietários.
 - **Fotos:** logo, capa e pelo menos cinco imagens. Vale tela do sistema em uso, bastidor de trabalho, reunião, material impresso. Foto genérica de banco de imagem o Google reconhece e ignora.
 - **Link do site:** já está apontando para a home. Vale trocar depois para uma página com o parâmetro de origem, se um dia formos medir.
