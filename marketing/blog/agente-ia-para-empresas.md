@@ -104,7 +104,7 @@ Escolha uma métrica principal e acompanhe quatro ou cinco de apoio:
 - taxa de passagem para atendente;
 - respostas erradas reportadas pelo time.
 
-A última é a mais esquecida e a mais importante. Agente que erra preço ou promete o que a empresa não faz gera problema comercial. Por isso todo projeto precisa de revisão periódica, assunto de [manutenção de agente de IA](/blog/manutencao-agente-ia/).
+A última é a mais esquecida e a mais importante. Agente que erra preço ou promete o que a empresa não faz gera problema comercial. Por isso todo projeto precisa de revisão periódica e de manutenção depois que o agente entra no ar.
 
 ## Quando não vale a pena?
 
