@@ -3,12 +3,18 @@
   "framework": null,
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
+  "trailingSlash": true,
   "functions": {
     "api/diagnostico.js": {
       "includeFiles": "public/diagnostico-do-gargalo.pdf"
     }
   },
   "redirects": [
+    {
+      "source": "/favicon.ico",
+      "destination": "/favicon.svg",
+      "statusCode": 308
+    },
     {
       "source": "/blog/quanto-custa-implementar-ia-pequena-empresa",
       "destination": "/quanto-custa/",
