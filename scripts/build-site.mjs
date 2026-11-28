@@ -1,4 +1,4 @@
-import { cpSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { basename, dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -22,4 +22,16 @@ writeFileSync(join(out, 'index.html'), html);
 mkdirSync(join(out, 'diagnostico'), { recursive: true });
 cpSync(join(chat, 'assets'), join(out, 'diagnostico/assets'), { recursive: true });
 cpSync(join(chat, 'index.html'), join(out, 'diagnostico/index.html'));
+// C-370: a tag de métricas do Hub entra em toda página publicada, inclusive nos posts novos do blog.
+const TAG = '<script defer src="https://hub.agenciafeed.com/t.js" data-hub="fh_e71ab0bbbca4d238e9901887"></script>';
+let marcadas = 0;
+for (const arquivo of readdirSync(out, { recursive: true }).filter((a) => a.endsWith('.html'))) {
+  const pagina = readFileSync(join(out, arquivo), 'utf8');
+  if (pagina.includes('data-hub=')) continue;
+  if (!/<\/head>/i.test(pagina)) throw new Error(`Página sem </head>, ficaria sem métrica: ${arquivo}`);
+  writeFileSync(join(out, arquivo), pagina.replace(/<\/head>/i, (fecha) => `  ${TAG}
+${fecha}`));
+  marcadas++;
+}
+console.log(`Tag do Hub em ${marcadas} páginas.`);
 console.log('Site aprovado e diagnóstico Tuiê preparados em dist/; páginas e blog preservados.');
