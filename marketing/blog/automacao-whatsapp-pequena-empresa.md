@@ -5,6 +5,7 @@ seoTitle: "Automação de WhatsApp para pequena empresa | Feed"
 description: "Quando automatizar o WhatsApp da pequena empresa, quanto esperar de retorno e quais sinais mostram que o atendimento virou gargalo."
 date: 2026-07-07
 publishAt: 2026-07-07
+dateModified: 2026-11-28
 keyword: automação de WhatsApp para pequena empresa
 category: Automação de atendimento
 stage: Quero automatizar atendimento
@@ -85,6 +86,12 @@ Depois da automação, compare tempo de resposta, taxa de agendamento, taxa de o
 
 Esse é o ponto que separa investimento de gasto. Sem número na frente, a decisão vira sensação. Com número, você sabe se continua, ajusta o escopo ou desliga.
 
+## Como isso funciona num projeto da Feed
+
+O Agente de IA responde na hora e, quando a conversa pede gente, passa para a equipe com o resumo anotado, para ninguém perguntar tudo de novo. A equipe atende pelo [Feed Hub](/feed-hub/), o app da Feed, onde a conversa vira oportunidade numa etapa do funil e o aviso chega no celular.
+
+A Foajupe, cliente da Feed, tem Agente de IA no WhatsApp e funil no Feed Hub. O [caso Foajupe](/cases/foajupe/) mostra o que foi montado e traz o depoimento do dono da empresa.
+
 ## Quanto custa?
 
 Depende do formato. Uma automação simples sobre uma ferramenta pronta é o ponto de entrada. Um agente sob medida, com qualificação, integração e passagem para humano, exige implantação e sobe conforme a complexidade. Na Feed, o valor sai numa proposta personalizada depois de uma conversa, e a IA só entra quando faz sentido para o seu atendimento. O que compõe o preço está no guia de [quanto custa implementar IA numa pequena empresa](/quanto-custa/).
@@ -112,4 +119,4 @@ Tempo de resposta e taxa de agendamento são os primeiros números a mudar. O pr
 **Por onde eu começo?**
 Meça uma semana de atendimento real: volume, tempo de resposta e conversas sem fechamento. Esses números mostram se o WhatsApp virou gargalo e qual fluxo automatizar primeiro. Se a dúvida ainda é mais ampla, o [guia de IA para PME](/blog/ia-para-pme-guia-pratico/) mostra onde o atendimento entra na fila de prioridades. Para ver o escopo do serviço, a página de [automação de WhatsApp com IA](/automacao-whatsapp/) explica o que entra no projeto.
 
-Se você quer saber se esse é o caso da sua empresa, comece pelo [Diagnóstico do Gargalo](/diagnostico): o PDF chega no seu e-mail na hora e, se fizer sentido, você conversa com o Guilherme sobre o seu atendimento.
+Se você quer saber se esse é o caso da sua empresa, comece pelo [Diagnóstico do Gargalo](/diagnostico/): você conversa com o Tuiê, o assistente de IA da Feed, vê o resultado antes de deixar contato e, se fizer sentido, conversa com o Guilherme sobre o seu atendimento.

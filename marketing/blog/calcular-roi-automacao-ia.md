@@ -5,6 +5,7 @@ seoTitle: "Como calcular ROI de automação com IA | Feed"
 description: "Aprenda uma conta simples para avaliar se uma automação com IA se paga e quando, ou se o investimento ainda não faz sentido."
 date: 2026-07-30
 publishAt: 2026-07-30
+dateModified: 2026-11-28
 keyword: ROI de automação com IA
 category: Custos e decisões
 stage: Preciso calcular ROI
@@ -43,7 +44,7 @@ O retorno de uma automação com IA costuma vir de quatro fontes:
 3. Erros reduzidos.
 4. Velocidade operacional.
 
-Cada projeto pode ter uma fonte principal. Um agente de WhatsApp costuma recuperar vendas e economizar horas. Uma automação interna pode reduzir erro e retrabalho. Um CRM com IA pode aumentar follow-up e conversão.
+Cada projeto pode ter uma fonte principal. Um [agente de WhatsApp](/automacao-whatsapp/) costuma recuperar vendas e economizar horas. Uma automação interna pode reduzir erro e retrabalho. Um [CRM com IA](/blog/crm-ia-pequena-empresa/) pode aumentar follow-up e conversão.
 
 ## A fórmula simples
 
@@ -105,7 +106,7 @@ Uma clínica recebe 60 mensagens por semana pedindo informação e agendamento. 
 
 **Passo 4, montar a conta.** Multiplique os 8 a 10 agendamentos recuperados pelo valor médio de uma consulta. Esse é o ganho mensal. Tire dele o custo de manutenção do mês e divida a implementação pelo que sobra. O resultado é o payback em meses.
 
-**Passo 5, decidir.** Compare o prazo com o tempo que o caixa da clínica aguenta esperar. Para montar essa conta com o Guilherme, comece pelo [Diagnóstico do Gargalo](/diagnostico): o PDF chega no seu e-mail e depois vem a conversa sobre o seu caso. Se o prazo ficasse longo demais, a resposta certa seria reduzir escopo, não desistir do projeto.
+**Passo 5, decidir.** Compare o prazo com o tempo que o caixa da clínica aguenta esperar. Para montar essa conta com o Guilherme, comece pelo [Diagnóstico do Gargalo](/diagnostico/): você conversa com o Tuiê, o assistente de IA da Feed, vê o resultado antes de deixar contato e depois vem a conversa sobre o seu caso. Se o prazo ficasse longo demais, a resposta certa seria reduzir escopo, não desistir do projeto.
 
 ## Os custos que ninguém coloca na conta
 

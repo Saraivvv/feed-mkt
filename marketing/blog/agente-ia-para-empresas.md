@@ -129,4 +129,4 @@ O prazo depende do escopo e de como está a base de informação. O que estica p
 Depende do tipo de pergunta que chega. Se a maioria é previsível, uma automação simples resolve. A comparação está em [agente de IA no WhatsApp vale para sua empresa?](/blog/agente-ia-whatsapp-vale-a-pena/).
 
 **Como sei se minha empresa tem volume suficiente?**
-Meça uma semana real: quantas mensagens chegam, quantas ficam sem resposta em uma hora e quantas conversas morrem sem próximo passo. Se o buraco aparece já nessa semana, existe volume. Se quiser dar o primeiro passo com a Feed, o [Diagnóstico do Gargalo](/diagnostico) chega em PDF no seu e-mail, na hora, e depois, se fizer sentido, você conversa com o Guilherme sobre o seu caso.
+Meça uma semana real: quantas mensagens chegam, quantas ficam sem resposta em uma hora e quantas conversas morrem sem próximo passo. Se o buraco aparece já nessa semana, existe volume. Se quiser dar o primeiro passo com a Feed, o [Diagnóstico do Gargalo](/diagnostico/) é uma conversa com o Tuiê, o assistente de IA da Feed, em que você vê o resultado antes de deixar contato, e depois, se fizer sentido, você conversa com o Guilherme sobre o seu caso.

@@ -96,7 +96,7 @@ const pages = [
         h2: "Do primeiro contato até a proposta",
         ordered: true,
         list: [
-          "**Diagnóstico do Gargalo.** Você deixa nome e e-mail em agenciafeed.com/diagnostico e recebe o PDF no seu e-mail na hora.",
+          "**Diagnóstico do Gargalo.** Você conversa com o Tuiê, o assistente de IA da Feed, em agenciafeed.com/diagnostico: são oito perguntas, em cerca de 3 minutos, e o resultado aparece antes de qualquer contato.",
           "**Conversa com o Guilherme** sobre o seu caso, incluindo se IA faz sentido ou não.",
           "**Proposta personalizada,** com problema, entrega, limites, prazo e valor no papel.",
           "**Implementação.** O prazo depende da clareza das respostas, das integrações e do volume de exceções, e vem escrito na proposta.",
@@ -113,7 +113,7 @@ const pages = [
       ["Quanto custa?", "O preço é personalizado e sai numa proposta, depois de uma conversa sobre o seu caso. A Feed trabalha de dois jeitos: implementação mais manutenção, ou serviço pontual com pagamento único. IA, se entrar, é adicional e muda o valor. O que compõe o preço está em [agenciafeed.com/quanto-custa](/quanto-custa/)."],
       ["Em quanto tempo fica pronto?", "O prazo depende da clareza das respostas, das integrações e do volume de exceções, e vem escrito na proposta."],
       ["A Feed atende só Ribeirão Preto?", "Não. A base é Ribeirão Preto e Bebedouro, com atendimento em Barretos, Jaboticabal, Sertãozinho e região, e no resto do Brasil de forma remota."],
-      ["Como começo?", "Pelo Diagnóstico do Gargalo: você deixa nome e e-mail e recebe o PDF no seu e-mail na hora. Depois, se fizer sentido, conversa com o Guilherme sobre o seu caso. Comece em [agenciafeed.com/diagnostico](/diagnostico/)."],
+      ["Como começo?", "Pelo Diagnóstico do Gargalo: você conversa com o Tuiê, o assistente de IA da Feed, responde oito perguntas e vê o resultado antes de deixar contato. Depois, se fizer sentido, conversa com o Guilherme sobre o seu caso. Comece em [agenciafeed.com/diagnostico](/diagnostico/)."],
     ],
     schemaNodes: [
       {
@@ -145,7 +145,7 @@ const pages = [
       ["/blog/primeiro-processo-automatizar-pme/", "Como escolher o primeiro processo para automatizar"],
     ],
     ctaTitle: "Quer saber onde a sua empresa trava?",
-    ctaText: "Comece pelo Diagnóstico do Gargalo. Ele chega no seu e-mail na hora, e depois você conversa com o Guilherme sobre o seu caso.",
+    ctaText: "Comece pelo Diagnóstico do Gargalo. Você conversa com o Tuiê, vê o resultado antes de deixar contato e depois conversa com o Guilherme sobre o seu caso.",
     ctaButton: "Quero o diagnóstico",
     ctaHref: "/diagnostico/",
   },
@@ -250,7 +250,7 @@ const pages = [
         h2: "Do primeiro contato até o atendimento no ar",
         ordered: true,
         list: [
-          "**Diagnóstico do Gargalo.** Você deixa nome e e-mail em agenciafeed.com/diagnostico e recebe o PDF no seu e-mail na hora.",
+          "**Diagnóstico do Gargalo.** Você conversa com o Tuiê, o assistente de IA da Feed, em agenciafeed.com/diagnostico: são oito perguntas, em cerca de 3 minutos, e o resultado aparece antes de qualquer contato.",
           "**Conversa com o Guilherme** sobre o seu atendimento, incluindo se IA faz sentido ou não.",
           "**Proposta personalizada,** com problema, entrega, limites, prazo e valor no papel.",
           "**Implementação.** O prazo depende da clareza das respostas, das integrações e do volume de exceções, e vem escrito na proposta.",
@@ -268,7 +268,7 @@ const pages = [
       ["Preciso ter CRM antes de automatizar?", "Não. Dá pra começar registrando em planilha e evoluir depois. O que não pode faltar é alguém pra assumir a conversa qualificada, senão a automação só acelera a chegada de um lead que ninguém atende."],
       ["Quanto tempo leva para implementar?", "Depende da clareza das respostas, das integrações e do volume de exceções. O prazo vem escrito na proposta, antes de começar."],
       ["Quanto custa automatizar o atendimento no WhatsApp?", "Na Feed, o preço é personalizado e sai numa proposta, depois de entender o seu atendimento. A Feed trabalha de dois jeitos: implementação mais manutenção, quando a solução precisa de acompanhamento depois de entregue, ou serviço pontual, com pagamento único. Se entrar IA, ela aparece como item à parte e muda o valor. O que compõe o preço está em [agenciafeed.com/quanto-custa](/quanto-custa/)."],
-      ["Como começo com a Feed?", "Pelo Diagnóstico do Gargalo: você deixa nome e e-mail e recebe o PDF no seu e-mail na hora. Depois, se fizer sentido, conversa com o Guilherme sobre o seu atendimento. Comece em [agenciafeed.com/diagnostico](/diagnostico/)."],
+      ["Como começo com a Feed?", "Pelo Diagnóstico do Gargalo: você conversa com o Tuiê, o assistente de IA da Feed, responde oito perguntas e vê o resultado antes de deixar contato. Depois, se fizer sentido, conversa com o Guilherme sobre o seu atendimento. Comece em [agenciafeed.com/diagnostico](/diagnostico/)."],
     ],
     schemaNodes: [
       {
@@ -288,7 +288,7 @@ const pages = [
       },
     ],
     ctaTitle: "Quantas mensagens ficaram sem resposta hoje?",
-    ctaText: "Comece pelo Diagnóstico do Gargalo. Ele chega no seu e-mail na hora, e depois você conversa com o Guilherme sobre o seu atendimento.",
+    ctaText: "Comece pelo Diagnóstico do Gargalo. Você conversa com o Tuiê, vê o resultado antes de deixar contato e depois conversa com o Guilherme sobre o seu atendimento.",
     ctaButton: "Quero o diagnóstico",
     ctaHref: "/diagnostico/",
     related: ["feed-hub", "cases/foajupe", "ia-para-pequenas-empresas", "agentes-de-ia", "diagnostico-ia-empresa"],
@@ -334,10 +334,10 @@ const pages = [
       ["Agente de IA pode errar?", "Pode, por isso o projeto precisa de limites, revisão de respostas críticas, base confiável e passagem para humano nos casos certos."],
       ["Um agente de IA precisa integrar com sistemas?", "Nem sempre no começo. A integração faz sentido quando o agente precisa consultar ou registrar dados em CRM, agenda, planilhas ou plataformas internas."],
       ["Quanto custa um agente de IA?", "O preço é personalizado e sai numa proposta, depois de entender o seu caso. O agente aparece como item à parte. A Feed trabalha de dois jeitos: implementação mais manutenção, ou serviço pontual com pagamento único. O que compõe o preço está em agenciafeed.com/quanto-custa."],
-      ["Como começo?", "Pelo Diagnóstico do Gargalo: você deixa nome e e-mail em agenciafeed.com/diagnostico e recebe o PDF no seu e-mail na hora. Depois, se fizer sentido, conversa com o Guilherme sobre o seu caso, incluindo se um agente faz sentido ou não."],
+      ["Como começo?", "Pelo Diagnóstico do Gargalo: você conversa com o Tuiê, o assistente de IA da Feed, em agenciafeed.com/diagnostico, responde oito perguntas e vê o resultado antes de deixar contato. Depois, se fizer sentido, conversa com o Guilherme sobre o seu caso, incluindo se um agente faz sentido ou não."],
     ],
     ctaTitle: "Quer saber se a sua empresa precisa de um agente?",
-    ctaText: "Comece pelo Diagnóstico do Gargalo. Ele chega no seu e-mail na hora, e depois você conversa com o Guilherme sobre o seu caso.",
+    ctaText: "Comece pelo Diagnóstico do Gargalo. Você conversa com o Tuiê, vê o resultado antes de deixar contato e depois conversa com o Guilherme sobre o seu caso.",
     ctaButton: "Quero o diagnóstico",
     ctaHref: "/diagnostico/",
     extraSections: [
@@ -368,40 +368,42 @@ const pages = [
   {
     slug: "diagnostico-ia-empresa",
     type: "service",
-    lastmod: "2026-10-22",
+    lastmod: "2026-11-28",
     title: "Diagnóstico do Gargalo para pequenas empresas | Feed",
     h1: "Descubra onde a sua operação trava antes de pensar em IA.",
     eyebrow: "Diagnóstico gratuito",
     description:
-      "O Diagnóstico do Gargalo da Feed é um PDF gratuito que chega no seu e-mail na hora e mostra onde a empresa ainda depende de você.",
+      "O Diagnóstico do Gargalo da Feed é uma conversa gratuita com o Tuiê: oito perguntas, cerca de 3 minutos, e o resultado aparece antes de você deixar contato.",
     intro:
-      "Antes de comprar ferramenta ou montar agente, vale enxergar onde a empresa trava. O Diagnóstico do Gargalo é um material curto e direto que chega no seu e-mail na hora. Depois, se fizer sentido, você conversa com o Guilherme sobre o seu caso.",
+      "Antes de comprar ferramenta ou montar agente, vale enxergar onde a empresa trava. No Diagnóstico do Gargalo, você conversa com o Tuiê, o assistente de IA da Feed, e vê o resultado sem cadastro. Depois, se fizer sentido, você conversa com o Guilherme sobre o seu caso.",
     primaryCta: "Quero o diagnóstico",
     primaryHref: "/diagnostico/",
     answer:
-      "O Diagnóstico do Gargalo é um PDF gratuito. Você deixa nome e e-mail e ele chega no seu e-mail na hora. Depois, se fizer sentido, você conversa com o Guilherme.",
+      "O Diagnóstico do Gargalo é uma conversa gratuita com o Tuiê, o assistente de IA da Feed. São oito perguntas, em cerca de 3 minutos, e o resultado aparece antes de você deixar contato. Depois, se quiser, você recebe o PDF complementar e pede para o Guilherme olhar o seu caso.",
     serviceName: "Diagnóstico do Gargalo (gratuito)",
-    bulletsTitle: "O que o material ajuda você a enxergar",
+    bulletsTitle: "O que o diagnóstico ajuda você a enxergar",
     bullets: [
-      "Onde a operação para quando você não está por perto.",
-      "Os pontos que mais consomem seu tempo hoje.",
-      "O primeiro passo pra tirar a empresa das suas costas.",
+      "Quanto tempo o contato espera por uma resposta e onde a conversa para.",
+      "Como a empresa retoma quem sumiu e onde ficam os próximos passos.",
+      "Quanto da rotina ainda depende de você.",
     ],
     decisionTitle: "Como funciona",
     decisions: [
-      "Você deixa nome e e-mail em agenciafeed.com/diagnostico.",
-      "O PDF chega no seu e-mail na hora.",
-      "Se fizer sentido, você conversa com o Guilherme sobre o seu caso.",
+      "Você conversa com o Tuiê, o assistente de IA da Feed, em agenciafeed.com/diagnostico: oito perguntas, em cerca de 3 minutos.",
+      "O resultado aparece na tela, sem cadastro: o gargalo principal, uma nota de 0 a 10 para cada uma das cinco áreas (atendimento, atração de clientes, presença, vendas e acompanhamento, dependência do dono) e um primeiro passo para hoje.",
+      "Se quiser, você deixa nome e e-mail para receber o PDF complementar e pedir que o Guilherme olhe o seu caso.",
       "Se virar projeto, ele vem numa proposta personalizada, com escopo, prazo e valor no papel. IA só entra se fizer sentido, como adicional.",
     ],
     faqs: [
-      ["O diagnóstico é gratuito mesmo?", "Sim. Você deixa nome e e-mail e recebe o Diagnóstico do Gargalo em PDF, no seu e-mail, na hora."],
-      ["Preciso já saber o que quero automatizar?", "Não. O material ajuda a enxergar onde a operação trava. Se fizer sentido, a conversa com o Guilherme vem depois."],
+      ["O diagnóstico é gratuito mesmo?", "Sim. A conversa com o Tuiê e o resultado não custam nada e não pedem cadastro. O PDF complementar também é gratuito."],
+      ["Quem é o Tuiê?", "O Tuiê é o assistente de IA da Feed. Ele faz as oito perguntas do diagnóstico e mostra o resultado. A conversa sobre o seu caso é com o Guilherme."],
+      ["O que é o PDF do Diagnóstico do Gargalo?", "É um exercício complementar, que você recebe se deixar nome e e-mail depois do resultado. Ele não é um relatório personalizado das suas respostas."],
+      ["Preciso já saber o que quero automatizar?", "Não. O diagnóstico ajuda a enxergar onde a operação trava. Se fizer sentido, a conversa com o Guilherme vem depois."],
       ["O diagnóstico já diz se eu preciso de IA?", "Não. Ele ajuda a ver onde a operação trava. Se IA faz sentido ou não é assunto da conversa com o Guilherme, e, se entrar, ela aparece como adicional na proposta."],
       ["O diagnóstico serve para empresas pequenas?", "Sim. Ele foi pensado pro dono de pequena e média empresa que virou o gargalo da própria operação."],
     ],
     ctaTitle: "Quer saber o quanto a sua empresa ainda depende de você?",
-    ctaText: "Receba o Diagnóstico do Gargalo. Ele chega no seu e-mail na hora, e depois você conversa com o Guilherme sobre o seu caso.",
+    ctaText: "Faça o Diagnóstico do Gargalo com o Tuiê. Você vê o resultado antes de deixar contato e depois, se fizer sentido, conversa com o Guilherme sobre o seu caso.",
     ctaButton: "Quero o diagnóstico",
     ctaHref: "/diagnostico/",
     related: ["ia-para-pequenas-empresas", "automacao-whatsapp", "agentes-de-ia"],
@@ -534,7 +536,7 @@ const pages = [
     description:
       "Na Feed, o preço é personalizado. Veja o que compõe o valor, quando a IA entra como adicional e como sair com uma proposta feita para a sua empresa.",
     intro:
-      "Na Feed, o preço é personalizado. A gente não vende pacote fechado pelo site: primeiro entende onde a sua operação trava, depois monta uma proposta com o escopo, o prazo e o valor do seu caso. O valor depende de quantos sistemas a gente conecta, do volume de atendimento e de quão organizadas estão as informações da empresa. A IA é um adicional opcional: entra só se fizer sentido pro seu negócio e, quando entra, muda o valor da proposta. O primeiro passo é gratuito: o Diagnóstico do Gargalo por e-mail e uma conversa com o Guilherme.",
+      "Na Feed, o preço é personalizado. A gente não vende pacote fechado pelo site: primeiro entende onde a sua operação trava, depois monta uma proposta com o escopo, o prazo e o valor do seu caso. O valor depende de quantos sistemas a gente conecta, do volume de atendimento e de quão organizadas estão as informações da empresa. A IA é um adicional opcional: entra só se fizer sentido pro seu negócio e, quando entra, muda o valor da proposta. O primeiro passo é gratuito: o Diagnóstico do Gargalo, uma conversa com o Tuiê em que você vê o resultado antes de deixar contato, e depois uma conversa com o Guilherme.",
     answer: "O preço é personalizado: sai numa proposta feita pro seu caso, depois do diagnóstico gratuito e de uma conversa com o Guilherme.",
     answerNote: "Sem tabela de preço. A IA é adicional opcional e, quando entra, muda o valor da proposta.",
     primaryCta: "Quero o diagnóstico",
@@ -601,7 +603,7 @@ const pages = [
         h2: "Do primeiro contato até a proposta",
         ordered: true,
         list: [
-          "**Diagnóstico do Gargalo.** Você deixa nome e e-mail em [agenciafeed.com/diagnostico](/diagnostico/) e recebe o PDF no seu e-mail na hora: onde a operação para quando você não está, o que mais consome seu tempo e o primeiro passo pra tirar a empresa das suas costas.",
+          "**Diagnóstico do Gargalo.** Você conversa com o Tuiê, o assistente de IA da Feed, em [agenciafeed.com/diagnostico](/diagnostico/): responde oito perguntas e vê onde a operação pede atenção, antes de deixar contato. Se quiser, recebe também o PDF complementar por e-mail.",
           "**Conversa com o Guilherme.** Ele entende o seu caso: onde trava, quanto isso custa em tempo e venda, o que já existe na empresa e se IA faz sentido ou não.",
           "**Proposta personalizada.** Problema, o que vai ser entregue, limites, prazo e valor no papel antes de começar. Se tiver IA, ela aparece como item à parte.",
           "**Implementação.** Regras, conexões, organização das informações e teste.",
@@ -620,7 +622,7 @@ const pages = [
       ["Em quanto tempo fica pronto?", "Depende de quão claras estão as respostas, de quantas integrações tem e do volume de exceções. O prazo de cada projeto vem escrito na proposta, antes de começar."],
       ["Preciso de equipe de TI ou trocar meus sistemas?", "Não necessariamente. A gente começa conectando a solução ao que a empresa já usa: WhatsApp, CRM, agenda, planilhas e documentos."],
       ["A Feed atende fora de Ribeirão Preto?", "Atende. A base é Ribeirão Preto e Bebedouro, com atendimento em Barretos, Jaboticabal, Sertãozinho e região, e no resto do Brasil de forma remota."],
-      ["O diagnóstico é gratuito mesmo? O que eu recebo?", "É gratuito. Você deixa nome e e-mail e recebe o Diagnóstico do Gargalo em PDF, no seu e-mail, na hora: onde a operação para quando você não está, o que mais consome seu tempo e o primeiro passo pra tirar a empresa das suas costas. Depois, se fizer sentido, vem a conversa com o Guilherme."],
+      ["O diagnóstico é gratuito mesmo? O que eu recebo?", "É gratuito. Você conversa com o Tuiê, o assistente de IA da Feed, responde oito perguntas e vê na tela onde a operação pede atenção, sem cadastro. Se quiser, recebe também o PDF complementar por e-mail. Depois, se fizer sentido, vem a conversa com o Guilherme."],
     ],
     services: [
       { name: "Automação de atendimento no WhatsApp", description: "Implementação e acompanhamento de automação de atendimento no WhatsApp, com regras do negócio, conexão com agenda, CRM e planilhas, e passagem para humano. Preço personalizado em proposta." },
@@ -633,7 +635,7 @@ const pages = [
       ["/blog/calcular-roi-automacao-ia/", "Como calcular ROI de automação com IA na pequena empresa"],
     ],
     ctaTitle: "Quer saber quanto fica no seu caso?",
-    ctaText: "Comece pelo Diagnóstico do Gargalo. Ele chega no seu e-mail na hora, e depois você conversa com o Guilherme pra sair com uma proposta feita pra sua empresa.",
+    ctaText: "Comece pelo Diagnóstico do Gargalo. Você conversa com o Tuiê, vê o resultado antes de deixar contato e depois conversa com o Guilherme pra sair com uma proposta feita pra sua empresa.",
     ctaButton: "Quero o diagnóstico",
     ctaHref: "/diagnostico/",
   },
@@ -765,7 +767,7 @@ const pages = [
       "A Foajupe compra carro ou caminhão com pendência: financiamento em aberto, multa ou restrição. Marca, site, atendimento, vendas e redes sociais foram montados e são cuidados pela Feed.",
     answer:
       "Para a Foajupe, a Feed montou marca e manual, site, Agente de IA no WhatsApp, funil e CRM no Feed Hub, redes sociais e material para TV.",
-    answerNote: "Esta página não traz números de resultado. Descreve o que foi entregue e o que o cliente disse.",
+    answerNote: "O depoimento do Adriano, dono da Foajupe, está nesta página, em áudio e em texto.",
     primaryCta: "Quero o diagnóstico",
     primaryHref: "/diagnostico/",
     secondaryCta: "Conhecer o Feed Hub",
@@ -793,12 +795,6 @@ const pages = [
         ],
       },
       {
-        h2: "O que esta página não afirma",
-        paragraphs: [
-          "Não há números de venda, faturamento ou alcance aqui. O que a Feed entrega em cada projeto, com limites e prazo, fica escrito na proposta.",
-        ],
-      },
-      {
         h2: "Como seria na sua empresa",
         ordered: true,
         list: [
@@ -812,7 +808,7 @@ const pages = [
     faqs: [
       ["O que a Feed fez para a Foajupe?", "Marca e manual, site, Agente de IA no WhatsApp, funil e CRM no Feed Hub com proposta em PDF, redes sociais no Instagram e no Facebook e material para TV."],
       ["A Foajupe usa o Feed Hub?", "Sim. O funil e o CRM da Foajupe rodam no Feed Hub, com proposta em PDF."],
-      ["Esse caso tem números de resultado?", "Não. A página descreve o que foi montado e traz o depoimento do Adriano, dono da Foajupe."],
+      ["Quem fala no depoimento?", "O Adriano, dono da Foajupe. A página traz o áudio de 44 segundos que ele mandou à Feed e a transcrição."],
       ["Dá pra montar uma operação assim na minha empresa?", "Depende de onde a sua operação trava. O caminho começa pelo Diagnóstico do Gargalo e segue para uma conversa com o Guilherme e uma proposta com escopo, prazo e valor."],
     ],
     schemaNodes: [
@@ -1150,7 +1146,7 @@ ${JSON.stringify(pageSchema(page), null, 2)}
 
       <aside class="cta">
         <h2>${esc(page.ctaTitle || "Quer saber onde a sua empresa trava?")}</h2>
-        <p>${esc(page.ctaText || "Comece pelo Diagnóstico do Gargalo. Ele chega no seu e-mail na hora, e depois você conversa com o Guilherme sobre o seu caso.")}</p>
+        <p>${esc(page.ctaText || "Comece pelo Diagnóstico do Gargalo. Você conversa com o Tuiê, vê o resultado antes de deixar contato e depois conversa com o Guilherme sobre o seu caso.")}</p>
         <a class="button" href="${page.ctaHref || "/diagnostico/"}">${esc(page.ctaButton || "Quero o diagnóstico")}</a>
       </aside>
 

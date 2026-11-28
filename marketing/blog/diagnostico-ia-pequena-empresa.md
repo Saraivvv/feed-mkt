@@ -134,4 +134,4 @@ Ajuda ter acesso ao histórico de atendimento, uma ideia do ticket médio e meia
 Não. Diagnóstico é a leitura da operação. Consultoria usa essa leitura para priorizar, desenhar escopo e planejar fases. Em PME, os dois costumam vir juntos e curtos.
 
 **E se o diagnóstico apontar que não é hora de investir em IA?**
-Então ele economizou o valor do projeto inteiro. O relatório continua útil, porque mostra qual gargalo resolver primeiro com processo, oferta ou aquisição. Na Feed, o primeiro passo é mais simples: o [Diagnóstico do Gargalo](/diagnostico) chega em PDF no seu e-mail, e depois você conversa com o Guilherme sobre o seu caso.
+Então ele economizou o valor do projeto inteiro. O relatório continua útil, porque mostra qual gargalo resolver primeiro com processo, oferta ou aquisição. Na Feed, o primeiro passo é mais simples: o [Diagnóstico do Gargalo](/diagnostico/) é uma conversa com o Tuiê, o assistente de IA da Feed, em que você vê o resultado antes de deixar contato, e depois você conversa com o Guilherme sobre o seu caso.
