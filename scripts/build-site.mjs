@@ -1,4 +1,4 @@
-import { cpSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { basename, dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -22,4 +22,26 @@ writeFileSync(join(out, 'index.html'), html);
 mkdirSync(join(out, 'diagnostico'), { recursive: true });
 cpSync(join(chat, 'assets'), join(out, 'diagnostico/assets'), { recursive: true });
 cpSync(join(chat, 'index.html'), join(out, 'diagnostico/index.html'));
-console.log('Site aprovado e diagnóstico Tuiê preparados em dist/; páginas e blog preservados.');
+
+// Métricas do site no Feed Hub: o coletor é o t.js do próprio Hub (sem cookie, sem storage, sem id pessoal).
+// Só entra quando HUB_SITE_TAG existe no ambiente do build, a mesma tag que api/_hub.js já usa para os leads.
+const tag = (process.env.HUB_SITE_TAG || '').trim();
+const hub = (process.env.HUB_COLETA_ORIGEM || 'https://hub.agenciafeed.com').replace(/\/$/, '');
+let coletor = 0;
+if (/^fh_[0-9a-f]{24}$/i.test(tag)) {
+  const marca = `<script defer src="${hub}/t.js" data-hub="${tag}"></script>`;
+  const percorre = (dir) => {
+    for (const item of readdirSync(dir, { withFileTypes: true })) {
+      const alvo = join(dir, item.name);
+      if (item.isDirectory()) percorre(alvo);
+      else if (item.name.endsWith('.html')) {
+        const pagina = readFileSync(alvo, 'utf8');
+        if (pagina.includes('data-hub=') || !pagina.includes('</head>')) continue;
+        writeFileSync(alvo, pagina.replace('</head>', `  ${marca}\n</head>`));
+        coletor += 1;
+      }
+    }
+  };
+  percorre(out);
+}
+console.log(`Site aprovado e diagnóstico Tuiê preparados em dist/; páginas e blog preservados. Coletor do Hub: ${coletor ? coletor + ' página(s)' : 'não injetado (sem HUB_SITE_TAG)'}.`);
