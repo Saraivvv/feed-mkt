@@ -46,6 +46,8 @@ Ainda não há base recorrente estruturada neste workspace. A prioridade atual �
 
 ## Tom de voz
 
+Em todo o site público, descreva o Feed Hub pelo que o cliente vê, faz e ganha. Reserve nomes de fornecedores internos, modelos de IA, APIs, métodos de conexão, arquitetura, código e caminhos de arquivos para documentação interna. A regra também vale para textos alternativos, metadados, dados estruturados e llms.txt.
+
 Falar como gente falando com gente. A Feed deve soar humana, clara, prática e confiante, entre formalidade e informalidade. Sem pose corporativa excessiva e sem informalidade forçada.
 
 Evitar texto genérico, sem direção ou com cara de gerado por IA. Evitar travessões como vício, excesso de emoji, jargão vazio, promessa milagrosa de IA e frases prontas de mercado.

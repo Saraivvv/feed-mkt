@@ -70,7 +70,7 @@ Se a operação depende do aplicativo, incluam uma resposta enviada pelo celular
 
 ## Como isso entra no Feed Hub
 
-O Hub abre a caixa de atendimento Chatwoot configurada para a empresa. Na implantação, peça para a equipe mostrar onde seu número será conectado e demonstrar o caminho escolhido com você. A presença da caixa no Hub, por si só, não confirma a elegibilidade do número para coexistência nem a transferência do histórico.
+No Feed Hub, a equipe acompanha as conversas do WhatsApp na caixa de atendimento da empresa. Antes de mudar o atendimento, confirme com a Feed se você poderá continuar usando o aplicativo com o mesmo número e quais conversas anteriores ficarão disponíveis. Peça uma demonstração com a pessoa que atende seus clientes.
 
 Experimente a [triagem de um pedido pelo WhatsApp](/automacao-whatsapp/) e veja [como acompanhar a oportunidade no CRM para WhatsApp](/crm-para-whatsapp/). Na passagem para o comercial, a equipe confere o pedido, prepara a proposta e responde ao cliente.
 
