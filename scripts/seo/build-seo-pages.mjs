@@ -3,6 +3,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { whatsappPage, whatsappBody } from "./whatsapp-service.mjs";
 import { crmPage, crmBody } from "./crm-whatsapp.mjs";
+import { fatos, fatosBody } from "./feed-fatos.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const PUBLIC_DIR = join(ROOT, "public");
@@ -32,6 +33,7 @@ const AREA_SERVED = [
 ];
 
 const pages = [
+  fatos,
   {
     slug: "ia-para-pequenas-empresas",
     type: "hub",
@@ -865,6 +867,7 @@ function pricingSchema(page) {
 }
 
 function pageSchema(page) {
+  if (page === fatos) return [...page.schemaNodes, breadcrumbSchema(page)];
   if (page.type === "pricing") return pricingSchema(page);
   if (page.schemaNodes) return [...page.schemaNodes, faqSchema(page), breadcrumbSchema(page)];
   const url = `${SITE}/${page.slug}/`;
@@ -942,6 +945,7 @@ ${JSON.stringify(pageSchema(page), null, 2)}
 }
 
 function renderPage(page) {
+  if (page === fatos) return renderHead(page) + fatosBody;
   if (page.slug === "automacao-whatsapp") return renderHead(page) + whatsappBody(page, esc, inline);
   if (page.slug === "crm-para-whatsapp") return renderHead(page) + crmBody(page, esc);
   const related = page.related
@@ -1012,6 +1016,7 @@ function renderPage(page) {
       </aside>
 
       <footer class="site-nap">
+        <a href="/a-feed/">A Feed em fatos</a>
         <address>
           <strong>Feed, marketing e IA</strong><br />
           Interior de São Paulo, região de Ribeirão Preto e Bebedouro. Atendimento remoto em todo o Brasil.<br />

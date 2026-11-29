@@ -129,7 +129,7 @@ export function whatsappBody(page, esc, inline) {
   <section class="paper" id="perguntas"><div class="wrap spread" id="faq"><div><p class="eyebrow">Antes de contratar</p><h2>Perguntas frequentes.</h2></div><div class="faq">${page.faqs.map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${inline(a)}</p></details>`).join("")}</div></div></section>
   <section class="closing"><div class="wrap spread"><h2>Qual pedido mais trava o seu atendimento?</h2><div class="prose"><p>Traga um exemplo para a conversa. A Feed avalia onde uma regra resolve, onde a IA ajuda e em que ponto a sua equipe precisa assumir.</p>
     <div class="actions"><a class="btn dark" href="/agendar/">Agendar uma conversa</a><a class="btn outline" href="/diagnostico/">Fazer diagnóstico grátis</a></div></div></div></section></main>
-  <footer><div class="wrap"><a href="/" aria-label="Feed, página inicial"><img src="/assets/logo-preta.svg" width="90" height="30" alt="Feed"></a><p><a href="/agencia-de-ia-ribeirao-preto/">Agência de IA em Ribeirão Preto</a> · Atendimento remoto em todo o Brasil.</p><a href="/privacidade.html">Privacidade</a></div></footer>
+  <footer><div class="wrap"><a href="/" aria-label="Feed, página inicial"><img src="/assets/logo-preta.svg" width="90" height="30" alt="Feed"></a><p><a href="/agencia-de-ia-ribeirao-preto/">Agência de IA em Ribeirão Preto</a> · Atendimento remoto em todo o Brasil.</p><a href="/a-feed/">A Feed em fatos</a> · <a href="/privacidade.html">Privacidade</a></div></footer>
   </body></html>
 `;
 }

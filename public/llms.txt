@@ -69,6 +69,7 @@ Razão social: Feed Marketing e Comunicação (CNPJ 53.877.987/0001-93).
 
 ## Páginas estratégicas
 
+- A Feed em fatos: https://agenciafeed.com/a-feed/
 - IA para pequenas empresas, sem projeto inflado: https://agenciafeed.com/ia-para-pequenas-empresas/
 - Atendimento no WhatsApp que responde rápido sem parecer robô: https://agenciafeed.com/automacao-whatsapp/
 - CRM para WhatsApp no Feed Hub: https://agenciafeed.com/crm-para-whatsapp/
