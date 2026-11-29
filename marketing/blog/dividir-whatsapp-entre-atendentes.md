@@ -73,7 +73,7 @@ Comece pelo assunto e pelo compromisso que já existe. Um retorno sobre o mesmo 
 Passe a oportunidade a quem pode preparar a proposta e acompanhar a decisão de compra. Combine a passagem quando houver um pedido comercial concreto, como um orçamento com produto e quantidade definidos. O atendente que recebeu a mensagem cuida do retorno até o colega de vendas confirmar que assumiu.
 
 - **Na conversa**, reúna o que o cliente já informou, a dúvida que ficou aberta e o melhor horário para responder. Se ele pediu orçamento para entrega, inclua o destino informado. Isso evita que o vendedor recomece a conversa perguntando algo que o comprador acabou de explicar.
-- **No Feed Hub, da Feed**, com atendimento e CRM habilitados, a equipe consulta as conversas na caixa compartilhada e acompanha as oportunidades pelo funil. Ao passar o pedido, combine com o colega quem dará o retorno e confira a etapa da negociação. Veja como a equipe pode acompanhar a venda no [CRM para WhatsApp](/crm-para-whatsapp/).
+- **No Feed Hub, da Feed**, com atendimento e CRM habilitados, a equipe consulta a caixa compartilhada, onde cada conversa pode ter um atendente responsável. Quem assume a venda acompanha a oportunidade pelo funil. Ao passar o pedido, combine com o colega quem dará o retorno. Veja como acompanhar a venda no [CRM para WhatsApp](/crm-para-whatsapp/).
 - **Na volta ao atendimento**, combine quem cuida de dúvidas depois da compra. Uma pergunta sobre a entrega de um pedido fechado pode ir para quem acompanha a expedição. Se o comprador pedir também outra proposta, deixe identificado quem vai responder a parte comercial.
 
 ## O que preencher antes de começar?
