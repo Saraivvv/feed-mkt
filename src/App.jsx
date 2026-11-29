@@ -655,7 +655,7 @@ function SiteFooter() {
         </address>
         <nav className="footer-links" aria-label="Links do rodapé">
           <a href="/blog/">Blog</a>
-          <a href="/privacidade.html">Política de Privacidade</a>
+          <a href="/a-feed/">A Feed em fatos</a> · <a href="/privacidade.html">Política de Privacidade</a>
         </nav>
         <small>© 2026 FEED MKT. Todos os direitos reservados.</small>
       </div>

@@ -13,6 +13,7 @@ const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 // Origem fixa deste form dentro do funil (pra CRM e leitura interna).
 const ORIGEM = "Diagnostico do Gargalo";
+const CANAIS = ["Google", "ChatGPT ou outra IA", "Instagram", "LinkedIn", "Indicação", "Outro"];
 
 // ---- Rate limit BEST-EFFORT em memoria ----
 // ATENCAO: isso vive so na memoria da instancia da function. Reseta a cada cold
@@ -125,6 +126,15 @@ export default async function handler(req, res) {
     res.status(400).json({ error: 'Dados muito longos. Resuma seu pedido.' }); return;
   }
 
+  const canal = data.origem ?? '';
+  const detalhe = canal === 'Outro' ? (data.outraOrigem ?? '') : '';
+  if ((canal !== '' && !CANAIS.includes(canal)) || typeof detalhe !== 'string' ||
+      detalhe.length > 53 || /[\x00-\x1f\x7f]/.test(detalhe)) {
+    res.status(400).json({ error: 'Origem de contato inválida.' });
+    return;
+  }
+  const origem = detalhe.trim() ? 'Outro: ' + detalhe.trim() : canal || 'Pedido de conversa';
+
   // ---- Anti-abuso c) RATE LIMIT best-effort, FASE 1: peek read-only. ----
   // So contem flood. O slot so e gravado (rateCommit) depois do envio principal
   // ser aceito pelo Hub. Falha do Hub libera retry; SMTP é somente cópia.
@@ -148,7 +158,7 @@ export default async function handler(req, res) {
   reserve(inflightByEmail, email);
 
   try {
-  const noHub = await enviarAoHub({ nome, email, origem: 'Pedido de conversa', respostas: {
+  const noHub = await enviarAoHub({ nome, email, origem, respostas: {
     Empresa: empresa, Cargo: cargo,
     ...Object.fromEntries((motivo.match(/[\s\S]{1,1000}/g) || ['']).map((trecho, i) => [`O que trava (${i + 1})`, trecho])),
     Origem: ORIGEM, 'Página': pageUrl,

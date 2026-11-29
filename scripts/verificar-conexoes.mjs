@@ -72,11 +72,25 @@ try {
   assert.equal((await chamar(diagnostico, { nome: 'PDF legado', email: 'pdf@example.invalid' })).data.leadSaved, true);
   assert.equal((await chamar(agendar, { nome: 'Agenda', email: 'agenda@example.invalid', empresa: 'Empresa', motivo: 'x'.repeat(2500) })).data.leadSaved, true);
   assert.equal(envios.at(-1).respostas['O que trava (3)'].length, 500);
+  assert.equal(envios.at(-1).origem, 'Pedido de conversa');
+  for (const origem of ['Google', 'ChatGPT ou outra IA', 'Instagram', 'LinkedIn', 'Indicação', 'Outro']) {
+    const lead = { nome: 'Agenda', email: randomUUID() + '@example.invalid', empresa: 'Empresa', origem, outraOrigem: ' Feira ' };
+    assert.equal((await chamar(agendar, lead)).data.leadSaved, true);
+    assert.equal(envios.at(-1).origem, origem === 'Outro' ? 'Outro: Feira' : origem);
+    assert.equal(envios.at(-1).respostas.Origem, 'Diagnostico do Gargalo');
+  }
+  const pedidoOutro = { nome: 'Agenda', email: 'outro@example.invalid', empresa: 'Empresa', origem: 'Outro' };
+  const enviosAntes = envios.length;
+  assert.equal((await chamar(agendar, { ...pedidoOutro, origem: 'inexistente' })).code, 400);
+  assert.equal((await chamar(agendar, { ...pedidoOutro, outraOrigem: 'x'.repeat(54) })).code, 400);
+  assert.equal(envios.length, enviosAntes);
+  assert.equal((await chamar(agendar, pedidoOutro)).data.leadSaved, true);
+  assert.equal(envios.at(-1).origem, 'Outro');
   assert.equal((await chamar(quiz, { company: 'Empresa', priority: 'Atendimento' })).data.leadSaved, true);
   hubFalha = true;
   assert.equal((await chamar(agendar, { nome: 'Agenda', email: 'falha@example.invalid', empresa: 'Empresa' })).code, 503);
   assert.equal((await chamar(quiz, { company: 'Empresa' })).code, 503);
-  console.log('Conexões: 15 cenários OK; notas do servidor, consentimento, limites, retry, SMTP independente e três entradas no Hub.');
+  console.log('Conexões OK: notas do servidor, consentimento, limites, retry, SMTP independente, origem do contato e três entradas no Hub.');
 } finally {
   globalThis.fetch = originalFetch; nodemailer.createTransport = originalTransport;
   for (const key of Object.keys(process.env)) if (!(key in ambiente)) delete process.env[key];
