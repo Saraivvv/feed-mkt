@@ -682,7 +682,7 @@ ${cards}
             >FEED MARKETING E COMUNICAÇÃO</strong
           ><br />© 2026 FEED MKT. Todos os direitos reservados.
         </p>
-        <p><a href="/">agenciafeed.com</a></p>
+        <p><a href="/a-feed/">A Feed em fatos</a> · <a href="/">agenciafeed.com</a></p>
       </div>
     </main>
   </body>
@@ -1518,7 +1518,7 @@ ${plannedCards}
             >FEED MARKETING E COMUNICAÇÃO</strong
           ><br />© 2026 FEED MKT. Todos os direitos reservados.
         </p>
-        <p><a href="/">agenciafeed.com</a></p>
+        <p><a href="/a-feed/">A Feed em fatos</a> · <a href="/">agenciafeed.com</a></p>
       </div>
     </main>
   </body>
@@ -2084,7 +2084,7 @@ ${cards}
             >FEED MARKETING E COMUNICAÇÃO</strong
           ><br />© 2026 FEED MKT. Todos os direitos reservados.
         </p>
-        <p><a href="/">agenciafeed.com</a></p>
+        <p><a href="/a-feed/">A Feed em fatos</a> · <a href="/">agenciafeed.com</a></p>
       </div>
     </main>
   </body>

@@ -2,6 +2,7 @@
 <html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
+    <link rel="canonical" href="https://agenciafeed.com/agendar/" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="shortcut icon" type="image/svg+xml" href="/favicon.svg" />
@@ -237,6 +238,9 @@
         color: rgba(244, 245, 240, 0.7);
         margin-bottom: 7px;
       }
+      .field[hidden] { display: none; }
+      .field select option { background: #141414; }
+      .field select,
       .field input,
       .field textarea {
         width: 100%;
@@ -260,6 +264,7 @@
         color: rgba(244, 245, 240, 0.32);
         font-weight: 300;
       }
+      .field select:focus,
       .field input:focus,
       .field textarea:focus {
         outline: none;
@@ -499,6 +504,22 @@
             </div>
 
             <div class="field">
+              <label for="origem">Como você conheceu a Feed? <span class="opt">(opcional)</span></label>
+              <select id="origem" name="origem">
+                <option value="">Selecione</option>
+                <option>Google</option>
+                <option>ChatGPT ou outra IA</option>
+                <option>Instagram</option>
+                <option>LinkedIn</option>
+                <option>Indicação</option>
+                <option>Outro</option>
+              </select>
+            </div>
+            <div class="field" id="campo-outra-origem" hidden>
+              <label for="outra-origem">Onde conheceu a Feed? <span class="opt">(opcional)</span></label>
+              <input id="outra-origem" name="outraOrigem" maxlength="53" />
+            </div>
+            <div class="field">
               <label for="motivo">O que mais trava sua operação hoje? <span class="opt">(opcional)</span></label>
               <textarea
                 id="motivo"
@@ -535,7 +556,7 @@
 
     <footer>
       Feed, IA, marca e soluções para empresas. &nbsp;·&nbsp;
-      <a href="/privacidade.html">Privacidade</a>
+      <a href="/a-feed/">A Feed em fatos</a> · <a href="/privacidade.html">Privacidade</a>
     </footer>
 
     <script>
@@ -553,6 +574,13 @@
         var emailEl = document.getElementById("email");
         var empresaEl = document.getElementById("empresa");
         var cargoEl = document.getElementById("cargo");
+        var origemEl = document.getElementById("origem");
+        var outraOrigemEl = document.getElementById("outra-origem");
+        function atualizarOutraOrigem() {
+          document.getElementById("campo-outra-origem").hidden = origemEl.value !== "Outro";
+        }
+        origemEl.addEventListener("change", atualizarOutraOrigem);
+        atualizarOutraOrigem();
         var motivoEl = document.getElementById("motivo");
         var hpEl = document.getElementById("site");
 
@@ -598,6 +626,8 @@
           emailEl.disabled = true;
           empresaEl.disabled = true;
           cargoEl.disabled = true;
+          origemEl.disabled = true;
+          outraOrigemEl.disabled = true;
           motivoEl.disabled = true;
           btn.textContent = "Enviando...";
 
@@ -610,6 +640,8 @@
                 email: email,
                 empresa: empresa,
                 cargo: cargo,
+                origem: origemEl.value,
+                outraOrigem: origemEl.value === "Outro" ? outraOrigemEl.value.trim() : "",
                 motivo: motivo,
                 site: hpEl ? hpEl.value : "",
                 pageUrl: window.location.href,
@@ -636,6 +668,8 @@
                 emailEl.disabled = false;
                 empresaEl.disabled = false;
                 cargoEl.disabled = false;
+                origemEl.disabled = false;
+                outraOrigemEl.disabled = false;
                 motivoEl.disabled = false;
                 btn.textContent = "Quero conversar";
                 showError(
