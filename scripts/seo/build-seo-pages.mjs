@@ -1,6 +1,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { whatsappPage, whatsappBody } from "./whatsapp-service.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const PUBLIC_DIR = join(ROOT, "public");
@@ -149,155 +150,7 @@ const pages = [
     ctaButton: "Quero o diagnóstico",
     ctaHref: "/diagnostico/",
   },
-  {
-    slug: "automacao-whatsapp",
-    type: "service",
-    lastmod: "2026-11-28",
-    title: "Atendimento no WhatsApp com IA para pequenas empresas | Feed",
-    h1: "Atendimento no WhatsApp que responde rápido sem parecer robô",
-    eyebrow: "Serviço",
-    description:
-      "Atendimento no WhatsApp para pequenas empresas: responde rápido, qualifica e passa para uma pessoa na hora certa. IA só quando o caso pede. Preço em proposta.",
-    intro:
-      "Atendimento no WhatsApp com IA é colocar a primeira resposta, a triagem e o registro do contato pra rodar sozinhos, e deixar a sua equipe só com a conversa que pede gente. A Feed monta isso pra pequenas e médias empresas: responde o básico na hora, qualifica quem tem perfil de compra e passa pra uma pessoa quando a conversa pede cuidado. Muita coisa se resolve com fluxo simples. A IA entra como adicional quando a conversa é aberta e o fluxo não dá conta. A Feed é de Ribeirão Preto (SP) e atende a região e o resto do Brasil de forma remota.",
-    answer:
-      "A Feed monta o atendimento no WhatsApp da sua empresa: resposta na hora pro básico, qualificação do lead e uma pessoa assumindo quando a conversa pede. IA entra se fizer sentido.",
-    primaryCta: "Quero o diagnóstico",
-    primaryHref: "/diagnostico/",
-    breadcrumbName: "Automação de WhatsApp com IA",
-    sections: [
-      {
-        h2: "Pra quem é",
-        paragraphs: [
-          "Pro dono de PME que virou o atendente principal da própria empresa: o celular não para, a resposta sai quando dá e a venda esfria no intervalo. Sinais de que o WhatsApp virou gargalo:",
-        ],
-        list: [
-          "A empresa recebe as mesmas perguntas todos os dias.",
-          "O time demora pra responder contato novo.",
-          "Lead some porque ninguém faz follow-up.",
-          "O atendimento depende de uma pessoa que sabe tudo de cabeça.",
-        ],
-        after: ["Se chegam poucas mensagens e o time responde bem, ainda não é a hora. Primeiro organiza o atendimento."],
-      },
-      {
-        h2: "O que entra no atendimento",
-        list: [
-          "**Resposta pras perguntas frequentes,** na hora, inclusive fora do horário.",
-          "**Qualificação do lead** antes de chegar no time comercial.",
-          "**Passagem pra uma pessoa** quando aparece objeção, negociação ou exceção.",
-          "**Registro do que importa** no CRM, na agenda ou na planilha.",
-        ],
-        after: [
-          "Exemplo: o cliente pergunta às 22h se tem horário na quinta. O atendimento responde, pergunta o que ele precisa e deixa o pedido registrado. De manhã, a sua equipe abre a conversa já sabendo o que fazer.",
-        ],
-      },
-      {
-        h2: "Fluxo simples ou IA?",
-        paragraphs: ["Depende do tipo de dúvida que chega no seu WhatsApp:"],
-        list: [
-          "**Fluxo simples** segue roteiro fixo. Serve pra horário, endereço, documentos e direcionamento inicial. Trava quando o cliente foge das opções.",
-          "**IA** lê o que o cliente escreveu, responde no contexto da empresa e sabe a hora de chamar uma pessoa. Faz sentido quando a conversa varia, mas ainda tem padrão.",
-        ],
-        after: [
-          "Na Feed, a IA é adicional opcional: entra na proposta só se o seu atendimento pedir e, quando entra, aparece como item à parte e muda o valor. Pra decidir com calma, leia [chatbot ou agente de IA no WhatsApp](/blog/agente-ia-whatsapp-vale-a-pena/).",
-        ],
-      },
-      {
-        h2: "Conta oficial ou o número que você já usa?",
-        paragraphs: [
-          "Existem duas formas de ligar a automação ao WhatsApp. A conta oficial para empresas costuma ser escolhida quando o volume é alto ou várias pessoas atendem ao mesmo tempo. Conectar o WhatsApp que a empresa já usa costuma ser escolhido quando o atendimento roda num número só e a equipe quer continuar no aplicativo que conhece. Não existe resposta única: a escolha depende do volume e do que precisa integrar.",
-        ],
-      },
-      {
-        h2: "O que continua com a sua equipe",
-        paragraphs: [
-          "Negociação complexa, reclamação séria, exceção comercial e conversa emocional. A automação não tenta fingir que resolve tudo. Ela tira o repetitivo da frente e entrega a conversa pra quem decide.",
-        ],
-      },
-      {
-        h2: "Como a Feed faz",
-        list: [
-          "**Começa pelo gargalo,** não pela ferramenta.",
-          "**Escreve as regras com você:** o que é respondido sozinho, o que não é e quando uma pessoa assume.",
-          "**Organiza as informações do negócio** que o atendimento usa: oferta, regras e limites do que pode ser respondido.",
-          "**Conecta ao que a empresa já usa:** WhatsApp, CRM, agenda e planilhas, sem trocar sistema.",
-          "**Testa antes de abrir pro cliente.**",
-          "**Passa a conversa com resumo e contexto:** quem assume já recebe um resumo do que foi dito e o contexto do cliente, e atende com mais acerto.",
-          "**Implementa e treina quem vai usar.** O acompanhamento depois da entrega entra quando o projeto tem manutenção.",
-        ],
-      },
-      {
-        h2: "Onde a sua equipe acompanha: o Feed Hub",
-        paragraphs: [
-          "A sua equipe atende o WhatsApp pelo [Feed Hub](/feed-hub/), o app da Feed, e acompanha o funil de vendas no mesmo lugar.",
-          "Quando a conversa pede gente, o Agente passa para a equipe com o resumo anotado, e ninguém pergunta de novo. A conversa vira oportunidade numa etapa do funil e o aviso chega no celular.",
-        ],
-        closing: ["Um exemplo de operação montada assim está no [caso Foajupe](/cases/foajupe/)."],
-      },
-      {
-        h2: "Como saber se valeu",
-        paragraphs: [
-          "Antes de começar, anote por uma semana: quantas mensagens novas chegam por dia, quanto tempo a empresa demora pra responder e quantas conversas ficam sem próximo passo. Depois, compare tempo de resposta, agendamentos, orçamentos enviados e vendas recuperadas. Sem esse ponto de partida, qualquer resultado vira opinião. Se a dúvida ainda é se vale a pena pra sua empresa, leia [automação de WhatsApp para pequena empresa: quando vale a pena](/blog/automacao-whatsapp-pequena-empresa/) e [como medir perda de vendas por demora no atendimento](/blog/como-medir-perda-vendas-demora-atendimento/).",
-        ],
-      },
-      {
-        h2: "Quanto custa",
-        paragraphs: [
-          "O preço é personalizado: sai numa proposta, depois de entender o seu atendimento. A Feed trabalha de dois jeitos, e a proposta diz qual faz sentido: implementação mais manutenção, quando o atendimento precisa de acompanhamento depois de entregue, ou serviço pontual, com pagamento único, quando o trabalho tem começo, meio e fim. Se entrar IA, ela aparece como item à parte e muda o valor. As condições ficam no contrato. O que compõe o preço está em [quanto custa](/quanto-custa/).",
-        ],
-      },
-      {
-        h2: "Do primeiro contato até o atendimento no ar",
-        ordered: true,
-        list: [
-          "**Diagnóstico do Gargalo.** Você conversa com o Tuiê, o assistente de IA da Feed, em agenciafeed.com/diagnostico: são oito perguntas, em cerca de 3 minutos, e o resultado aparece antes de qualquer contato.",
-          "**Conversa com o Guilherme** sobre o seu atendimento, incluindo se IA faz sentido ou não.",
-          "**Proposta personalizada,** com problema, entrega, limites, prazo e valor no papel.",
-          "**Implementação.** O prazo depende da clareza das respostas, das integrações e do volume de exceções, e vem escrito na proposta.",
-        ],
-      },
-    ],
-    faqId: true,
-    faqs: [
-      ["Quem faz automação de atendimento no WhatsApp com IA?", "A Feed é uma agência de Ribeirão Preto (SP) que monta automação de atendimento no WhatsApp pra pequenas e médias empresas: resposta imediata, qualificação de leads e transferência pra uma pessoa quando a conversa pede. A IA entra como adicional quando faz sentido pro negócio. Atende a região de Ribeirão Preto e Bebedouro e empresas de todo o Brasil de forma remota."],
-      ["Automação de WhatsApp irrita cliente?", "Irrita quando é rígida e burra. Uma automação bem feita resolve o simples, deixa claro quando chama uma pessoa e evita resposta genérica. O cliente não se irrita porque existe automação. Ele se irrita quando a automação impede a solução."],
-      ["A automação substitui o atendente?", "Não. Ela reduz repetição, organiza contexto e acelera a triagem. Conversa delicada, negociação e exceção continuam com o time."],
-      ["Preciso de IA ou um fluxo simples resolve?", "Depende do tipo de dúvida que chega. Dúvida padronizada, como horário, endereço e documentos, aceita fluxo simples. Conversa aberta, em que o cliente escreve do jeito dele, pede IA. Na Feed, a IA é um adicional opcional: entra na proposta só se o seu atendimento pedir e, quando entra, muda o valor."],
-      ["O que a automação faz no atendimento?", "Responde as perguntas frequentes, qualifica o lead antes de chegar no time comercial, passa a conversa pra uma pessoa quando aparece objeção, negociação ou exceção, e registra as informações importantes no CRM, na agenda ou na planilha."],
-      ["Preciso de conta oficial do WhatsApp ou dá pra usar o número que já tenho?", "Existem as duas formas. A conta oficial para empresas costuma ser escolhida quando o volume é alto ou várias pessoas atendem ao mesmo tempo. Conectar o WhatsApp que a empresa já usa costuma ser escolhido quando o atendimento roda num número só e a equipe quer continuar no aplicativo que conhece. A escolha depende do volume e do que precisa integrar."],
-      ["Preciso ter CRM antes de automatizar?", "Não. Dá pra começar registrando em planilha e evoluir depois. O que não pode faltar é alguém pra assumir a conversa qualificada, senão a automação só acelera a chegada de um lead que ninguém atende."],
-      ["Quanto tempo leva para implementar?", "Depende da clareza das respostas, das integrações e do volume de exceções. O prazo vem escrito na proposta, antes de começar."],
-      ["Quanto custa automatizar o atendimento no WhatsApp?", "Na Feed, o preço é personalizado e sai numa proposta, depois de entender o seu atendimento. A Feed trabalha de dois jeitos: implementação mais manutenção, quando a solução precisa de acompanhamento depois de entregue, ou serviço pontual, com pagamento único. Se entrar IA, ela aparece como item à parte e muda o valor. O que compõe o preço está em [agenciafeed.com/quanto-custa](/quanto-custa/)."],
-      ["Como começo com a Feed?", "Pelo Diagnóstico do Gargalo: você conversa com o Tuiê, o assistente de IA da Feed, responde oito perguntas e vê o resultado antes de deixar contato. Depois, se fizer sentido, conversa com o Guilherme sobre o seu atendimento. Comece em [agenciafeed.com/diagnostico](/diagnostico/)."],
-    ],
-    schemaNodes: [
-      {
-        "@context": "https://schema.org",
-        "@type": "Service",
-        "@id": `${SITE}/automacao-whatsapp/#service`,
-        name: "Automação de atendimento no WhatsApp para pequenas e médias empresas",
-        headline: "Atendimento no WhatsApp que responde rápido sem parecer robô",
-        serviceType: "Automação de atendimento no WhatsApp, com IA como adicional opcional",
-        description:
-          "A Feed monta automação de atendimento no WhatsApp para pequenas e médias empresas: resposta imediata às perguntas frequentes, qualificação de leads, transferência para uma pessoa quando a conversa pede e registro no CRM, na agenda ou na planilha. IA entra como adicional quando faz sentido. Preço personalizado, definido em proposta.",
-        url: `${SITE}/automacao-whatsapp/`,
-        inLanguage: "pt-BR",
-        provider: { "@id": `${SITE}/#organization` },
-        audience: { "@type": "BusinessAudience", name: "Donos e gestores de pequenas e médias empresas" },
-        areaServed: AREA_SERVED,
-      },
-    ],
-    ctaTitle: "Quantas mensagens ficaram sem resposta hoje?",
-    ctaText: "Comece pelo Diagnóstico do Gargalo. Você conversa com o Tuiê, vê o resultado antes de deixar contato e depois conversa com o Guilherme sobre o seu atendimento.",
-    ctaButton: "Quero o diagnóstico",
-    ctaHref: "/diagnostico/",
-    related: ["feed-hub", "cases/foajupe", "ia-para-pequenas-empresas", "agentes-de-ia", "diagnostico-ia-empresa"],
-    relatedPosts: [
-      ["/blog/automacao-whatsapp-pequena-empresa/", "Automação de WhatsApp: quando vale a pena"],
-      ["/blog/agente-ia-whatsapp-vale-a-pena/", "Agente de IA no WhatsApp vale para sua empresa?"],
-      ["/blog/como-medir-perda-vendas-demora-atendimento/", "Como medir perda de vendas por demora no atendimento"],
-    ],
-  },
+  whatsappPage(SITE, AREA_SERVED),
   {
     slug: "agentes-de-ia",
     type: "service",
@@ -1050,15 +903,8 @@ function pageSchema(page) {
   ];
 }
 
-function renderPage(page) {
+function renderHead(page) {
   const canonical = `${SITE}/${page.slug}/`;
-  const related = page.related
-    .map((slug) => {
-      const item = pages.find((p) => p.slug === slug);
-      return `<a href="${linkFor(slug)}">${esc((item.relatedLabel || item.h1).replace(/\.$/, ""))}</a>`;
-    })
-    .join("");
-
   return `<!doctype html>
 <html lang="pt-BR">
   <head>
@@ -1066,10 +912,10 @@ function renderPage(page) {
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="shortcut icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    ${page.stylesheet ? `<link rel="stylesheet" href="${page.stylesheet}" />` : `<link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;500;700;800;900&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="/seo-pages.css" />
+    <link rel="stylesheet" href="/seo-pages.css" />`}
     <title>${esc(page.title)}</title>
     <meta name="description" content="${esc(page.description)}" />
     <link rel="canonical" href="${canonical}" />
@@ -1089,7 +935,18 @@ function renderPage(page) {
     <script type="application/ld+json">
 ${JSON.stringify(pageSchema(page), null, 2)}
     </script>
-  </head>
+  </head>`;
+}
+
+function renderPage(page) {
+  if (page.slug === "automacao-whatsapp") return renderHead(page) + whatsappBody(page, esc, inline);
+  const related = page.related
+    .map((slug) => {
+      const item = pages.find((p) => p.slug === slug);
+      return `<a href="${linkFor(slug)}">${esc((item.relatedLabel || item.h1).replace(/\.$/, ""))}</a>`;
+    })
+    .join("");
+  return renderHead(page) + `
   <body>
     <main class="shell">
       <header class="top">
