@@ -5,6 +5,7 @@ seoTitle: "CRM com IA para pequena empresa | Feed"
 description: "Antes de contratar um CRM com IA, entenda o que uma pequena empresa precisa medir, organizar e automatizar para vender melhor."
 date: 2026-07-28
 publishAt: 2026-07-28
+dateModified: 2026-11-28
 keyword: CRM com IA para pequena empresa
 category: Vendas e operação
 stage: Já uso ferramentas
@@ -122,6 +123,12 @@ Olhe quatro coisas depois de um mês:
 
 Se o número de oportunidades sem próximo passo cai, o CRM pegou. Se sobe, o time voltou para o WhatsApp solto e o problema é de rotina, não de ferramenta.
 
+## Um exemplo de funil simples: o Feed Hub
+
+Nos projetos da Feed, o funil fica no [Feed Hub](/feed-hub/), o app que a equipe usa no celular. A conversa do WhatsApp vira oportunidade numa etapa do funil, quem sumiu ganha acompanhamento automático e a proposta sai em PDF. Quando um contato esfria, o aviso chega no celular.
+
+O funil e o CRM da Foajupe, cliente da Feed, rodam no Feed Hub, com proposta em PDF. Veja o [caso Foajupe](/cases/foajupe/).
+
 ## Perguntas frequentes
 
 **Preciso de CRM ou dá para começar com planilha?**
@@ -137,4 +144,4 @@ As ferramentas vão de plano gratuito a plano pago por usuário. O custo maior c
 Quase nunca. Se o problema é rotina e campo demais, a ferramenta nova vira o mesmo abandono em três meses. Simplifique etapas e campos primeiro, depois avalie a troca.
 
 **Por onde começo se vendo tudo pelo WhatsApp?**
-Pelo registro automático da conversa e por um funil de cinco etapas. Resolvido isso, o resto do CRM entra sozinho. Se quiser conversar sobre o seu funil, comece pelo [Diagnóstico do Gargalo](/diagnostico): o PDF chega no seu e-mail e depois vem a conversa com o Guilherme.
+Pelo registro automático da conversa e por um funil de cinco etapas. Resolvido isso, o resto do CRM entra sozinho. Se quiser conversar sobre o seu funil, comece pelo [Diagnóstico do Gargalo](/diagnostico/): você conversa com o Tuiê, o assistente de IA da Feed, vê o resultado antes de deixar contato e depois vem a conversa com o Guilherme.

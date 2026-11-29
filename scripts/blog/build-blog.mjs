@@ -277,7 +277,7 @@ function renderPost(template, post, posts = []) {
     .replaceAll("{{POST_CONTENT}}", post.html)
     .replaceAll("{{RELATED_POSTS}}", related)
     .replaceAll("{{CTA_TITLE}}", esc(post.ctaTitle || "Quer saber o que faz sentido pro seu negócio?"))
-    .replaceAll("{{CTA_TEXT}}", esc(post.ctaText || "A Feed faz um diagnóstico gratuito do gargalo da sua operação. Você recebe o PDF do Diagnóstico do Gargalo por e-mail e conversa com o Guilherme sobre ele."))
+    .replaceAll("{{CTA_TEXT}}", esc(post.ctaText || "A Feed faz um diagnóstico gratuito do gargalo da sua operação. Você conversa com o Tuiê, vê o resultado antes de deixar contato e depois, se fizer sentido, conversa com o Guilherme."))
     .replaceAll("{{CTA_HREF}}", post.ctaHref || "/#contato")
     .replaceAll("{{CTA_BUTTON}}", esc(post.ctaButton || "Diagnóstico gratuito"));
 }
@@ -662,7 +662,7 @@ ${cards}
       <aside class="blog-cta">
         <h2>Quer saber o que faz sentido pro seu negócio?</h2>
         <p>
-          A Feed faz um diagnóstico gratuito do gargalo da sua operação. Você recebe o PDF do Diagnóstico do Gargalo por e-mail e conversa com o Guilherme sobre ele.
+          A Feed faz um diagnóstico gratuito do gargalo da sua operação. Você conversa com o Tuiê, vê o resultado antes de deixar contato e depois, se fizer sentido, conversa com o Guilherme.
         </p>
         <div class="blog-cta-actions">
           <a class="btn-diagnostico" href="/#contato">Diagnóstico gratuito</a>
@@ -1498,7 +1498,7 @@ ${plannedCards}
       <aside class="blog-cta">
         <h2>Quer saber o que faz sentido pro seu negócio?</h2>
         <p>
-          A Feed faz um diagnóstico gratuito do gargalo da sua operação. Você recebe o PDF do Diagnóstico do Gargalo por e-mail e conversa com o Guilherme sobre ele.
+          A Feed faz um diagnóstico gratuito do gargalo da sua operação. Você conversa com o Tuiê, vê o resultado antes de deixar contato e depois, se fizer sentido, conversa com o Guilherme.
         </p>
         <div class="blog-cta-actions">
           <a class="btn-diagnostico" href="/#contato">Diagnóstico gratuito</a>
@@ -2070,7 +2070,7 @@ ${cards}
       <aside class="cta">
         <h2>Quer saber o que faz sentido para sua empresa?</h2>
         <p>
-          A Feed faz um diagnóstico gratuito do gargalo da sua operação. Você recebe o PDF do Diagnóstico do Gargalo por e-mail e conversa com o Guilherme sobre ele.
+          A Feed faz um diagnóstico gratuito do gargalo da sua operação. Você conversa com o Tuiê, vê o resultado antes de deixar contato e depois, se fizer sentido, conversa com o Guilherme.
         </p>
         <div class="cta-actions">
           <a class="button" href="/#contato">Diagnóstico gratuito</a>
@@ -2113,7 +2113,7 @@ function atualizarSitemap(posts) {
     ...posts.map(
       (p) => `  <url>
     <loc>${SITE}/blog/${p.slug}/</loc>
-    <lastmod>${p.date}</lastmod>
+    <lastmod>${p.dateModified || p.date}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>`

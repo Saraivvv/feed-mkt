@@ -5,6 +5,7 @@ seoTitle: "Como escolher fornecedor de IA | Feed"
 description: "Perguntas para avaliar agência, consultoria ou freelancer antes de contratar um projeto de IA para pequena empresa."
 date: 2026-08-13
 publishAt: 2026-08-13
+dateModified: 2026-11-28
 keyword: como escolher fornecedor de IA
 category: Decisão de investimento
 stage: Estou avaliando IA
@@ -105,7 +106,7 @@ Quando você preenche essa tabela, a proposta vaga se revela sozinha: ela deixa 
 
 Peça três coisas concretas. A primeira é uma demonstração com informação da sua empresa, não com exemplo genérico. Mande dez perguntas reais que seus clientes fazem e veja o que o sistema responde.
 
-A segunda é referência de cliente parecido, de preferência do mesmo porte. Não precisa ser do mesmo setor, precisa ser da mesma complexidade de operação.
+A segunda é referência de cliente parecido, de preferência do mesmo porte. Não precisa ser do mesmo setor, precisa ser da mesma complexidade de operação. Caso publicado também serve de ponto de partida para essa conversa: o da Feed é o [caso Foajupe](/cases/foajupe/), com o que foi entregue e o depoimento do dono da empresa em áudio.
 
 A terceira é o plano de saída. Se o projeto não der certo em três meses, o que acontece? Quem fica com a base de conhecimento, os fluxos e o histórico de conversas? Fornecedor que trata essa pergunta com naturalidade costuma ser o mesmo que entrega.
 
@@ -135,4 +136,4 @@ Nem sempre, mas exige explicação. Costuma significar escopo menor, ferramenta 
 Pergunte quem atende, em qual canal e com qual prazo. Peça o nome da pessoa responsável, não só o da empresa. E confirme se manutenção está no contrato ou se será cobrada por demanda.
 
 **E se eu não souber avaliar a resposta técnica?**
-Peça a explicação em termos de operação: o que muda no dia a dia da equipe, o que o cliente vai sentir, quem faz o quê. Quem entende de verdade consegue explicar sem jargão. Na Feed, essa conversa é com o Guilherme, depois do [Diagnóstico do Gargalo](/diagnostico) que chega em PDF no seu e-mail.
+Peça a explicação em termos de operação: o que muda no dia a dia da equipe, o que o cliente vai sentir, quem faz o quê. Quem entende de verdade consegue explicar sem jargão. Na Feed, essa conversa é com o Guilherme, depois do [Diagnóstico do Gargalo](/diagnostico/), que você faz com o Tuiê, o assistente de IA da Feed, e vê o resultado antes de deixar contato.

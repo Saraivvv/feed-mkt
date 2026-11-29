@@ -121,7 +121,7 @@ Nada disto está na página. Cada item entra quando houver a resposta.
 5. **Pode citar o cliente pelo nome? ENTROU em 13/11/2026**, com o nome, a marca, duas frases e o áudio do Adriano. **Falta a autorização dele por escrito antes de subir.** Detalhes em "Caso Foajupe (13/11/2026)".
 
 Para confirmar junto:
-- Canal e horário de suporte. **RESOLVIDO em 13/11/2026:** de segunda a sexta, das 8h às 20h, pelo WhatsApp e pelo telefone. Entrou no FAQ, no rodapé e no `contactPoint` do JSON-LD.
+- Canal e horário de suporte. **RESOLVIDO em 13/11/2026:** de segunda a sexta, das 9h às 17h (validado pelo Guilherme em 28/11/2026; antes constava 8h às 20h), pelo WhatsApp e pelo telefone. Entrou no FAQ, no rodapé e no `contactPoint` do JSON-LD.
 - Google Meu Negócio: falta o link do perfil, ou a decisão de criar o perfil se ele ainda não existir.
 - Se o manual da marca é mesmo a entrega padrão do serviço de branding.
 - Números reais de um cliente de tráfego ou de redes, com autorização, para trocar o painel de exemplo.

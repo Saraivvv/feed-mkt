@@ -20,9 +20,9 @@ cardTakeaway: "Veja como escolher automações internas que economizam horas sem
 difficulty: "Médio"
 ctaVariant: diagnostico-operacao
 ctaTitle: "Qual tarefa a sua equipe repete toda semana?"
-ctaText: "Comece pelo Diagnóstico do Gargalo. Ele chega no seu e-mail na hora, e depois você conversa com o Guilherme sobre o seu caso."
+ctaText: "Comece pelo Diagnóstico do Gargalo. Você conversa com o Tuiê, vê o resultado antes de deixar contato e depois conversa com o Guilherme sobre o seu caso."
 ctaButton: "Quero o diagnóstico"
-ctaHref: /diagnostico
+ctaHref: /diagnostico/
 faqLinks: html
 serviceName: "Automação de processos internos para pequenas e médias empresas"
 serviceType: "Automação de processos com IA como adicional opcional"
@@ -159,4 +159,4 @@ Meça antes de começar: quantas vezes por semana acontece, quanto tempo consome
 Não é esse o objetivo. Ela tira a parte repetitiva, e a pessoa passa a conferir e aprovar em vez de digitar.
 
 **Como começo com a Feed?**
-O primeiro passo é o [Diagnóstico do Gargalo](/diagnostico): um PDF que chega no seu e-mail na hora, e depois, se fizer sentido, uma conversa com o Guilherme sobre o seu caso.
+O primeiro passo é o [Diagnóstico do Gargalo](/diagnostico/): uma conversa com o Tuiê, o assistente de IA da Feed, em que você vê o resultado antes de deixar contato, e depois, se fizer sentido, uma conversa com o Guilherme sobre o seu caso.

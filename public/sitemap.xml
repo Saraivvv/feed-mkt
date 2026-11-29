@@ -2,13 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://agenciafeed.com/</loc>
-    <lastmod>2026-07-05</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://agenciafeed.com/privacidade.html</loc>
-    <lastmod>2026-07-05</lastmod>
+    <lastmod>2026-10-21</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
@@ -68,7 +68,7 @@
   </url>
   <url>
     <loc>https://agenciafeed.com/blog/como-escolher-fornecedor-ia/</loc>
-    <lastmod>2026-08-13</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -92,19 +92,19 @@
   </url>
   <url>
     <loc>https://agenciafeed.com/blog/calcular-roi-automacao-ia/</loc>
-    <lastmod>2026-07-30</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://agenciafeed.com/blog/crm-ia-pequena-empresa/</loc>
-    <lastmod>2026-07-28</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://agenciafeed.com/blog/automacao-processos-internos-ia/</loc>
-    <lastmod>2026-07-23</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -134,7 +134,7 @@
   </url>
   <url>
     <loc>https://agenciafeed.com/blog/automacao-whatsapp-pequena-empresa/</loc>
-    <lastmod>2026-07-07</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -146,37 +146,49 @@
   </url>
   <url>
     <loc>https://agenciafeed.com/automacao-whatsapp/</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://agenciafeed.com/agentes-de-ia/</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://agenciafeed.com/diagnostico-ia-empresa/</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://agenciafeed.com/agencia-de-ia-ribeirao-preto/</loc>
-    <lastmod>2026-07-06</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://agenciafeed.com/agencia-de-marketing-bebedouro/</loc>
-    <lastmod>2026-07-06</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://agenciafeed.com/quanto-custa/</loc>
     <lastmod>2026-10-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://agenciafeed.com/feed-hub/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://agenciafeed.com/cases/foajupe/</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
