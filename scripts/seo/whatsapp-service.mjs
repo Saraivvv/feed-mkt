@@ -35,7 +35,7 @@ export function whatsappPage(site, areaServed) {
   // Páginas irmãs e llms.txt já usam este texto para apontar ao serviço.
   const existingLabel = "Atendimento no WhatsApp que responde rápido sem parecer robô";
   return {
-    slug, h1, description, type: "service", lastmod: "2026-11-28",
+    slug, h1, description, type: "service", lastmod: "2026-11-29",
     title: "Atendimento no WhatsApp com IA para PMEs | Feed",
     relatedLabel: existingLabel, llmsLabel: existingLabel,
     stylesheet: "/automacao-whatsapp/servico.css",
@@ -126,6 +126,16 @@ export function whatsappBody(page, esc, inline) {
     <a class="link" href="/blog/como-medir-perda-vendas-demora-atendimento/">Como medir perdas de vendas por demora no atendimento →</a></div></div></section>
   <aside class="case"><div class="wrap spread"><div><p class="eyebrow">Caso Foajupe</p><h2>WhatsApp e vendas no mesmo fluxo.</h2></div><div class="prose"><p>Para a Foajupe, a Feed montou o agente de IA no WhatsApp e o funil de vendas com CRM no Feed Hub. O caso público apresenta as entregas e o depoimento do dono, em áudio e texto.</p>
     <a class="link" href="/crm-para-whatsapp/">Ver o CRM para WhatsApp do pedido à proposta →</a> <a class="link" href="/cases/foajupe/">Conhecer o caso Foajupe →</a> <a class="link" href="/feed-hub/">Ver como funciona o Feed Hub →</a></div></div></aside>
+  <section class="paper"><div class="wrap prose answer-section"><h2>Quanto custa um bot para WhatsApp Business?</h2>
+    <p>O custo de um bot para WhatsApp Business depende do que ele precisa resolver. Um menu para direcionar pedidos tem um escopo diferente de uma triagem que interpreta dúvidas e consulta informações da empresa. A Feed avalia o atendimento no diagnóstico e apresenta uma proposta com as entregas e a manutenção previstas.</p>
+    <ol><li>Defina quais pedidos o bot recebe.</li><li>Identifique quando uma pessoa deve responder.</li><li>Confira se a proposta inclui manutenção.</li></ol>
+    <p><a href="/quanto-custa/">Confira como a Feed compõe o preço</a> e <a href="/agendar/">agende o diagnóstico</a>.</p>
+  </div></section>
+  <section class="paper"><div class="wrap prose answer-section"><h2>Como fazer um chatbot no WhatsApp Business?</h2>
+    <p>Para fazer um chatbot no WhatsApp Business, desenhe primeiro o caminho de uma conversa frequente. Se o cliente pede orçamento, decida quais informações reunir, como reconhecer um pedido incompleto e para quem encaminhá-lo. Na implantação, teste também mensagens que fogem do roteiro e facilite o acesso a uma pessoa.</p>
+    <ol><li>Escreva a pergunta de abertura.</li><li>Prepare um caminho para respostas inesperadas.</li><li>Confirme quem assume cada tipo de pedido.</li></ol>
+    <p>Veja também <a href="/blog/agente-ia-whatsapp-vale-a-pena/">como ativar e testar um agente de IA no WhatsApp</a>.</p>
+  </div></section>
   <section class="paper" id="perguntas"><div class="wrap spread" id="faq"><div><p class="eyebrow">Antes de contratar</p><h2>Perguntas frequentes.</h2></div><div class="faq">${page.faqs.map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${inline(a)}</p></details>`).join("")}</div></div></section>
   <section class="closing"><div class="wrap spread"><h2>Qual pedido mais trava o seu atendimento?</h2><div class="prose"><p>Traga um exemplo para a conversa. A Feed avalia onde uma regra resolve, onde a IA ajuda e em que ponto a sua equipe precisa assumir.</p>
     <div class="actions"><a class="btn dark" href="/agendar/">Agendar uma conversa</a><a class="btn outline" href="/diagnostico/">Fazer diagnóstico grátis</a></div></div></div></section></main>

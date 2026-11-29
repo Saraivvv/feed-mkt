@@ -85,3 +85,5 @@ footer{padding:25px 0;background:var(--paper)}footer .wrap{justify-content:space
  @keyframes arrive{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
  @keyframes handoff{from{opacity:.78;transform:translateX(-6px)}to{opacity:1;transform:none}}
 }
+
+.answer-section{max-width:74ch}.answer-section h2{margin-bottom:18px}.answer-section ol{margin:16px 0;padding-left:1.45em}
