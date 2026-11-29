@@ -129,4 +129,4 @@ Existe, e a Feed atende a região de forma remota e presencial quando o projeto 
 Depende do formato, de ferramenta pronta por assinatura até projeto sob medida. Na Feed, o valor sai numa proposta personalizada, depois de uma conversa sobre a sua operação. Para a maioria das empresas da região, o piloto de atendimento é o formato com retorno mais rápido.
 
 **Como sei se o meu caso tem retorno?**
-Meça uma semana de atendimento e conte quantas conversas ficaram sem próximo passo. Esse número costuma responder a pergunta sozinho. Se quiser seguir com a Feed, o [Diagnóstico do Gargalo](/diagnostico) chega em PDF no seu e-mail, e depois vem a conversa com o Guilherme.
+Meça uma semana de atendimento e conte quantas conversas ficaram sem próximo passo. Esse número costuma responder a pergunta sozinho. Se quiser seguir com a Feed, o [Diagnóstico do Gargalo](/diagnostico/) é uma conversa com o Tuiê, o assistente de IA da Feed, em que você vê o resultado antes de deixar contato, e depois vem a conversa com o Guilherme.

@@ -45,7 +45,7 @@ const pages = [
     answer:
       "A gente começa pelo gargalo, não pela ferramenta. Muita coisa se resolve com automação e processo bem desenhado; a IA entra como adicional quando faz sentido pro negócio.",
     primaryCta: "Quero o diagnóstico",
-    primaryHref: "/diagnostico",
+    primaryHref: "/diagnostico/",
     sections: [
       {
         h2: "Pra quem é",
@@ -96,7 +96,7 @@ const pages = [
         h2: "Do primeiro contato até a proposta",
         ordered: true,
         list: [
-          "**Diagnóstico do Gargalo.** Você deixa nome e e-mail em agenciafeed.com/diagnostico e recebe o PDF no seu e-mail na hora.",
+          "**Diagnóstico do Gargalo.** Você conversa com o Tuiê, o assistente de IA da Feed, em agenciafeed.com/diagnostico: são oito perguntas, em cerca de 3 minutos, e o resultado aparece antes de qualquer contato.",
           "**Conversa com o Guilherme** sobre o seu caso, incluindo se IA faz sentido ou não.",
           "**Proposta personalizada,** com problema, entrega, limites, prazo e valor no papel.",
           "**Implementação.** O prazo depende da clareza das respostas, das integrações e do volume de exceções, e vem escrito na proposta.",
@@ -113,7 +113,7 @@ const pages = [
       ["Quanto custa?", "O preço é personalizado e sai numa proposta, depois de uma conversa sobre o seu caso. A Feed trabalha de dois jeitos: implementação mais manutenção, ou serviço pontual com pagamento único. IA, se entrar, é adicional e muda o valor. O que compõe o preço está em [agenciafeed.com/quanto-custa](/quanto-custa/)."],
       ["Em quanto tempo fica pronto?", "O prazo depende da clareza das respostas, das integrações e do volume de exceções, e vem escrito na proposta."],
       ["A Feed atende só Ribeirão Preto?", "Não. A base é Ribeirão Preto e Bebedouro, com atendimento em Barretos, Jaboticabal, Sertãozinho e região, e no resto do Brasil de forma remota."],
-      ["Como começo?", "Pelo Diagnóstico do Gargalo: você deixa nome e e-mail e recebe o PDF no seu e-mail na hora. Depois, se fizer sentido, conversa com o Guilherme sobre o seu caso. Comece em [agenciafeed.com/diagnostico](/diagnostico)."],
+      ["Como começo?", "Pelo Diagnóstico do Gargalo: você conversa com o Tuiê, o assistente de IA da Feed, responde oito perguntas e vê o resultado antes de deixar contato. Depois, se fizer sentido, conversa com o Guilherme sobre o seu caso. Comece em [agenciafeed.com/diagnostico](/diagnostico/)."],
     ],
     schemaNodes: [
       {
@@ -139,31 +139,31 @@ const pages = [
         areaServed: AREA_SERVED,
       },
     ],
-    related: ["automacao-whatsapp", "agentes-de-ia", "diagnostico-ia-empresa", "agencia-de-ia-ribeirao-preto"],
+    related: ["automacao-whatsapp", "agentes-de-ia", "feed-hub", "cases/foajupe", "diagnostico-ia-empresa", "agencia-de-ia-ribeirao-preto"],
     relatedPosts: [
       ["/quanto-custa/", "Quanto custa automação e IA para pequena empresa"],
       ["/blog/primeiro-processo-automatizar-pme/", "Como escolher o primeiro processo para automatizar"],
     ],
     ctaTitle: "Quer saber onde a sua empresa trava?",
-    ctaText: "Comece pelo Diagnóstico do Gargalo. Ele chega no seu e-mail na hora, e depois você conversa com o Guilherme sobre o seu caso.",
+    ctaText: "Comece pelo Diagnóstico do Gargalo. Você conversa com o Tuiê, vê o resultado antes de deixar contato e depois conversa com o Guilherme sobre o seu caso.",
     ctaButton: "Quero o diagnóstico",
-    ctaHref: "/diagnostico",
+    ctaHref: "/diagnostico/",
   },
   {
     slug: "automacao-whatsapp",
     type: "service",
-    lastmod: "2026-10-22",
+    lastmod: "2026-11-28",
     title: "Atendimento no WhatsApp com IA para pequenas empresas | Feed",
     h1: "Atendimento no WhatsApp que responde rápido sem parecer robô",
     eyebrow: "Serviço",
     description:
-      "A Feed monta o atendimento no WhatsApp da pequena empresa: responde o básico na hora, qualifica o lead e chama uma pessoa quando a conversa pede. IA entra quando faz sentido.",
+      "Atendimento no WhatsApp para pequenas empresas: responde rápido, qualifica e passa para uma pessoa na hora certa. IA só quando o caso pede. Preço em proposta.",
     intro:
       "Atendimento no WhatsApp com IA é colocar a primeira resposta, a triagem e o registro do contato pra rodar sozinhos, e deixar a sua equipe só com a conversa que pede gente. A Feed monta isso pra pequenas e médias empresas: responde o básico na hora, qualifica quem tem perfil de compra e passa pra uma pessoa quando a conversa pede cuidado. Muita coisa se resolve com fluxo simples. A IA entra como adicional quando a conversa é aberta e o fluxo não dá conta. A Feed é de Ribeirão Preto (SP) e atende a região e o resto do Brasil de forma remota.",
     answer:
       "A Feed monta o atendimento no WhatsApp da sua empresa: resposta na hora pro básico, qualificação do lead e uma pessoa assumindo quando a conversa pede. IA entra se fizer sentido.",
     primaryCta: "Quero o diagnóstico",
-    primaryHref: "/diagnostico",
+    primaryHref: "/diagnostico/",
     breadcrumbName: "Automação de WhatsApp com IA",
     sections: [
       {
@@ -227,6 +227,14 @@ const pages = [
         ],
       },
       {
+        h2: "Onde a sua equipe acompanha: o Feed Hub",
+        paragraphs: [
+          "A sua equipe atende o WhatsApp pelo [Feed Hub](/feed-hub/), o app da Feed, e acompanha o funil de vendas no mesmo lugar.",
+          "Quando a conversa pede gente, o Agente passa para a equipe com o resumo anotado, e ninguém pergunta de novo. A conversa vira oportunidade numa etapa do funil e o aviso chega no celular.",
+        ],
+        closing: ["Um exemplo de operação montada assim está no [caso Foajupe](/cases/foajupe/)."],
+      },
+      {
         h2: "Como saber se valeu",
         paragraphs: [
           "Antes de começar, anote por uma semana: quantas mensagens novas chegam por dia, quanto tempo a empresa demora pra responder e quantas conversas ficam sem próximo passo. Depois, compare tempo de resposta, agendamentos, orçamentos enviados e vendas recuperadas. Sem esse ponto de partida, qualquer resultado vira opinião. Se a dúvida ainda é se vale a pena pra sua empresa, leia [automação de WhatsApp para pequena empresa: quando vale a pena](/blog/automacao-whatsapp-pequena-empresa/) e [como medir perda de vendas por demora no atendimento](/blog/como-medir-perda-vendas-demora-atendimento/).",
@@ -242,7 +250,7 @@ const pages = [
         h2: "Do primeiro contato até o atendimento no ar",
         ordered: true,
         list: [
-          "**Diagnóstico do Gargalo.** Você deixa nome e e-mail em agenciafeed.com/diagnostico e recebe o PDF no seu e-mail na hora.",
+          "**Diagnóstico do Gargalo.** Você conversa com o Tuiê, o assistente de IA da Feed, em agenciafeed.com/diagnostico: são oito perguntas, em cerca de 3 minutos, e o resultado aparece antes de qualquer contato.",
           "**Conversa com o Guilherme** sobre o seu atendimento, incluindo se IA faz sentido ou não.",
           "**Proposta personalizada,** com problema, entrega, limites, prazo e valor no papel.",
           "**Implementação.** O prazo depende da clareza das respostas, das integrações e do volume de exceções, e vem escrito na proposta.",
@@ -260,7 +268,7 @@ const pages = [
       ["Preciso ter CRM antes de automatizar?", "Não. Dá pra começar registrando em planilha e evoluir depois. O que não pode faltar é alguém pra assumir a conversa qualificada, senão a automação só acelera a chegada de um lead que ninguém atende."],
       ["Quanto tempo leva para implementar?", "Depende da clareza das respostas, das integrações e do volume de exceções. O prazo vem escrito na proposta, antes de começar."],
       ["Quanto custa automatizar o atendimento no WhatsApp?", "Na Feed, o preço é personalizado e sai numa proposta, depois de entender o seu atendimento. A Feed trabalha de dois jeitos: implementação mais manutenção, quando a solução precisa de acompanhamento depois de entregue, ou serviço pontual, com pagamento único. Se entrar IA, ela aparece como item à parte e muda o valor. O que compõe o preço está em [agenciafeed.com/quanto-custa](/quanto-custa/)."],
-      ["Como começo com a Feed?", "Pelo Diagnóstico do Gargalo: você deixa nome e e-mail e recebe o PDF no seu e-mail na hora. Depois, se fizer sentido, conversa com o Guilherme sobre o seu atendimento. Comece em [agenciafeed.com/diagnostico](/diagnostico)."],
+      ["Como começo com a Feed?", "Pelo Diagnóstico do Gargalo: você conversa com o Tuiê, o assistente de IA da Feed, responde oito perguntas e vê o resultado antes de deixar contato. Depois, se fizer sentido, conversa com o Guilherme sobre o seu atendimento. Comece em [agenciafeed.com/diagnostico](/diagnostico/)."],
     ],
     schemaNodes: [
       {
@@ -280,10 +288,10 @@ const pages = [
       },
     ],
     ctaTitle: "Quantas mensagens ficaram sem resposta hoje?",
-    ctaText: "Comece pelo Diagnóstico do Gargalo. Ele chega no seu e-mail na hora, e depois você conversa com o Guilherme sobre o seu atendimento.",
+    ctaText: "Comece pelo Diagnóstico do Gargalo. Você conversa com o Tuiê, vê o resultado antes de deixar contato e depois conversa com o Guilherme sobre o seu atendimento.",
     ctaButton: "Quero o diagnóstico",
-    ctaHref: "/diagnostico",
-    related: ["ia-para-pequenas-empresas", "agentes-de-ia", "diagnostico-ia-empresa"],
+    ctaHref: "/diagnostico/",
+    related: ["feed-hub", "cases/foajupe", "ia-para-pequenas-empresas", "agentes-de-ia", "diagnostico-ia-empresa"],
     relatedPosts: [
       ["/blog/automacao-whatsapp-pequena-empresa/", "Automação de WhatsApp: quando vale a pena"],
       ["/blog/agente-ia-whatsapp-vale-a-pena/", "Agente de IA no WhatsApp vale para sua empresa?"],
@@ -296,13 +304,13 @@ const pages = [
     title: "Agentes de IA para empresas e PMEs | Feed",
     h1: "Agentes de IA treinados no contexto da sua empresa.",
     eyebrow: "Serviço",
-    lastmod: "2026-10-22",
+    lastmod: "2026-11-28",
     description:
-      "Agentes de IA para pequenas e médias empresas: atendimento, vendas, operação, conteúdo e processos internos, treinados no contexto do negócio. Na Feed, o agente é adicional opcional e o preço sai em proposta.",
+      "Agentes de IA para pequenas e médias empresas, treinados no contexto do negócio: atendimento, vendas e operação. Adicional opcional, com preço em proposta.",
     intro:
       "Agente de IA bom não é um chat genérico. Ele precisa conhecer a oferta, os processos, as regras de atendimento e os limites do que pode responder. Na Feed, ele é um adicional: entra na proposta só quando o seu caso pede.",
     primaryCta: "Quero o diagnóstico",
-    primaryHref: "/diagnostico",
+    primaryHref: "/diagnostico/",
     answer:
       "Agente de IA é um assistente treinado na oferta, nas regras e nos limites da sua empresa. Na Feed, ele entra como adicional opcional, só quando o caso pede, e muda o valor da proposta.",
     serviceName: "Implementação de agentes de IA para empresas (adicional opcional)",
@@ -326,13 +334,31 @@ const pages = [
       ["Agente de IA pode errar?", "Pode, por isso o projeto precisa de limites, revisão de respostas críticas, base confiável e passagem para humano nos casos certos."],
       ["Um agente de IA precisa integrar com sistemas?", "Nem sempre no começo. A integração faz sentido quando o agente precisa consultar ou registrar dados em CRM, agenda, planilhas ou plataformas internas."],
       ["Quanto custa um agente de IA?", "O preço é personalizado e sai numa proposta, depois de entender o seu caso. O agente aparece como item à parte. A Feed trabalha de dois jeitos: implementação mais manutenção, ou serviço pontual com pagamento único. O que compõe o preço está em agenciafeed.com/quanto-custa."],
-      ["Como começo?", "Pelo Diagnóstico do Gargalo: você deixa nome e e-mail em agenciafeed.com/diagnostico e recebe o PDF no seu e-mail na hora. Depois, se fizer sentido, conversa com o Guilherme sobre o seu caso, incluindo se um agente faz sentido ou não."],
+      ["Como começo?", "Pelo Diagnóstico do Gargalo: você conversa com o Tuiê, o assistente de IA da Feed, em agenciafeed.com/diagnostico, responde oito perguntas e vê o resultado antes de deixar contato. Depois, se fizer sentido, conversa com o Guilherme sobre o seu caso, incluindo se um agente faz sentido ou não."],
     ],
     ctaTitle: "Quer saber se a sua empresa precisa de um agente?",
-    ctaText: "Comece pelo Diagnóstico do Gargalo. Ele chega no seu e-mail na hora, e depois você conversa com o Guilherme sobre o seu caso.",
+    ctaText: "Comece pelo Diagnóstico do Gargalo. Você conversa com o Tuiê, vê o resultado antes de deixar contato e depois conversa com o Guilherme sobre o seu caso.",
     ctaButton: "Quero o diagnóstico",
-    ctaHref: "/diagnostico",
-    related: ["ia-para-pequenas-empresas", "automacao-whatsapp", "diagnostico-ia-empresa"],
+    ctaHref: "/diagnostico/",
+    extraSections: [
+      {
+        h2: "Atendimento, tarefa sob medida ou apoio interno",
+        list: [
+          "**Agente de atendimento.** Responde no WhatsApp, entende o pedido e passa para a equipe com o resumo pronto. Está descrito em [atendimento no WhatsApp](/automacao-whatsapp/).",
+          "**Agente para uma tarefa da empresa.** Você pede pelo chat, do jeito que pediria para alguém da equipe. Exemplos de pedido: calcular um frete por quilômetro ou listar quem está com pagamento atrasado. São exemplos de demonstração, não casos de clientes.",
+          "**Agente interno.** Consulta documentos, processos e informações da empresa para apoiar a equipe.",
+        ],
+        closing: ["Em todos os casos, o agente tem regras escritas, limites do que pode responder e passagem para uma pessoa quando a conversa pede."],
+      },
+      {
+        h2: "Onde a equipe acompanha",
+        paragraphs: [
+          "Quando o agente atende clientes, a equipe acompanha pelo [Feed Hub](/feed-hub/): atende o WhatsApp, vê o funil de vendas e recebe aviso no celular.",
+          "Na Foajupe, o Agente de IA no WhatsApp roda junto com o funil e o CRM no Feed Hub. [Ver o caso Foajupe](/cases/foajupe/).",
+        ],
+      },
+    ],
+    related: ["feed-hub", "ia-para-pequenas-empresas", "automacao-whatsapp", "diagnostico-ia-empresa"],
     relatedPosts: [
       ["/blog/agente-ia-whatsapp-vale-a-pena/", "Agente de IA no WhatsApp vale para sua empresa?"],
       ["/blog/dados-desorganizados-ia-responde-mal/", "Dados desorganizados fazem a IA responder mal"],
@@ -342,42 +368,44 @@ const pages = [
   {
     slug: "diagnostico-ia-empresa",
     type: "service",
-    lastmod: "2026-10-22",
+    lastmod: "2026-11-28",
     title: "Diagnóstico do Gargalo para pequenas empresas | Feed",
     h1: "Descubra onde a sua operação trava antes de pensar em IA.",
     eyebrow: "Diagnóstico gratuito",
     description:
-      "O Diagnóstico do Gargalo da Feed é um PDF gratuito que chega no seu e-mail na hora e ajuda a ver onde a empresa ainda depende de você. Depois, se fizer sentido, uma conversa com o Guilherme.",
+      "O Diagnóstico do Gargalo da Feed é uma conversa gratuita com o Tuiê: oito perguntas, cerca de 3 minutos, e o resultado aparece antes de você deixar contato.",
     intro:
-      "Antes de comprar ferramenta ou montar agente, vale enxergar onde a empresa trava. O Diagnóstico do Gargalo é um material curto e direto que chega no seu e-mail na hora. Depois, se fizer sentido, você conversa com o Guilherme sobre o seu caso.",
+      "Antes de comprar ferramenta ou montar agente, vale enxergar onde a empresa trava. No Diagnóstico do Gargalo, você conversa com o Tuiê, o assistente de IA da Feed, e vê o resultado sem cadastro. Depois, se fizer sentido, você conversa com o Guilherme sobre o seu caso.",
     primaryCta: "Quero o diagnóstico",
-    primaryHref: "/diagnostico",
+    primaryHref: "/diagnostico/",
     answer:
-      "O Diagnóstico do Gargalo é um PDF gratuito. Você deixa nome e e-mail e ele chega no seu e-mail na hora. Depois, se fizer sentido, você conversa com o Guilherme.",
+      "O Diagnóstico do Gargalo é uma conversa gratuita com o Tuiê, o assistente de IA da Feed. São oito perguntas, em cerca de 3 minutos, e o resultado aparece antes de você deixar contato. Depois, se quiser, você recebe o PDF complementar e pede para o Guilherme olhar o seu caso.",
     serviceName: "Diagnóstico do Gargalo (gratuito)",
-    bulletsTitle: "O que o material ajuda você a enxergar",
+    bulletsTitle: "O que o diagnóstico ajuda você a enxergar",
     bullets: [
-      "Onde a operação para quando você não está por perto.",
-      "Os pontos que mais consomem seu tempo hoje.",
-      "O primeiro passo pra tirar a empresa das suas costas.",
+      "Quanto tempo o contato espera por uma resposta e onde a conversa para.",
+      "Como a empresa retoma quem sumiu e onde ficam os próximos passos.",
+      "Quanto da rotina ainda depende de você.",
     ],
     decisionTitle: "Como funciona",
     decisions: [
-      "Você deixa nome e e-mail em agenciafeed.com/diagnostico.",
-      "O PDF chega no seu e-mail na hora.",
-      "Se fizer sentido, você conversa com o Guilherme sobre o seu caso.",
+      "Você conversa com o Tuiê, o assistente de IA da Feed, em agenciafeed.com/diagnostico: oito perguntas, em cerca de 3 minutos.",
+      "O resultado aparece na tela, sem cadastro: o gargalo principal, uma nota de 0 a 10 para cada uma das cinco áreas (atendimento, atração de clientes, presença, vendas e acompanhamento, dependência do dono) e um primeiro passo para hoje.",
+      "Se quiser, você deixa nome e e-mail para receber o PDF complementar e pedir que o Guilherme olhe o seu caso.",
       "Se virar projeto, ele vem numa proposta personalizada, com escopo, prazo e valor no papel. IA só entra se fizer sentido, como adicional.",
     ],
     faqs: [
-      ["O diagnóstico é gratuito mesmo?", "Sim. Você deixa nome e e-mail e recebe o Diagnóstico do Gargalo em PDF, no seu e-mail, na hora."],
-      ["Preciso já saber o que quero automatizar?", "Não. O material ajuda a enxergar onde a operação trava. Se fizer sentido, a conversa com o Guilherme vem depois."],
+      ["O diagnóstico é gratuito mesmo?", "Sim. A conversa com o Tuiê e o resultado não custam nada e não pedem cadastro. O PDF complementar também é gratuito."],
+      ["Quem é o Tuiê?", "O Tuiê é o assistente de IA da Feed. Ele faz as oito perguntas do diagnóstico e mostra o resultado. A conversa sobre o seu caso é com o Guilherme."],
+      ["O que é o PDF do Diagnóstico do Gargalo?", "É um exercício complementar, que você recebe se deixar nome e e-mail depois do resultado. Ele não é um relatório personalizado das suas respostas."],
+      ["Preciso já saber o que quero automatizar?", "Não. O diagnóstico ajuda a enxergar onde a operação trava. Se fizer sentido, a conversa com o Guilherme vem depois."],
       ["O diagnóstico já diz se eu preciso de IA?", "Não. Ele ajuda a ver onde a operação trava. Se IA faz sentido ou não é assunto da conversa com o Guilherme, e, se entrar, ela aparece como adicional na proposta."],
       ["O diagnóstico serve para empresas pequenas?", "Sim. Ele foi pensado pro dono de pequena e média empresa que virou o gargalo da própria operação."],
     ],
     ctaTitle: "Quer saber o quanto a sua empresa ainda depende de você?",
-    ctaText: "Receba o Diagnóstico do Gargalo. Ele chega no seu e-mail na hora, e depois você conversa com o Guilherme sobre o seu caso.",
+    ctaText: "Faça o Diagnóstico do Gargalo com o Tuiê. Você vê o resultado antes de deixar contato e depois, se fizer sentido, conversa com o Guilherme sobre o seu caso.",
     ctaButton: "Quero o diagnóstico",
-    ctaHref: "/diagnostico",
+    ctaHref: "/diagnostico/",
     related: ["ia-para-pequenas-empresas", "automacao-whatsapp", "agentes-de-ia"],
     relatedPosts: [
       ["/blog/diagnostico-ia-pequena-empresa/", "Diagnóstico de IA: o que precisa ser analisado"],
@@ -388,6 +416,7 @@ const pages = [
   {
     slug: "agencia-de-ia-ribeirao-preto",
     type: "local",
+    lastmod: "2026-11-28",
     title: "Agência de IA em Ribeirão Preto e região | Feed",
     h1: "Agência de IA em Ribeirão Preto para quem quer resultado, não hype.",
     eyebrow: "Ribeirão Preto e região",
@@ -418,9 +447,25 @@ const pages = [
       ["A Feed atende presencialmente em Ribeirão Preto?", "A maior parte do trabalho é remota, o que deixa o projeto mais ágil e barato. Quando o projeto pede presença, a Feed vai até a empresa na região."],
       ["Vocês atendem empresas fora de Ribeirão Preto?", "Sim. A base é na região de Ribeirão Preto e Bebedouro, e o atendimento remoto cobre todo o Brasil. Cidades vizinhas são atendidas normalmente."],
       ["Minha empresa é pequena, ainda vale usar IA?", "Vale quando existe um gargalo real com repetição e impacto em venda. A Feed começa pequeno justamente para a PME não gastar errado."],
-      ["Quanto custa começar?", "Depende do gargalo. As faixas reais de preço estão no guia de custos, e o diagnóstico gratuito indica o primeiro projeto com melhor retorno."],
+      ["Quanto custa começar?", "Depende do gargalo. O preço é personalizado e sai numa proposta. O que compõe o valor está no guia de custos, e o diagnóstico gratuito ajuda a escolher o primeiro projeto."],
     ],
-    related: ["ia-para-pequenas-empresas", "automacao-whatsapp", "agentes-de-ia"],
+    extraSections: [
+      {
+        h2: "Quem atende e onde",
+        paragraphs: [
+          "A Feed Marketing e Comunicação é uma agência de dois sócios: Guilherme cuida da operação e da IA; Roseane, do administrativo.",
+          "O atendimento é presencial em Ribeirão Preto, Bebedouro, Barretos, Jaboticabal, Sertãozinho e região, quando faz sentido. Para o resto do Brasil, é remoto.",
+        ],
+      },
+      {
+        h2: "Uma operação que já roda com a Feed",
+        paragraphs: [
+          "A Foajupe compra carro ou caminhão com pendência: financiamento em aberto, multa ou restrição. Para ela, a Feed montou marca e manual, site, Agente de IA no WhatsApp, funil e CRM no [Feed Hub](/feed-hub/), redes sociais e material para TV.",
+          "[Ver o caso Foajupe](/cases/foajupe/).",
+        ],
+      },
+    ],
+    related: ["feed-hub", "ia-para-pequenas-empresas", "automacao-whatsapp", "agentes-de-ia"],
     relatedPosts: [
       ["/blog/ia-para-pme-guia-pratico/", "IA para PME: guia prático para começar"],
       ["/quanto-custa/", "Quanto custa automação e IA para pequena empresa"],
@@ -430,6 +475,7 @@ const pages = [
   {
     slug: "agencia-de-marketing-bebedouro",
     type: "local",
+    lastmod: "2026-11-28",
     title: "Agência de marketing e IA em Bebedouro | Feed",
     h1: "Agência de marketing e IA em Bebedouro para PME que precisa vender mais.",
     eyebrow: "Bebedouro e região",
@@ -462,7 +508,16 @@ const pages = [
       ["Serve para comércio e serviço local?", "Sim. O foco é PME da região com operação travada, que precisa de solução prática e rápida, não de projeto grande demais."],
       ["Como começa?", "Pelo diagnóstico gratuito. A Feed olha marketing e operação, mostra onde a venda escapa e indica o primeiro passo com maior retorno."],
     ],
-    related: ["ia-para-pequenas-empresas", "diagnostico-ia-empresa", "automacao-whatsapp"],
+    extraSections: [
+      {
+        h2: "Marketing e operação no mesmo lugar",
+        paragraphs: [
+          "Na Foajupe, a Feed cuida da marca e do manual, do site, das redes sociais no Instagram e no Facebook e do material para TV, além do atendimento no WhatsApp e do funil de vendas. [Ver o caso Foajupe](/cases/foajupe/).",
+          "A equipe acompanha atendimento, funil e aprovação de posts pelo [Feed Hub](/feed-hub/), o app da Feed.",
+        ],
+      },
+    ],
+    related: ["feed-hub", "ia-para-pequenas-empresas", "diagnostico-ia-empresa", "automacao-whatsapp"],
     relatedPosts: [
       ["/blog/ia-para-pme-guia-pratico/", "IA para PME: guia prático para começar"],
       ["/quanto-custa/", "Quanto custa automação e IA para pequena empresa"],
@@ -481,11 +536,11 @@ const pages = [
     description:
       "Na Feed, o preço é personalizado. Veja o que compõe o valor, quando a IA entra como adicional e como sair com uma proposta feita para a sua empresa.",
     intro:
-      "Na Feed, o preço é personalizado. A gente não vende pacote fechado pelo site: primeiro entende onde a sua operação trava, depois monta uma proposta com o escopo, o prazo e o valor do seu caso. O valor depende de quantos sistemas a gente conecta, do volume de atendimento e de quão organizadas estão as informações da empresa. A IA é um adicional opcional: entra só se fizer sentido pro seu negócio e, quando entra, muda o valor da proposta. O primeiro passo é gratuito: o Diagnóstico do Gargalo por e-mail e uma conversa com o Guilherme.",
+      "Na Feed, o preço é personalizado. A gente não vende pacote fechado pelo site: primeiro entende onde a sua operação trava, depois monta uma proposta com o escopo, o prazo e o valor do seu caso. O valor depende de quantos sistemas a gente conecta, do volume de atendimento e de quão organizadas estão as informações da empresa. A IA é um adicional opcional: entra só se fizer sentido pro seu negócio e, quando entra, muda o valor da proposta. O primeiro passo é gratuito: o Diagnóstico do Gargalo, uma conversa com o Tuiê em que você vê o resultado antes de deixar contato, e depois uma conversa com o Guilherme.",
     answer: "O preço é personalizado: sai numa proposta feita pro seu caso, depois do diagnóstico gratuito e de uma conversa com o Guilherme.",
     answerNote: "Sem tabela de preço. A IA é adicional opcional e, quando entra, muda o valor da proposta.",
     primaryCta: "Quero o diagnóstico",
-    primaryHref: "/diagnostico",
+    primaryHref: "/diagnostico/",
     secondaryCta: "Ver quando a IA entra no projeto",
     secondaryHref: "/agentes-de-ia/",
     serviceName: "Automação de atendimento e processos para pequenas empresas, com preço personalizado",
@@ -548,7 +603,7 @@ const pages = [
         h2: "Do primeiro contato até a proposta",
         ordered: true,
         list: [
-          "**Diagnóstico do Gargalo.** Você deixa nome e e-mail em [agenciafeed.com/diagnostico](/diagnostico) e recebe o PDF no seu e-mail na hora: onde a operação para quando você não está, o que mais consome seu tempo e o primeiro passo pra tirar a empresa das suas costas.",
+          "**Diagnóstico do Gargalo.** Você conversa com o Tuiê, o assistente de IA da Feed, em [agenciafeed.com/diagnostico](/diagnostico/): responde oito perguntas e vê onde a operação pede atenção, antes de deixar contato. Se quiser, recebe também o PDF complementar por e-mail.",
           "**Conversa com o Guilherme.** Ele entende o seu caso: onde trava, quanto isso custa em tempo e venda, o que já existe na empresa e se IA faz sentido ou não.",
           "**Proposta personalizada.** Problema, o que vai ser entregue, limites, prazo e valor no papel antes de começar. Se tiver IA, ela aparece como item à parte.",
           "**Implementação.** Regras, conexões, organização das informações e teste.",
@@ -567,7 +622,7 @@ const pages = [
       ["Em quanto tempo fica pronto?", "Depende de quão claras estão as respostas, de quantas integrações tem e do volume de exceções. O prazo de cada projeto vem escrito na proposta, antes de começar."],
       ["Preciso de equipe de TI ou trocar meus sistemas?", "Não necessariamente. A gente começa conectando a solução ao que a empresa já usa: WhatsApp, CRM, agenda, planilhas e documentos."],
       ["A Feed atende fora de Ribeirão Preto?", "Atende. A base é Ribeirão Preto e Bebedouro, com atendimento em Barretos, Jaboticabal, Sertãozinho e região, e no resto do Brasil de forma remota."],
-      ["O diagnóstico é gratuito mesmo? O que eu recebo?", "É gratuito. Você deixa nome e e-mail e recebe o Diagnóstico do Gargalo em PDF, no seu e-mail, na hora: onde a operação para quando você não está, o que mais consome seu tempo e o primeiro passo pra tirar a empresa das suas costas. Depois, se fizer sentido, vem a conversa com o Guilherme."],
+      ["O diagnóstico é gratuito mesmo? O que eu recebo?", "É gratuito. Você conversa com o Tuiê, o assistente de IA da Feed, responde oito perguntas e vê na tela onde a operação pede atenção, sem cadastro. Se quiser, recebe também o PDF complementar por e-mail. Depois, se fizer sentido, vem a conversa com o Guilherme."],
     ],
     services: [
       { name: "Automação de atendimento no WhatsApp", description: "Implementação e acompanhamento de automação de atendimento no WhatsApp, com regras do negócio, conexão com agenda, CRM e planilhas, e passagem para humano. Preço personalizado em proposta." },
@@ -575,14 +630,221 @@ const pages = [
       { name: "Agente de IA (adicional opcional)", description: "Agente de IA treinado no contexto da empresa. É um adicional opcional da proposta: entra só se fizer sentido para o negócio e, quando entra, muda o valor da proposta." },
     ],
     areaServed: ["Ribeirão Preto", "Bebedouro", "Barretos", "Jaboticabal", "Sertãozinho"],
-    related: ["automacao-whatsapp", "agentes-de-ia", "ia-para-pequenas-empresas", "diagnostico-ia-empresa"],
+    related: ["automacao-whatsapp", "agentes-de-ia", "feed-hub", "cases/foajupe", "ia-para-pequenas-empresas", "diagnostico-ia-empresa"],
     relatedPosts: [
       ["/blog/calcular-roi-automacao-ia/", "Como calcular ROI de automação com IA na pequena empresa"],
     ],
     ctaTitle: "Quer saber quanto fica no seu caso?",
-    ctaText: "Comece pelo Diagnóstico do Gargalo. Ele chega no seu e-mail na hora, e depois você conversa com o Guilherme pra sair com uma proposta feita pra sua empresa.",
+    ctaText: "Comece pelo Diagnóstico do Gargalo. Você conversa com o Tuiê, vê o resultado antes de deixar contato e depois conversa com o Guilherme pra sair com uma proposta feita pra sua empresa.",
     ctaButton: "Quero o diagnóstico",
-    ctaHref: "/diagnostico",
+    ctaHref: "/diagnostico/",
+  },
+  {
+    slug: "feed-hub",
+    type: "service",
+    lastmod: "2026-11-28",
+    llmsLabel: "Feed Hub, o app da Feed",
+    relatedLabel: "Feed Hub: o app onde a equipe atende, vende e aprova",
+    breadcrumbName: "Feed Hub",
+    title: "Feed Hub: app de atendimento, funil e aprovações | Feed",
+    h1: "Feed Hub: o app onde a sua equipe atende, vende e aprova",
+    eyebrow: "Produto",
+    updated: "Publicado em novembro de 2026.",
+    description:
+      "O Feed Hub é o app da Feed para Android e iPhone: a equipe atende o WhatsApp, acompanha o funil de vendas, aprova posts e orçamentos e recebe avisos no celular.",
+    intro:
+      "O Feed Hub é o app onde a sua equipe atende, vende e aprova tudo o que a Feed instala. Está no Google Play desde 09/11/2026 e na App Store, para iPhone e iPad.",
+    answer:
+      "O Feed Hub é o app da Feed para Android e iPhone. Nele, a equipe atende o WhatsApp, acompanha o funil de vendas, aprova posts e orçamentos e recebe avisos no celular.",
+    answerNote: "Disponível no Google Play e na App Store. O acesso é para empresas clientes, com conta criada pela Feed.",
+    primaryCta: "Quero o diagnóstico",
+    primaryHref: "/diagnostico/",
+    secondaryCta: "Ver no Google Play",
+    secondaryHref: "https://play.google.com/store/apps/details?id=com.agenciafeed.hub",
+    sections: [
+      {
+        h2: "O que a equipe faz no Feed Hub",
+        list: [
+          "**Atende o WhatsApp.** O Agente de IA responde na hora e, quando a conversa pede gente, passa para a equipe com o resumo anotado. Veja [atendimento no WhatsApp](/automacao-whatsapp/).",
+          "**Acompanha o funil de vendas.** A conversa vira oportunidade numa etapa do funil. Quem sumiu ganha acompanhamento automático, e a proposta sai em PDF, pelo celular.",
+          "**Aprova posts e orçamentos.** A peça chega para aprovação. Aprovou, a Feed publica.",
+          "**Recebe aviso no celular.** Chegou cliente, tem post para aprovar ou um contato esfriou: o aviso chega na hora.",
+        ],
+        figures: [
+          { src: "/assets/tela-inicio.webp", width: 1080, height: 2430, alt: "Tela de Início do Feed Hub, com dados de demonstração", caption: "Início: o que precisa de você. Dados de demonstração." },
+          { src: "/assets/tela-atendimento.webp", width: 1080, height: 2430, alt: "Feed Hub no celular, com dados de demonstração: a cliente pergunta no WhatsApp e o Agente responde", caption: "Atendimento. Dados de demonstração." },
+          { src: "/assets/tela-funil.webp", width: 1080, height: 2430, alt: "Tela Funil do Feed Hub, com dados de demonstração", caption: "Funil de vendas. Dados de demonstração." },
+          { src: "/assets/tela-aprovar.webp", width: 1080, height: 2430, alt: "Tela Aprovar do Feed Hub, com dados de demonstração", caption: "Aprovação de posts. Dados de demonstração." },
+        ],
+      },
+      {
+        h2: "Para quem é",
+        paragraphs: [
+          "O Feed Hub é para a equipe das empresas atendidas pela Feed. Ele acompanha o que a Feed instala: atendimento, funil de vendas e redes sociais.",
+          "Cada cliente recebe a plataforma com a própria marca, no navegador e no app. O acesso é para empresas clientes, com conta criada pela Feed.",
+        ],
+      },
+      {
+        h2: "O que mais a plataforma reúne",
+        list: [
+          "CRM com funil de vendas.",
+          "Instagram: aprovação de posts e agendamento.",
+          "Métricas do site, solicitações e financeiro.",
+          "Área de IA, com Agentes que ajudam a equipe em tarefas do dia a dia. Veja [agentes de IA](/agentes-de-ia/).",
+        ],
+      },
+      {
+        h2: "Quem já usa",
+        paragraphs: [
+          "A operação da Foajupe roda com a Feed, com funil e CRM no Feed Hub e proposta em PDF. [Ver o caso Foajupe](/cases/foajupe/).",
+        ],
+      },
+      {
+        h2: "Como começar",
+        paragraphs: [
+          "O Feed Hub acompanha o que a Feed instala na sua empresa. O caminho começa pelo Diagnóstico do Gargalo. Preço e escopo saem numa proposta, depois de uma conversa com o Guilherme. Veja o que compõe o valor em [quanto custa](/quanto-custa/).",
+          "O app está no [Google Play](https://play.google.com/store/apps/details?id=com.agenciafeed.hub) e na [App Store](https://apps.apple.com/br/app/feed-hub/id6836615831).",
+        ],
+      },
+    ],
+    faqs: [
+      ["O que é o Feed Hub?", "O Feed Hub é o app da Feed para Android e iPhone, disponível no Google Play e na App Store. Nele, a equipe atende o WhatsApp, acompanha o funil de vendas, aprova posts e orçamentos e recebe avisos no celular."],
+      ["O Feed Hub tem versão para iPhone?", "Sim. O app está na App Store, para iPhone e iPad, e no Google Play, para Android."],
+      ["Preciso ficar olhando o app o dia todo?", "Não. O Hub avisa no celular quando chega cliente, quando tem post para aprovar ou quando um contato esfriou."],
+      ["O Agente de IA responde sozinho?", "Ele responde na hora e, quando a conversa pede gente, passa para a sua equipe com o resumo pronto."],
+      ["Quanto custa?", "O preço é personalizado e sai numa proposta, depois de uma conversa sobre o seu caso. Veja o que compõe o valor em [quanto custa](/quanto-custa/)."],
+    ],
+    schemaNodes: [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": `${SITE}/feed-hub/#page`,
+        url: `${SITE}/feed-hub/`,
+        name: "Feed Hub: app de atendimento, funil e aprovações | Feed",
+        inLanguage: "pt-BR",
+        about: { "@id": `${SITE}/#feed-hub` },
+        publisher: { "@id": `${SITE}/#organization` },
+        datePublished: "2026-11-28",
+        dateModified: "2026-11-28",
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "MobileApplication",
+        "@id": `${SITE}/#feed-hub`,
+        name: "Feed Hub",
+        description:
+          "Atendimento, vendas e aprovações no celular. O app onde a equipe do cliente da Feed atende o WhatsApp, acompanha o funil, aprova posts e orçamentos e recebe aviso no celular.",
+        operatingSystem: "Android, iOS",
+        applicationCategory: "BusinessApplication",
+        url: "https://play.google.com/store/apps/details?id=com.agenciafeed.hub",
+        installUrl: ["https://play.google.com/store/apps/details?id=com.agenciafeed.hub", "https://apps.apple.com/br/app/feed-hub/id6836615831"],
+        datePublished: "2026-11-09",
+        inLanguage: "pt-BR",
+        mainEntityOfPage: `${SITE}/feed-hub/`,
+        publisher: { "@id": `${SITE}/#organization` },
+      },
+    ],
+    related: ["automacao-whatsapp", "agentes-de-ia", "cases/foajupe", "quanto-custa"],
+    relatedPosts: [
+      ["/blog/crm-ia-pequena-empresa/", "CRM com IA para pequena empresa: o que realmente importa"],
+      ["/blog/follow-up-automatico-sem-parecer-robo/", "Follow-up automático sem parecer robô"],
+    ],
+  },
+  {
+    slug: "cases/foajupe",
+    type: "service",
+    lastmod: "2026-11-28",
+    llmsLabel: "Caso Foajupe",
+    relatedLabel: "Caso Foajupe: o que a Feed montou",
+    breadcrumbName: "Caso Foajupe",
+    title: "Caso Foajupe: operação montada pela Feed | Feed",
+    h1: "Caso Foajupe: marca, site, atendimento e vendas montados pela Feed",
+    eyebrow: "Caso",
+    updated: "Publicado em novembro de 2026.",
+    description:
+      "O que a Feed montou para a Foajupe: marca e manual, site, Agente de IA no WhatsApp, funil e CRM no Feed Hub, redes sociais e material para TV.",
+    intro:
+      "A Foajupe compra carro ou caminhão com pendência: financiamento em aberto, multa ou restrição. Marca, site, atendimento, vendas e redes sociais foram montados e são cuidados pela Feed.",
+    answer:
+      "Para a Foajupe, a Feed montou marca e manual, site, Agente de IA no WhatsApp, funil e CRM no Feed Hub, redes sociais e material para TV.",
+    answerNote: "O depoimento do Adriano, dono da Foajupe, está nesta página, em áudio e em texto.",
+    primaryCta: "Quero o diagnóstico",
+    primaryHref: "/diagnostico/",
+    secondaryCta: "Conhecer o Feed Hub",
+    secondaryHref: "/feed-hub/",
+    sections: [
+      {
+        h2: "O que a Feed montou para a Foajupe",
+        logo: { src: "/assets/foajupe-logo.webp", width: 680, height: 173, alt: "Foajupe" },
+        list: [
+          "**Marca e manual.**",
+          "**Site.**",
+          "**Agente de IA no WhatsApp.** Veja como funciona o [atendimento no WhatsApp](/automacao-whatsapp/).",
+          "**Funil e CRM no Feed Hub,** com proposta em PDF. Conheça o [Feed Hub](/feed-hub/).",
+          "**Redes sociais:** Instagram e Facebook.",
+          "**Material para TV:** merchan na Record Interior SP.",
+        ],
+      },
+      {
+        h2: "O que o cliente diz",
+        quote: { text: "A gente se fala pouco sobre o trabalho, porque roda tudo perfeitamente.", cite: "Adriano, dono da Foajupe" },
+        audio: { src: "/assets/adriano-44s.mp3", label: "Ouça o Adriano · 44 s" },
+        paragraphs: [
+          "Transcrição do áudio de 44 segundos que o Adriano mandou à Feed:",
+          "Fala, Gui. Eu sou meio suspeito pra falar disso, porque, de verdade, eu tô achando o serviço sensacional, cara. Fora de sério. Um monte de coisa que eu tinha vontade de fazer, um monte de coisa que eu tinha em pensamento em fazer e não tinha nem ideia de por onde começava. O Hub, tudo, cara. Sensacional mesmo, de verdade. Obrigado, viu? O serviço aí é top, é diferenciado. E eu não tenho o que falar, cara, de verdade. Fora aí a gratidão pelo trabalho e a parceria. É sensacional mesmo. Tanto é que você pode ver que a gente fala pouco, né? Nós dois, principalmente, a gente se fala pouco sobre o trabalho aí, porque roda tudo perfeitamente.",
+        ],
+      },
+      {
+        h2: "Como seria na sua empresa",
+        ordered: true,
+        list: [
+          "**Diagnóstico do Gargalo,** para ver onde a operação trava.",
+          "**Conversa com o Guilherme** sobre o seu caso.",
+          "**Proposta personalizada,** com problema, entrega, limites, prazo e valor no papel.",
+          "**Implementação,** conectada ao que a empresa já usa.",
+        ],
+      },
+    ],
+    faqs: [
+      ["O que a Feed fez para a Foajupe?", "Marca e manual, site, Agente de IA no WhatsApp, funil e CRM no Feed Hub com proposta em PDF, redes sociais no Instagram e no Facebook e material para TV."],
+      ["A Foajupe usa o Feed Hub?", "Sim. O funil e o CRM da Foajupe rodam no Feed Hub, com proposta em PDF."],
+      ["Quem fala no depoimento?", "O Adriano, dono da Foajupe. A página traz o áudio de 44 segundos que ele mandou à Feed e a transcrição."],
+      ["Dá pra montar uma operação assim na minha empresa?", "Depende de onde a sua operação trava. O caminho começa pelo Diagnóstico do Gargalo e segue para uma conversa com o Guilherme e uma proposta com escopo, prazo e valor."],
+    ],
+    schemaNodes: [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": `${SITE}/cases/foajupe/#page`,
+        url: `${SITE}/cases/foajupe/`,
+        name: "Caso Foajupe: operação montada pela Feed | Feed",
+        inLanguage: "pt-BR",
+        publisher: { "@id": `${SITE}/#organization` },
+        datePublished: "2026-11-28",
+        dateModified: "2026-11-28",
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "@id": `${SITE}/cases/foajupe/#article`,
+        headline: "Caso Foajupe: marca, site, atendimento e vendas montados pela Feed",
+        description:
+          "O que a Feed montou para a Foajupe: marca e manual, site, Agente de IA no WhatsApp, funil e CRM no Feed Hub, redes sociais e material para TV.",
+        inLanguage: "pt-BR",
+        image: `${SITE}/og-image.png`,
+        datePublished: "2026-11-28",
+        dateModified: "2026-11-28",
+        author: { "@id": `${SITE}/#organization` },
+        publisher: { "@id": `${SITE}/#organization` },
+        mainEntityOfPage: { "@id": `${SITE}/cases/foajupe/#page` },
+        about: { "@type": "Organization", name: "Foajupe" },
+        mentions: { "@id": `${SITE}/#feed-hub` },
+      },
+    ],
+    related: ["feed-hub", "automacao-whatsapp", "agentes-de-ia", "agencia-de-ia-ribeirao-preto"],
+    relatedPosts: [
+      ["/blog/como-escolher-fornecedor-ia/", "Como escolher fornecedor de IA sem cair em promessa vazia"],
+    ],
   },
 ];
 
@@ -601,6 +863,29 @@ function inline(value) {
     .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, '<a href="$2">$1</a>');
 }
 
+function renderFigures(figures) {
+  if (!figures || !figures.length) return "";
+  return `<div class="shots">${figures
+    .map(
+      (f) =>
+        `<figure><img src="${f.src}" alt="${esc(f.alt)}" width="${f.width}" height="${f.height}" loading="lazy" decoding="async" /><figcaption>${esc(f.caption)}</figcaption></figure>`
+    )
+    .join("")}</div>`;
+}
+
+function renderQuote(section) {
+  const logo = section.logo
+    ? `<img class="client-logo" src="${section.logo.src}" alt="${esc(section.logo.alt)}" width="${section.logo.width}" height="${section.logo.height}" loading="lazy" decoding="async" />`
+    : "";
+  const quote = section.quote
+    ? `<blockquote class="quote"><p>${esc(section.quote.text)}</p><footer>${esc(section.quote.cite)}</footer></blockquote>`
+    : "";
+  const audio = section.audio
+    ? `<figure class="audio"><figcaption>${esc(section.audio.label)}</figcaption><audio controls preload="none" src="${section.audio.src}"></audio></figure>`
+    : "";
+  return logo + quote + audio;
+}
+
 function renderSection(section) {
   const items = (list, ordered) =>
     list
@@ -613,7 +898,7 @@ function renderSection(section) {
           <h2>${esc(section.h2)}</h2>
         </div>
         <div class="prose-body">
-          ${paras(section.paragraphs)}${items(section.list, section.ordered)}${paras(section.after)}${items(section.list2, section.ordered)}${paras(section.closing)}
+          ${renderQuote(section)}${paras(section.paragraphs)}${items(section.list, section.ordered)}${paras(section.after)}${items(section.list2, section.ordered)}${paras(section.closing)}${renderFigures(section.figures)}
         </div>
       </section>`;
 }
@@ -770,7 +1055,7 @@ function renderPage(page) {
   const related = page.related
     .map((slug) => {
       const item = pages.find((p) => p.slug === slug);
-      return `<a href="${linkFor(slug)}">${esc(item.h1.replace(/\.$/, ""))}</a>`;
+      return `<a href="${linkFor(slug)}">${esc((item.relatedLabel || item.h1).replace(/\.$/, ""))}</a>`;
     })
     .join("");
 
@@ -811,6 +1096,7 @@ ${JSON.stringify(pageSchema(page), null, 2)}
         <a class="brand" href="/" aria-label="Feed"><img src="/brand/feed-logo-simples-branca.png" alt="Feed" /></a>
         <nav aria-label="Navegação principal">
           <a href="/ia-para-pequenas-empresas/">IA para PMEs</a>
+          <a href="/feed-hub/">Feed Hub</a>
           <a href="/blog/">Blog</a>
           <a href="/#contato">Contato</a>
         </nav>
@@ -823,8 +1109,8 @@ ${JSON.stringify(pageSchema(page), null, 2)}
           <p class="updated">${esc(page.updated)}</p>` : ""}
           <p class="intro">${esc(page.intro)}</p>
           <div class="actions">
-            <a class="button" href="${page.primaryHref || "/diagnostico"}">${esc(page.primaryCta)}</a>${page.secondaryHref ? `
-            <a class="text-link" href="${page.secondaryHref}">${esc(page.secondaryCta)}</a>` : ""}
+            <a class="button" href="${page.primaryHref || "/diagnostico/"}">${esc(page.primaryCta)}</a>${page.secondaryHref ? `
+            <a class="text-link" href="${page.secondaryHref}"${page.secondaryHref.startsWith("http") ? ' target="_blank" rel="noopener"' : ""}>${esc(page.secondaryCta)}</a>` : ""}
           </div>
         </div>
         <aside class="answer-box">
@@ -834,7 +1120,7 @@ ${JSON.stringify(pageSchema(page), null, 2)}
         </aside>
       </section>
 
-      ${page.sections ? page.sections.map(renderSection).join("\n\n      ") + "\n" : legacyBlocks(page)}
+      ${page.sections ? page.sections.map(renderSection).join("\n\n      ") + "\n" : legacyBlocks(page) + (page.extraSections ? page.extraSections.map(renderSection).join("\n\n      ") + "\n" : "")}
       <section class="faq">
         <p class="eyebrow">Perguntas frequentes</p>
         <div class="faq-grid">
@@ -860,8 +1146,8 @@ ${JSON.stringify(pageSchema(page), null, 2)}
 
       <aside class="cta">
         <h2>${esc(page.ctaTitle || "Quer saber onde a sua empresa trava?")}</h2>
-        <p>${esc(page.ctaText || "Comece pelo Diagnóstico do Gargalo. Ele chega no seu e-mail na hora, e depois você conversa com o Guilherme sobre o seu caso.")}</p>
-        <a class="button" href="${page.ctaHref || "/diagnostico"}">${esc(page.ctaButton || "Quero o diagnóstico")}</a>
+        <p>${esc(page.ctaText || "Comece pelo Diagnóstico do Gargalo. Você conversa com o Tuiê, vê o resultado antes de deixar contato e depois conversa com o Guilherme sobre o seu caso.")}</p>
+        <a class="button" href="${page.ctaHref || "/diagnostico/"}">${esc(page.ctaButton || "Quero o diagnóstico")}</a>
       </aside>
 
       <footer class="site-nap">
@@ -1090,6 +1376,17 @@ ol li::before {
   .cards, .faq-grid { grid-template-columns: 1fr; }
   .cards article { min-height: 0; }
 }
+.shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 18px; margin-top: 28px; }
+.shots figure { margin: 0; }
+.shots img { display: block; width: 100%; height: auto; border-radius: 18px; border: 1px solid var(--line); background: var(--surface); }
+.shots figcaption { margin-top: 10px; color: var(--muted); font-size: 0.86rem; line-height: 1.4; }
+.quote { margin: 0 0 22px; padding: 22px 24px; border-left: 3px solid var(--orange); border-radius: 0 14px 14px 0; background: var(--surface); }
+.quote p { margin: 0; color: var(--white); font-size: 1.18rem; line-height: 1.5; }
+.quote footer { margin-top: 12px; color: var(--muted); font-size: 0.92rem; }
+.audio { margin: 0 0 22px; }
+.audio figcaption { margin-bottom: 8px; color: var(--muted); font-size: 0.9rem; }
+.audio audio { width: 100%; }
+.client-logo { display: block; width: 170px; max-width: 60%; height: auto; margin-bottom: 20px; }
 `;
 }
 

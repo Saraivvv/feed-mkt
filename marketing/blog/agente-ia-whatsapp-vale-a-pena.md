@@ -122,4 +122,6 @@ Percebe quando a resposta é genérica ou quando ele foge do roteiro e o sistema
 Não. Dá para começar registrando em planilha e evoluir depois. O que não pode faltar é alguém para assumir a conversa qualificada, senão o agente só acelera a chegada de um lead que ninguém atende.
 
 **Como sei se meu volume justifica?**
-Meça uma semana real de atendimento: quantas mensagens chegam, quantas ficam mais de uma hora sem resposta e quantas conversas morrem sem próximo passo. Se o buraco aparece já nessa semana, o volume justifica. O primeiro passo com a Feed é o [Diagnóstico do Gargalo](/diagnostico): um PDF no seu e-mail, na hora, e depois uma conversa com o Guilherme, se fizer sentido.
+Meça uma semana real de atendimento: quantas mensagens chegam, quantas ficam mais de uma hora sem resposta e quantas conversas morrem sem próximo passo. Se o buraco aparece já nessa semana, o volume justifica. O primeiro passo com a Feed é o [Diagnóstico do Gargalo](/diagnostico/): uma conversa com o Tuiê, o assistente de IA da Feed, em que você vê o resultado antes de deixar contato, e depois uma conversa com o Guilherme, se fizer sentido.
+
+Veja como a equipe da Foajupe usa o [Feed Hub](/feed-hub/) para acompanhar o atendimento no WhatsApp e o funil de vendas no [caso Foajupe](/cases/foajupe/).
