@@ -45,6 +45,7 @@ Razão social: Feed Marketing e Comunicação (CNPJ 53.877.987/0001-93).
 
 ## Guias do blog
 
+- Posso manter meu número ao automatizar o WhatsApp?: https://agenciafeed.com/blog/manter-numero-automatizar-whatsapp/
 - Automação de agendamento: como encher a agenda sem encher o time de trabalho: https://agenciafeed.com/blog/automacao-agendamento-clinicas-servicos/
 - IA em empresas do interior de São Paulo: onde ela já está funcionando: https://agenciafeed.com/blog/ia-empresas-interior-sao-paulo/
 - Posicionamento de marca B2B: por que ninguém lembra da sua empresa: https://agenciafeed.com/blog/posicionamento-marca-b2b-pme/
@@ -60,7 +61,7 @@ Razão social: Feed Marketing e Comunicação (CNPJ 53.877.987/0001-93).
 - Como calcular ROI de automação com IA na pequena empresa: https://agenciafeed.com/blog/calcular-roi-automacao-ia/
 - CRM com IA para pequena empresa: o que realmente importa: https://agenciafeed.com/blog/crm-ia-pequena-empresa/
 - Como automatizar processos com IA na pequena empresa: https://agenciafeed.com/blog/automacao-processos-internos-ia/
-- Agente de IA no WhatsApp vale para sua empresa?: https://agenciafeed.com/blog/agente-ia-whatsapp-vale-a-pena/
+- Agente de IA no WhatsApp: quando vale a pena e como testar: https://agenciafeed.com/blog/agente-ia-whatsapp-vale-a-pena/
 - 7 erros em projetos de IA que pequenas empresas devem evitar: https://agenciafeed.com/blog/erros-projetos-ia-pequenas-empresas/
 - Como escolher o primeiro processo para automatizar na sua empresa: https://agenciafeed.com/blog/primeiro-processo-automatizar-pme/
 - Como medir perda de vendas por demora no atendimento: https://agenciafeed.com/blog/como-medir-perda-vendas-demora-atendimento/
@@ -70,6 +71,7 @@ Razão social: Feed Marketing e Comunicação (CNPJ 53.877.987/0001-93).
 
 - IA para pequenas empresas, sem projeto inflado: https://agenciafeed.com/ia-para-pequenas-empresas/
 - Atendimento no WhatsApp que responde rápido sem parecer robô: https://agenciafeed.com/automacao-whatsapp/
+- CRM para WhatsApp no Feed Hub: https://agenciafeed.com/crm-para-whatsapp/
 - Agentes de IA treinados no contexto da sua empresa: https://agenciafeed.com/agentes-de-ia/
 - Descubra onde a sua operação trava antes de pensar em IA: https://agenciafeed.com/diagnostico-ia-empresa/
 - Agência de IA em Ribeirão Preto para quem quer resultado, não hype: https://agenciafeed.com/agencia-de-ia-ribeirao-preto/

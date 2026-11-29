@@ -2,6 +2,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { whatsappPage, whatsappBody } from "./whatsapp-service.mjs";
+import { crmPage, crmBody } from "./crm-whatsapp.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const PUBLIC_DIR = join(ROOT, "public");
@@ -151,6 +152,7 @@ const pages = [
     ctaHref: "/diagnostico/",
   },
   whatsappPage(SITE, AREA_SERVED),
+  crmPage(SITE, AREA_SERVED),
   {
     slug: "agentes-de-ia",
     type: "service",
@@ -533,6 +535,7 @@ const pages = [
       {
         h2: "Para quem é",
         paragraphs: [
+          "[Veja como acompanhar um orçamento no CRM para WhatsApp](/crm-para-whatsapp/).",
           "O Feed Hub é para a equipe das empresas atendidas pela Feed. Ele acompanha o que a Feed instala: atendimento, funil de vendas e redes sociais.",
           "Cada cliente recebe a plataforma com a própria marca, no navegador e no app. O acesso é para empresas clientes, com conta criada pela Feed.",
         ],
@@ -912,7 +915,7 @@ function renderHead(page) {
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="shortcut icon" type="image/svg+xml" href="/favicon.svg" />
-    ${page.stylesheet ? `<link rel="stylesheet" href="${page.stylesheet}" />` : `<link rel="preconnect" href="https://fonts.googleapis.com" />
+    ${page.stylesheet ? [page.stylesheet, ...(page.slug === "crm-para-whatsapp" ? ["/crm-para-whatsapp/simulador.css"] : [])].map(href => `<link rel="stylesheet" href="${href}" />`).join("\n    ") : `<link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;500;700;800;900&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="/seo-pages.css" />`}
@@ -940,6 +943,7 @@ ${JSON.stringify(pageSchema(page), null, 2)}
 
 function renderPage(page) {
   if (page.slug === "automacao-whatsapp") return renderHead(page) + whatsappBody(page, esc, inline);
+  if (page.slug === "crm-para-whatsapp") return renderHead(page) + crmBody(page, esc);
   const related = page.related
     .map((slug) => {
       const item = pages.find((p) => p.slug === slug);
