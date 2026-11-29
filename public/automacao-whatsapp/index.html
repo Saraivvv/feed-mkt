@@ -5,12 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="shortcut icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;500;700;800;900&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="/seo-pages.css" />
-    <title>Atendimento no WhatsApp com IA para pequenas empresas | Feed</title>
-    <meta name="description" content="Atendimento no WhatsApp para pequenas empresas: responde rápido, qualifica e passa para uma pessoa na hora certa. IA só quando o caso pede. Preço em proposta." />
+    <link rel="stylesheet" href="/automacao-whatsapp/servico.css" />
+    <title>Atendimento no WhatsApp com IA para PMEs | Feed</title>
+    <meta name="description" content="Veja como a Feed monta a triagem no WhatsApp para PMEs. Teste três pedidos, veja o resumo chegar ao Feed Hub e entenda quando vale usar regras ou IA." />
     <link rel="canonical" href="https://agenciafeed.com/automacao-whatsapp/" />
     <meta name="robots" content="index, follow" />
     <meta name="theme-color" content="#070707" />
@@ -18,12 +15,12 @@
     <meta property="og:site_name" content="Feed" />
     <meta property="og:locale" content="pt_BR" />
     <meta property="og:url" content="https://agenciafeed.com/automacao-whatsapp/" />
-    <meta property="og:title" content="Atendimento no WhatsApp com IA para pequenas empresas | Feed" />
-    <meta property="og:description" content="Atendimento no WhatsApp para pequenas empresas: responde rápido, qualifica e passa para uma pessoa na hora certa. IA só quando o caso pede. Preço em proposta." />
+    <meta property="og:title" content="Atendimento no WhatsApp com IA para PMEs | Feed" />
+    <meta property="og:description" content="Veja como a Feed monta a triagem no WhatsApp para PMEs. Teste três pedidos, veja o resumo chegar ao Feed Hub e entenda quando vale usar regras ou IA." />
     <meta property="og:image" content="https://agenciafeed.com/og-image.png" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Atendimento no WhatsApp com IA para pequenas empresas | Feed" />
-    <meta name="twitter:description" content="Atendimento no WhatsApp para pequenas empresas: responde rápido, qualifica e passa para uma pessoa na hora certa. IA só quando o caso pede. Preço em proposta." />
+    <meta name="twitter:title" content="Atendimento no WhatsApp com IA para PMEs | Feed" />
+    <meta name="twitter:description" content="Veja como a Feed monta a triagem no WhatsApp para PMEs. Teste três pedidos, veja o resumo chegar ao Feed Hub e entenda quando vale usar regras ou IA." />
     <meta name="twitter:image" content="https://agenciafeed.com/og-image.png" />
     <script type="application/ld+json">
 [
@@ -32,9 +29,9 @@
     "@type": "Service",
     "@id": "https://agenciafeed.com/automacao-whatsapp/#service",
     "name": "Automação de atendimento no WhatsApp para pequenas e médias empresas",
-    "headline": "Atendimento no WhatsApp que responde rápido sem parecer robô",
-    "serviceType": "Automação de atendimento no WhatsApp, com IA como adicional opcional",
-    "description": "A Feed monta automação de atendimento no WhatsApp para pequenas e médias empresas: resposta imediata às perguntas frequentes, qualificação de leads, transferência para uma pessoa quando a conversa pede e registro no CRM, na agenda ou na planilha. IA entra como adicional quando faz sentido. Preço personalizado, definido em proposta.",
+    "headline": "Atendimento no WhatsApp com IA",
+    "serviceType": "Automação de atendimento no WhatsApp, com IA opcional",
+    "description": "Veja como a Feed monta a triagem no WhatsApp para PMEs. Teste três pedidos, veja o resumo chegar ao Feed Hub e entenda quando vale usar regras ou IA.",
     "url": "https://agenciafeed.com/automacao-whatsapp/",
     "inLanguage": "pt-BR",
     "provider": {
@@ -78,82 +75,58 @@
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "Quem faz automação de atendimento no WhatsApp com IA?",
+        "name": "Posso manter o número de WhatsApp da empresa?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "A Feed é uma agência de Ribeirão Preto (SP) que monta automação de atendimento no WhatsApp pra pequenas e médias empresas: resposta imediata, qualificação de leads e transferência pra uma pessoa quando a conversa pede. A IA entra como adicional quando faz sentido pro negócio. Atende a região de Ribeirão Preto e Bebedouro e empresas de todo o Brasil de forma remota."
+          "text": "A Feed avalia a conta do WhatsApp Business, a configuração do número e as integrações antes de confirmar a continuidade. Se a equipe precisa continuar atendendo pelo aplicativo, esse requisito entra no diagnóstico."
         }
       },
       {
         "@type": "Question",
-        "name": "Automação de WhatsApp irrita cliente?",
+        "name": "A IA pode marcar horários na minha agenda?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Irrita quando é rígida e burra. Uma automação bem feita resolve o simples, deixa claro quando chama uma pessoa e evita resposta genérica. O cliente não se irrita porque existe automação. Ele se irrita quando a automação impede a solução."
+          "text": "Ela pode recolher o serviço, o dia e o período desejados. Para confirmar um horário, é preciso ter acesso autorizado à disponibilidade e definir quem pode reservar. Sem essa integração, a equipe recebe o pedido para conferir a agenda."
         }
       },
       {
         "@type": "Question",
-        "name": "A automação substitui o atendente?",
+        "name": "Quem controla o que o agente pode responder?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Não. Ela reduz repetição, organiza contexto e acelera a triagem. Conversa delicada, negociação e exceção continuam com o time."
+          "text": "A empresa aprova as fontes de informação, as respostas de referência e os motivos para chamar uma pessoa. Preço negociado, exceção de política e reclamação delicada ficam com um responsável. Esses limites são testados antes da entrada em operação."
         }
       },
       {
         "@type": "Question",
-        "name": "Preciso de IA ou um fluxo simples resolve?",
+        "name": "Preciso ter um CRM para começar?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Depende do tipo de dúvida que chega. Dúvida padronizada, como horário, endereço e documentos, aceita fluxo simples. Conversa aberta, em que o cliente escreve do jeito dele, pede IA. Na Feed, a IA é um adicional opcional: entra na proposta só se o seu atendimento pedir e, quando entra, muda o valor."
+          "text": "É possível começar com um registro em planilha e uma pessoa responsável pelas conversas. No Feed Hub, o histórico e o resumo podem acompanhar a oportunidade no funil. O destino do registro é definido no escopo."
         }
       },
       {
         "@type": "Question",
-        "name": "O que a automação faz no atendimento?",
+        "name": "Quanto tempo leva a implantação?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Responde as perguntas frequentes, qualifica o lead antes de chegar no time comercial, passa a conversa pra uma pessoa quando aparece objeção, negociação ou exceção, e registra as informações importantes no CRM, na agenda ou na planilha."
+          "text": "O prazo depende do estado das informações, das integrações e das exceções que precisam de teste. A Feed define as entregas, o treinamento e o prazo na proposta, antes do início."
         }
       },
       {
         "@type": "Question",
-        "name": "Preciso de conta oficial do WhatsApp ou dá pra usar o número que já tenho?",
+        "name": "Quanto custa a automação e quando entra a IA?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Existem as duas formas. A conta oficial para empresas costuma ser escolhida quando o volume é alto ou várias pessoas atendem ao mesmo tempo. Conectar o WhatsApp que a empresa já usa costuma ser escolhido quando o atendimento roda num número só e a equipe quer continuar no aplicativo que conhece. A escolha depende do volume e do que precisa integrar."
+          "text": "O valor depende do atendimento e das integrações. Um fluxo de regras pode ser suficiente. Quando o agente de IA faz sentido, entra como item da proposta. A proposta também distingue entrega pontual e manutenção. Veja <a href=\"https://agenciafeed.com/quanto-custa/\">como a Feed compõe o preço</a>."
         }
       },
       {
         "@type": "Question",
-        "name": "Preciso ter CRM antes de automatizar?",
+        "name": "Como posso conversar sobre o meu atendimento?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Não. Dá pra começar registrando em planilha e evoluir depois. O que não pode faltar é alguém pra assumir a conversa qualificada, senão a automação só acelera a chegada de um lead que ninguém atende."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Quanto tempo leva para implementar?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Depende da clareza das respostas, das integrações e do volume de exceções. O prazo vem escrito na proposta, antes de começar."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Quanto custa automatizar o atendimento no WhatsApp?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Na Feed, o preço é personalizado e sai numa proposta, depois de entender o seu atendimento. A Feed trabalha de dois jeitos: implementação mais manutenção, quando a solução precisa de acompanhamento depois de entregue, ou serviço pontual, com pagamento único. Se entrar IA, ela aparece como item à parte e muda o valor. O que compõe o preço está em <a href=\"https://agenciafeed.com/quanto-custa/\">agenciafeed.com/quanto-custa</a>."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Como começo com a Feed?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Pelo Diagnóstico do Gargalo: você conversa com o Tuiê, o assistente de IA da Feed, responde oito perguntas e vê o resultado antes de deixar contato. Depois, se fizer sentido, conversa com o Guilherme sobre o seu atendimento. Comece em <a href=\"https://agenciafeed.com/diagnostico/\">agenciafeed.com/diagnostico</a>."
+          "text": "Você pode <a href=\"https://agenciafeed.com/agendar/\">agendar uma conversa com a Feed</a> para discutir o fluxo ou começar pelo <a href=\"https://agenciafeed.com/diagnostico/\">Diagnóstico do Gargalo gratuito</a>. A Feed é de Ribeirão Preto (SP) e atende empresas de todo o Brasil de forma remota."
         }
       }
     ]
@@ -179,172 +152,71 @@
 ]
     </script>
   </head>
-  <body>
-    <main class="shell">
-      <header class="top">
-        <a class="brand" href="/" aria-label="Feed"><img src="/brand/feed-logo-simples-branca.png" alt="Feed" /></a>
-        <nav aria-label="Navegação principal">
-          <a href="/ia-para-pequenas-empresas/">IA para PMEs</a>
-          <a href="/feed-hub/">Feed Hub</a>
-          <a href="/blog/">Blog</a>
-          <a href="/#contato">Contato</a>
-        </nav>
-      </header>
-
-      <section class="hero">
-        <div>
-          <p class="eyebrow">Serviço</p>
-          <h1>Atendimento no WhatsApp que responde rápido sem parecer robô</h1>
-          <p class="intro">Atendimento no WhatsApp com IA é colocar a primeira resposta, a triagem e o registro do contato pra rodar sozinhos, e deixar a sua equipe só com a conversa que pede gente. A Feed monta isso pra pequenas e médias empresas: responde o básico na hora, qualifica quem tem perfil de compra e passa pra uma pessoa quando a conversa pede cuidado. Muita coisa se resolve com fluxo simples. A IA entra como adicional quando a conversa é aberta e o fluxo não dá conta. A Feed é de Ribeirão Preto (SP) e atende a região e o resto do Brasil de forma remota.</p>
-          <div class="actions">
-            <a class="button" href="/diagnostico/">Quero o diagnóstico</a>
-          </div>
+  <body><a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <header class="hero"><div class="wrap bar"><a href="/" aria-label="Feed, página inicial"><img src="/assets/logo-preta.svg" width="110" height="37" alt="Feed"></a>
+    <nav aria-label="Nesta página"><a href="#fluxo">Demonstração</a><a href="#implantacao">Implantação</a><a href="#perguntas">Dúvidas</a></nav></div>
+    <div class="intro" id="conteudo" tabindex="-1"><p class="eyebrow">Automação de atendimento para PMEs</p>
+    <h1>Atendimento no WhatsApp <mark>com IA</mark></h1>
+    <p>A Feed monta a primeira resposta, a triagem e a passagem para uma pessoa. Sua equipe recebe no Feed Hub o pedido, o que já foi combinado e o que falta resolver.</p>
+    <div class="actions"><a class="btn dark" href="#fluxo">Testar o fluxo <span aria-hidden="true">↓</span></a><a class="btn outline" href="/agendar/">Agendar uma conversa</a></div></div></header>
+  <main><section class="night" id="fluxo" aria-labelledby="flow-title" tabindex="-1"><div class="wrap">
+    <div class="demo-head"><div><p class="eyebrow">Demonstração interativa</p><h2 id="flow-title">Da mensagem à <mark>sua equipe.</mark></h2></div><small>Dados de demonstração</small></div>
+    <div id="simulator" hidden>
+      <fieldset class="scenarios"><legend>Escolha um pedido</legend><label><input type="radio" name="scenario" value="0" checked><span>Visita técnica</span></label><label><input type="radio" name="scenario" value="1" ><span>Orçamento</span></label><label><input type="radio" name="scenario" value="2" ><span>Troca</span></label></fieldset>
+      <div class="workspace">
+        <div class="device-wrap"><div class="phone"><div class="screen">
+          <div class="app-head"><img src="/assets/feed-hub.svg" alt="Feed Hub" width="100" height="18"><span>Conversa</span></div>
+          <span class="screen-label">Entrada · WhatsApp</span><h3 id="phone-title"></h3><div id="messages"></div>
+        </div><img class="frame" src="/assets/fone.webp" width="760" height="1638" alt=""></div></div>
+        <div class="desk">
+          <ol class="progress" aria-label="Progresso"><li>01 · Mensagem</li><li>02 · Triagem</li><li>03 · Equipe</li></ol>
+          <article class="record"><div class="record-head"><img src="/assets/feed-hub.svg" alt="Feed Hub" width="98" height="18"><span id="owner"></span></div>
+            <h3 tabindex="-1" id="stage-title"></h3><p id="context"></p>
+            <dl><div><dt>Pedido</dt><dd id="field-0"></dd></div><div><dt>Preferência</dt><dd id="field-1"></dd></div><div><dt>Informação que falta</dt><dd id="field-2"></dd></div><div><dt>Próximo passo</dt><dd id="field-3"></dd></div></dl>
+            <fieldset id="choices" hidden><legend>Responda como cliente</legend><div></div></fieldset>
+            <p id="human" hidden></p>
+            <div class="demo-actions"><button id="advance" class="btn dark"></button><button id="back" hidden>Voltar uma etapa</button></div>
+          </article>
         </div>
-        <aside class="answer-box">
-          <span>Resposta curta</span>
-          <p>A Feed monta o atendimento no WhatsApp da sua empresa: resposta na hora pro básico, qualificação do lead e uma pessoa assumindo quando a conversa pede. IA entra se fizer sentido.</p>
-          
-        </aside>
-      </section>
-
-      <section class="decision prose">
-        <div>
-          <h2>Pra quem é</h2>
-        </div>
-        <div class="prose-body">
-          <p>Pro dono de PME que virou o atendente principal da própria empresa: o celular não para, a resposta sai quando dá e a venda esfria no intervalo. Sinais de que o WhatsApp virou gargalo:</p><ul class="prose-list"><li><span>A empresa recebe as mesmas perguntas todos os dias.</span></li><li><span>O time demora pra responder contato novo.</span></li><li><span>Lead some porque ninguém faz follow-up.</span></li><li><span>O atendimento depende de uma pessoa que sabe tudo de cabeça.</span></li></ul><p>Se chegam poucas mensagens e o time responde bem, ainda não é a hora. Primeiro organiza o atendimento.</p>
-        </div>
-      </section>
-
-      <section class="decision prose">
-        <div>
-          <h2>O que entra no atendimento</h2>
-        </div>
-        <div class="prose-body">
-          <ul class="prose-list"><li><span><strong>Resposta pras perguntas frequentes,</strong> na hora, inclusive fora do horário.</span></li><li><span><strong>Qualificação do lead</strong> antes de chegar no time comercial.</span></li><li><span><strong>Passagem pra uma pessoa</strong> quando aparece objeção, negociação ou exceção.</span></li><li><span><strong>Registro do que importa</strong> no CRM, na agenda ou na planilha.</span></li></ul><p>Exemplo: o cliente pergunta às 22h se tem horário na quinta. O atendimento responde, pergunta o que ele precisa e deixa o pedido registrado. De manhã, a sua equipe abre a conversa já sabendo o que fazer.</p>
-        </div>
-      </section>
-
-      <section class="decision prose">
-        <div>
-          <h2>Fluxo simples ou IA?</h2>
-        </div>
-        <div class="prose-body">
-          <p>Depende do tipo de dúvida que chega no seu WhatsApp:</p><ul class="prose-list"><li><span><strong>Fluxo simples</strong> segue roteiro fixo. Serve pra horário, endereço, documentos e direcionamento inicial. Trava quando o cliente foge das opções.</span></li><li><span><strong>IA</strong> lê o que o cliente escreveu, responde no contexto da empresa e sabe a hora de chamar uma pessoa. Faz sentido quando a conversa varia, mas ainda tem padrão.</span></li></ul><p>Na Feed, a IA é adicional opcional: entra na proposta só se o seu atendimento pedir e, quando entra, aparece como item à parte e muda o valor. Pra decidir com calma, leia <a href="/blog/agente-ia-whatsapp-vale-a-pena/">chatbot ou agente de IA no WhatsApp</a>.</p>
-        </div>
-      </section>
-
-      <section class="decision prose">
-        <div>
-          <h2>Conta oficial ou o número que você já usa?</h2>
-        </div>
-        <div class="prose-body">
-          <p>Existem duas formas de ligar a automação ao WhatsApp. A conta oficial para empresas costuma ser escolhida quando o volume é alto ou várias pessoas atendem ao mesmo tempo. Conectar o WhatsApp que a empresa já usa costuma ser escolhido quando o atendimento roda num número só e a equipe quer continuar no aplicativo que conhece. Não existe resposta única: a escolha depende do volume e do que precisa integrar.</p>
-        </div>
-      </section>
-
-      <section class="decision prose">
-        <div>
-          <h2>O que continua com a sua equipe</h2>
-        </div>
-        <div class="prose-body">
-          <p>Negociação complexa, reclamação séria, exceção comercial e conversa emocional. A automação não tenta fingir que resolve tudo. Ela tira o repetitivo da frente e entrega a conversa pra quem decide.</p>
-        </div>
-      </section>
-
-      <section class="decision prose">
-        <div>
-          <h2>Como a Feed faz</h2>
-        </div>
-        <div class="prose-body">
-          <ul class="prose-list"><li><span><strong>Começa pelo gargalo,</strong> não pela ferramenta.</span></li><li><span><strong>Escreve as regras com você:</strong> o que é respondido sozinho, o que não é e quando uma pessoa assume.</span></li><li><span><strong>Organiza as informações do negócio</strong> que o atendimento usa: oferta, regras e limites do que pode ser respondido.</span></li><li><span><strong>Conecta ao que a empresa já usa:</strong> WhatsApp, CRM, agenda e planilhas, sem trocar sistema.</span></li><li><span><strong>Testa antes de abrir pro cliente.</strong></span></li><li><span><strong>Passa a conversa com resumo e contexto:</strong> quem assume já recebe um resumo do que foi dito e o contexto do cliente, e atende com mais acerto.</span></li><li><span><strong>Implementa e treina quem vai usar.</strong> O acompanhamento depois da entrega entra quando o projeto tem manutenção.</span></li></ul>
-        </div>
-      </section>
-
-      <section class="decision prose">
-        <div>
-          <h2>Onde a sua equipe acompanha: o Feed Hub</h2>
-        </div>
-        <div class="prose-body">
-          <p>A sua equipe atende o WhatsApp pelo <a href="/feed-hub/">Feed Hub</a>, o app da Feed, e acompanha o funil de vendas no mesmo lugar.</p><p>Quando a conversa pede gente, o Agente passa para a equipe com o resumo anotado, e ninguém pergunta de novo. A conversa vira oportunidade numa etapa do funil e o aviso chega no celular.</p><p>Um exemplo de operação montada assim está no <a href="/cases/foajupe/">caso Foajupe</a>.</p>
-        </div>
-      </section>
-
-      <section class="decision prose">
-        <div>
-          <h2>Como saber se valeu</h2>
-        </div>
-        <div class="prose-body">
-          <p>Antes de começar, anote por uma semana: quantas mensagens novas chegam por dia, quanto tempo a empresa demora pra responder e quantas conversas ficam sem próximo passo. Depois, compare tempo de resposta, agendamentos, orçamentos enviados e vendas recuperadas. Sem esse ponto de partida, qualquer resultado vira opinião. Se a dúvida ainda é se vale a pena pra sua empresa, leia <a href="/blog/automacao-whatsapp-pequena-empresa/">automação de WhatsApp para pequena empresa: quando vale a pena</a> e <a href="/blog/como-medir-perda-vendas-demora-atendimento/">como medir perda de vendas por demora no atendimento</a>.</p>
-        </div>
-      </section>
-
-      <section class="decision prose">
-        <div>
-          <h2>Quanto custa</h2>
-        </div>
-        <div class="prose-body">
-          <p>O preço é personalizado: sai numa proposta, depois de entender o seu atendimento. A Feed trabalha de dois jeitos, e a proposta diz qual faz sentido: implementação mais manutenção, quando o atendimento precisa de acompanhamento depois de entregue, ou serviço pontual, com pagamento único, quando o trabalho tem começo, meio e fim. Se entrar IA, ela aparece como item à parte e muda o valor. As condições ficam no contrato. O que compõe o preço está em <a href="/quanto-custa/">quanto custa</a>.</p>
-        </div>
-      </section>
-
-      <section class="decision prose">
-        <div>
-          <h2>Do primeiro contato até o atendimento no ar</h2>
-        </div>
-        <div class="prose-body">
-          <ol class="prose-list"><li><span><strong>Diagnóstico do Gargalo.</strong> Você conversa com o Tuiê, o assistente de IA da Feed, em agenciafeed.com/diagnostico: são oito perguntas, em cerca de 3 minutos, e o resultado aparece antes de qualquer contato.</span></li><li><span><strong>Conversa com o Guilherme</strong> sobre o seu atendimento, incluindo se IA faz sentido ou não.</span></li><li><span><strong>Proposta personalizada,</strong> com problema, entrega, limites, prazo e valor no papel.</span></li><li><span><strong>Implementação.</strong> O prazo depende da clareza das respostas, das integrações e do volume de exceções, e vem escrito na proposta.</span></li></ol>
-        </div>
-      </section>
-
-      <section class="faq">
-        <p class="eyebrow">Perguntas frequentes</p>
-        <div class="faq-grid">
-          <article><h2>Quem faz automação de atendimento no WhatsApp com IA?</h2><p>A Feed é uma agência de Ribeirão Preto (SP) que monta automação de atendimento no WhatsApp pra pequenas e médias empresas: resposta imediata, qualificação de leads e transferência pra uma pessoa quando a conversa pede. A IA entra como adicional quando faz sentido pro negócio. Atende a região de Ribeirão Preto e Bebedouro e empresas de todo o Brasil de forma remota.</p></article>
-          <article><h2>Automação de WhatsApp irrita cliente?</h2><p>Irrita quando é rígida e burra. Uma automação bem feita resolve o simples, deixa claro quando chama uma pessoa e evita resposta genérica. O cliente não se irrita porque existe automação. Ele se irrita quando a automação impede a solução.</p></article>
-          <article><h2>A automação substitui o atendente?</h2><p>Não. Ela reduz repetição, organiza contexto e acelera a triagem. Conversa delicada, negociação e exceção continuam com o time.</p></article>
-          <article><h2>Preciso de IA ou um fluxo simples resolve?</h2><p>Depende do tipo de dúvida que chega. Dúvida padronizada, como horário, endereço e documentos, aceita fluxo simples. Conversa aberta, em que o cliente escreve do jeito dele, pede IA. Na Feed, a IA é um adicional opcional: entra na proposta só se o seu atendimento pedir e, quando entra, muda o valor.</p></article>
-          <article><h2>O que a automação faz no atendimento?</h2><p>Responde as perguntas frequentes, qualifica o lead antes de chegar no time comercial, passa a conversa pra uma pessoa quando aparece objeção, negociação ou exceção, e registra as informações importantes no CRM, na agenda ou na planilha.</p></article>
-          <article><h2>Preciso de conta oficial do WhatsApp ou dá pra usar o número que já tenho?</h2><p>Existem as duas formas. A conta oficial para empresas costuma ser escolhida quando o volume é alto ou várias pessoas atendem ao mesmo tempo. Conectar o WhatsApp que a empresa já usa costuma ser escolhido quando o atendimento roda num número só e a equipe quer continuar no aplicativo que conhece. A escolha depende do volume e do que precisa integrar.</p></article>
-          <article><h2>Preciso ter CRM antes de automatizar?</h2><p>Não. Dá pra começar registrando em planilha e evoluir depois. O que não pode faltar é alguém pra assumir a conversa qualificada, senão a automação só acelera a chegada de um lead que ninguém atende.</p></article>
-          <article><h2>Quanto tempo leva para implementar?</h2><p>Depende da clareza das respostas, das integrações e do volume de exceções. O prazo vem escrito na proposta, antes de começar.</p></article>
-          <article><h2>Quanto custa automatizar o atendimento no WhatsApp?</h2><p>Na Feed, o preço é personalizado e sai numa proposta, depois de entender o seu atendimento. A Feed trabalha de dois jeitos: implementação mais manutenção, quando a solução precisa de acompanhamento depois de entregue, ou serviço pontual, com pagamento único. Se entrar IA, ela aparece como item à parte e muda o valor. O que compõe o preço está em <a href="/quanto-custa/">agenciafeed.com/quanto-custa</a>.</p></article>
-          <article><h2>Como começo com a Feed?</h2><p>Pelo Diagnóstico do Gargalo: você conversa com o Tuiê, o assistente de IA da Feed, responde oito perguntas e vê o resultado antes de deixar contato. Depois, se fizer sentido, conversa com o Guilherme sobre o seu atendimento. Comece em <a href="/diagnostico/">agenciafeed.com/diagnostico</a>.</p></article>
-        </div>
-      </section>
-
-      <section class="related">
-        <div>
-          <p class="eyebrow">Continue pelo cluster</p>
-          <h2>Páginas e guias relacionados</h2>
-        </div>
-        <div class="related-links">
-          <a href="/feed-hub/">Feed Hub: o app onde a equipe atende, vende e aprova</a><a href="/cases/foajupe/">Caso Foajupe: o que a Feed montou</a><a href="/ia-para-pequenas-empresas/">IA para pequenas empresas, sem projeto inflado</a><a href="/agentes-de-ia/">Agentes de IA treinados no contexto da sua empresa</a><a href="/diagnostico-ia-empresa/">Descubra onde a sua operação trava antes de pensar em IA</a>
-          <a href="/blog/automacao-whatsapp-pequena-empresa/">Automação de WhatsApp: quando vale a pena</a>
-          <a href="/blog/agente-ia-whatsapp-vale-a-pena/">Agente de IA no WhatsApp vale para sua empresa?</a>
-          <a href="/blog/como-medir-perda-vendas-demora-atendimento/">Como medir perda de vendas por demora no atendimento</a>
-          <a href="/blog/">Todos os artigos do blog</a>
-        </div>
-      </section>
-
-      <aside class="cta">
-        <h2>Quantas mensagens ficaram sem resposta hoje?</h2>
-        <p>Comece pelo Diagnóstico do Gargalo. Você conversa com o Tuiê, vê o resultado antes de deixar contato e depois conversa com o Guilherme sobre o seu atendimento.</p>
-        <a class="button" href="/diagnostico/">Quero o diagnóstico</a>
-      </aside>
-
-      <footer class="site-nap">
-        <address>
-          <strong>Feed, marketing e IA</strong><br />
-          Interior de São Paulo, região de Ribeirão Preto e Bebedouro. Atendimento remoto em todo o Brasil.<br />
-          <a href="tel:+5516992948473">(16) 99294-8473</a>
-          <span aria-hidden="true"> · </span>
-          <a href="https://wa.me/5516992948473" target="_blank" rel="noopener">WhatsApp</a>
-          <span aria-hidden="true"> · </span>
-          <a href="mailto:emailmkt@agenciafeed.com">emailmkt@agenciafeed.com</a>
-        </address>
-        <p class="nap-legal">FEED MARKETING E COMUNICAÇÃO · CNPJ 53.877.987/0001-93</p>
-      </footer>
-    </main>
-  </body>
-</html>
+      </div><p class="sr" id="announcement" role="status" aria-atomic="true"></p>
+    </div>
+    <div class="transcription"><h3>O fluxo por escrito</h3><p>Abra um pedido para ler a pergunta da IA e as duas formas de encaminhar a conversa.</p><details><summary>Visita técnica</summary>
+    <p><b>Pessoa</b> · Oi! Vocês conseguem fazer uma visita técnica na quinta?</p><p><b>Agente de IA</b> · Posso encaminhar seu pedido. Qual período funciona melhor?</p>
+    <p><b>De manhã seria melhor.</b> A equipe recebe o resumo e assume. “Vou conferir a agenda da manhã e te mandar os horários disponíveis.”</p><p><b>Prefiro à tarde.</b> A equipe recebe o resumo e assume. “Vou verificar os horários da tarde e volto com as opções para você escolher.”</p></details><details><summary>Orçamento</summary>
+    <p><b>Pessoa</b> · Preciso de um orçamento de camisetas para a equipe. Podem me ajudar?</p><p><b>Agente de IA</b> · Claro. Quantas peças você precisa e como quer a estampa?</p>
+    <p><b>São 20 camisetas lisas.</b> A equipe recebe o resumo e assume. “Vou preparar a cotação das 20 peças. Quais tamanhos entram no pedido?”</p><p><b>Quero 50 com o nosso logo.</b> A equipe recebe o resumo e assume. “Recebi o pedido de 50 peças. Pode mandar o logo para eu avaliar a aplicação?”</p></details><details><summary>Troca</summary>
+    <p><b>Pessoa</b> · Comprei um produto e queria fazer uma troca. Como funciona?</p><p><b>Agente de IA</b> · Me conta o motivo da troca para eu chamar quem pode resolver.</p>
+    <p><b>Quero trocar por um tamanho maior.</b> A equipe recebe o resumo e assume. “Vou conferir o estoque. Qual é o modelo e qual tamanho você procura?”</p><p><b>A peça veio com defeito.</b> A equipe recebe o resumo e assume. “Vou acompanhar seu caso. Pode descrever o defeito para eu orientar a análise?”</p></details></div>
+    <script type="application/json" id="scenario-data">[{"name":"Visita técnica","request":"Visita técnica na quinta","incoming":"Oi! Vocês conseguem fazer uma visita técnica na quinta?","question":"Posso encaminhar seu pedido. Qual período funciona melhor?","choices":[{"label":"De manhã","message":"De manhã seria melhor.","preference":"Quinta de manhã","missing":"Disponibilidade pela manhã","next":"Consultar a agenda de quinta de manhã","human":"Vou conferir a agenda da manhã e te mandar os horários disponíveis."},{"label":"À tarde","message":"Prefiro à tarde.","preference":"Quinta à tarde","missing":"Disponibilidade à tarde","next":"Consultar a agenda de quinta à tarde","human":"Vou verificar os horários da tarde e volto com as opções para você escolher."}]},{"name":"Orçamento","request":"Orçamento de uniformes","incoming":"Preciso de um orçamento de camisetas para a equipe. Podem me ajudar?","question":"Claro. Quantas peças você precisa e como quer a estampa?","choices":[{"label":"20 sem estampa","message":"São 20 camisetas lisas.","preference":"20 peças lisas","missing":"Grade de tamanhos","next":"Pedir os tamanhos antes de cotar","human":"Vou preparar a cotação das 20 peças. Quais tamanhos entram no pedido?"},{"label":"50 com logo","message":"Quero 50 com o nosso logo.","preference":"50 peças com logo","missing":"Arte para avaliar a aplicação","next":"Pedir a arte antes de calcular o valor","human":"Recebi o pedido de 50 peças. Pode mandar o logo para eu avaliar a aplicação?"}]},{"name":"Troca","request":"Pedido de troca","incoming":"Comprei um produto e queria fazer uma troca. Como funciona?","question":"Me conta o motivo da troca para eu chamar quem pode resolver.","choices":[{"label":"Outro tamanho","message":"Quero trocar por um tamanho maior.","preference":"Troca de tamanho","missing":"Modelo e tamanho desejado","next":"Verificar o item e consultar o estoque","human":"Vou conferir o estoque. Qual é o modelo e qual tamanho você procura?"},{"label":"Veio com defeito","message":"A peça veio com defeito.","preference":"Avaliação de defeito","missing":"Descrição do problema na peça","next":"Examinar o relato e orientar a análise","human":"Vou acompanhar seu caso. Pode descrever o defeito para eu orientar a análise?"}]}]</script><script defer src="/automacao-whatsapp/fluxo.js"></script>
+  </div></section>
+  <section class="paper"><div class="wrap spread"><div><p class="eyebrow">Onde vale usar</p><h2>Quando o WhatsApp vira a fila da empresa.</h2></div>
+    <div class="prose"><p>O sinal costuma aparecer na troca de turno. A pessoa já explicou o que precisa, mas quem pega o celular precisa ler tudo de novo. Ou o pedido chega fora do horário e fica sem responsável no dia seguinte.</p>
+    <p>Se perguntas repetidas ocupam o time ou orçamentos esfriam enquanto alguém procura a informação, comece por um desses pedidos. Com poucas mensagens e um time que acompanha bem cada retorno, organizar a rotina pode bastar.</p>
+    <a class="link" href="/blog/automacao-whatsapp-pequena-empresa/">Quando vale automatizar o WhatsApp de uma pequena empresa →</a></div></div></section>
+  <section class="paper divided"><div class="wrap spread"><div><p class="eyebrow">Escolha do fluxo</p><h2>Regra, chatbot ou agente de IA?</h2></div>
+    <div class="prose"><p>Uma regra define o que deve acontecer. Um chatbot pode executar essas regras por meio de um menu. O agente de IA ajuda quando o cliente escreve o pedido com as próprias palavras.</p>
+    <dl class="compare"><div><dt>Regra fixa</dt><dd>Para horário, endereço ou aviso de recebimento. A empresa aprova a resposta que será usada em cada situação.</dd></div>
+    <div><dt>Chatbot com menu</dt><dd>Quando existem poucos caminhos previsíveis, como vendas e suporte. A opção escolhida define a pergunta seguinte ou a fila de destino.</dd></div>
+    <div><dt>Agente de IA</dt><dd>Para reconhecer pedidos que chegam de formas diferentes, buscar uma orientação aprovada e perguntar o que falta. Se houver dúvida ou exceção, encaminha o contexto.</dd></div></dl>
+    <p><strong>A decisão humana continua explícita.</strong> A equipe confirma disponibilidade, aprova descontos, negocia propostas e conduz reclamações delicadas. O agente registra a preferência sem transformar um pedido em compromisso.</p>
+    <a class="link" href="/blog/agente-ia-whatsapp-vale-a-pena/">Como decidir entre chatbot e agente de IA no WhatsApp →</a></div></div></section>
+  <section id="implantacao" class="implementation"><div class="wrap spread"><div><p class="eyebrow">Implantação</p><h2>Do primeiro pedido ao atendimento no ar.</h2></div><ol class="rollout">
+    <li><h3>Mapear um pedido que se repete</h3><p>Escolhemos com a equipe o volume que merece atenção, a pergunta que destrava o atendimento e quem assume depois.</p></li>
+    <li><h3>Escrever respostas e limites</h3><p>A empresa revisa oferta, horários, política comercial e frases de encaminhamento. Um caso fora dessas regras vai para uma pessoa.</p></li>
+    <li><h3>Conectar e ensaiar</h3><p>Definimos onde registrar o resumo e avaliamos agenda, CRM ou planilha. Testamos pedidos completos, respostas incompletas e exceções com quem vai atender.</p></li>
+    <li><h3>Entregar para a equipe</h3><p>O time pratica a tomada da conversa e sabe quem ajusta uma regra. Prazo, integrações, treinamento e eventual manutenção ficam descritos na proposta.</p></li>
+    </ol></div></section>
+  <section class="paper"><div class="wrap spread"><div><p class="eyebrow">Primeira semana</p><h2>O que medir no atendimento?</h2></div><div class="prose">
+    <p>Antes de ligar o fluxo, registre uma semana da rotina atual. Use o mesmo critério na primeira semana de operação e separe horário comercial de mensagens recebidas com a loja fechada.</p>
+    <ul><li><strong>Entrada e espera.</strong> Conte conversas novas e anote o intervalo até a primeira resposta útil. Nos pedidos transferidos, acompanhe também a espera até alguém assumir.</li>
+    <li><strong>Qualidade da passagem.</strong> Revise conversas em que o atendente precisou perguntar de novo. Identifique qual campo faltou e se a pergunta da triagem estava clara.</li>
+    <li><strong>Próximo passo.</strong> Separe pedido recebido, orçamento enviado e horário confirmado. Confira quantas conversas terminaram sem responsável ou retorno combinado.</li></ul>
+    <p>Se a resposta inicial ficou mais rápida e a fila humana cresceu, reveja quem recebe cada pedido antes de ampliar a automação.</p>
+    <a class="link" href="/blog/como-medir-perda-vendas-demora-atendimento/">Como medir perdas de vendas por demora no atendimento →</a></div></div></section>
+  <aside class="case"><div class="wrap spread"><div><p class="eyebrow">Caso Foajupe</p><h2>WhatsApp e vendas no mesmo fluxo.</h2></div><div class="prose"><p>Para a Foajupe, a Feed montou o agente de IA no WhatsApp e o funil de vendas com CRM no Feed Hub. O caso público apresenta as entregas e o depoimento do dono, em áudio e texto.</p>
+    <a class="link" href="/cases/foajupe/">Conhecer o caso Foajupe →</a> <a class="link" href="/feed-hub/">Ver como funciona o Feed Hub →</a></div></div></aside>
+  <section class="paper" id="perguntas"><div class="wrap spread" id="faq"><div><p class="eyebrow">Antes de contratar</p><h2>Perguntas frequentes.</h2></div><div class="faq"><details><summary>Posso manter o número de WhatsApp da empresa?</summary><p>A Feed avalia a conta do WhatsApp Business, a configuração do número e as integrações antes de confirmar a continuidade. Se a equipe precisa continuar atendendo pelo aplicativo, esse requisito entra no diagnóstico.</p></details><details><summary>A IA pode marcar horários na minha agenda?</summary><p>Ela pode recolher o serviço, o dia e o período desejados. Para confirmar um horário, é preciso ter acesso autorizado à disponibilidade e definir quem pode reservar. Sem essa integração, a equipe recebe o pedido para conferir a agenda.</p></details><details><summary>Quem controla o que o agente pode responder?</summary><p>A empresa aprova as fontes de informação, as respostas de referência e os motivos para chamar uma pessoa. Preço negociado, exceção de política e reclamação delicada ficam com um responsável. Esses limites são testados antes da entrada em operação.</p></details><details><summary>Preciso ter um CRM para começar?</summary><p>É possível começar com um registro em planilha e uma pessoa responsável pelas conversas. No Feed Hub, o histórico e o resumo podem acompanhar a oportunidade no funil. O destino do registro é definido no escopo.</p></details><details><summary>Quanto tempo leva a implantação?</summary><p>O prazo depende do estado das informações, das integrações e das exceções que precisam de teste. A Feed define as entregas, o treinamento e o prazo na proposta, antes do início.</p></details><details><summary>Quanto custa a automação e quando entra a IA?</summary><p>O valor depende do atendimento e das integrações. Um fluxo de regras pode ser suficiente. Quando o agente de IA faz sentido, entra como item da proposta. A proposta também distingue entrega pontual e manutenção. Veja <a href="/quanto-custa/">como a Feed compõe o preço</a>.</p></details><details><summary>Como posso conversar sobre o meu atendimento?</summary><p>Você pode <a href="/agendar/">agendar uma conversa com a Feed</a> para discutir o fluxo ou começar pelo <a href="/diagnostico/">Diagnóstico do Gargalo gratuito</a>. A Feed é de Ribeirão Preto (SP) e atende empresas de todo o Brasil de forma remota.</p></details></div></div></section>
+  <section class="closing"><div class="wrap spread"><h2>Qual pedido mais trava o seu atendimento?</h2><div class="prose"><p>Traga um exemplo para a conversa. A Feed avalia onde uma regra resolve, onde a IA ajuda e em que ponto a sua equipe precisa assumir.</p>
+    <div class="actions"><a class="btn dark" href="/agendar/">Agendar uma conversa</a><a class="btn outline" href="/diagnostico/">Fazer diagnóstico grátis</a></div></div></div></section></main>
+  <footer><div class="wrap"><a href="/" aria-label="Feed, página inicial"><img src="/assets/logo-preta.svg" width="90" height="30" alt="Feed"></a><p><a href="/agencia-de-ia-ribeirao-preto/">Agência de IA em Ribeirão Preto</a> · Atendimento remoto em todo o Brasil.</p><a href="/privacidade.html">Privacidade</a></div></footer>
+  </body></html>
