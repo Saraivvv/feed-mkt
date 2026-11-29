@@ -915,7 +915,7 @@ function renderHead(page) {
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="shortcut icon" type="image/svg+xml" href="/favicon.svg" />
-    ${page.stylesheet ? `<link rel="stylesheet" href="${page.stylesheet}" />` : `<link rel="preconnect" href="https://fonts.googleapis.com" />
+    ${page.stylesheet ? [page.stylesheet, ...(page.slug === "crm-para-whatsapp" ? ["/crm-para-whatsapp/simulador.css"] : [])].map(href => `<link rel="stylesheet" href="${href}" />`).join("\n    ") : `<link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;500;700;800;900&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="/seo-pages.css" />`}

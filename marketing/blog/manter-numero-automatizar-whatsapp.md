@@ -39,6 +39,17 @@ Imagine alguém que recebe pedidos pelo computador durante o dia e precisa conti
 
 Combine com o fornecedor o que a equipe precisa reencontrar na nova caixa. A Meta informa que até seis meses de mensagens individuais podem ser sincronizados. Os grupos continuam no aplicativo e ficam fora dessa sincronização. Se alguém recebe encomendas em um grupo, defina quem continuará acompanhando aquele espaço. [Requisitos, histórico e limites da coexistência](https://developers.facebook.com/documentation/business-messaging/whatsapp/embedded-signup/onboarding-business-app-users).
 
+## O que muda no aplicativo com a coexistência
+
+Antes de conectar o número, confirme quem fará o cadastro. A Meta exige que o fornecedor da integração seja um **Solution Partner** ou **Tech Provider**. Confira com a equipe quais recursos ela usa no dia a dia.
+
+- **Conversas individuais.** Mensagens temporárias, visualização única e localização em tempo real ficam desativadas. As listas de transmissão deixam de funcionar. As existentes ficam disponíveis apenas para leitura.
+- **Ferramentas do balcão.** Ligações de voz e vídeo, catálogo, mensagens de saudação e ausência, respostas rápidas e etiquetas continuam disponíveis no aplicativo. Esses recursos ficam fora da integração com a plataforma.
+- **Aparelhos da equipe.** A conexão desvincula os aparelhos adicionais. Depois, a equipe pode vincular novamente os compatíveis. A Meta exclui o WhatsApp para Windows e para Wear OS. Continue usando o celular principal: cerca de 14 dias de inatividade podem desconectar a integração.
+- **Histórico.** A empresa escolhe se quer compartilhar as conversas anteriores. Com a autorização, o fornecedor tem até 24 horas após a conexão para sincronizar o histórico.
+
+Consulte a [documentação da Meta sobre coexistência, aparelhos e sincronização](https://developers.facebook.com/documentation/business-messaging/whatsapp/embedded-signup/onboarding-business-app-users).
+
 ## Migração quando toda a equipe vai atender pela plataforma
 
 Este caminho faz sentido quando o telefone já está em embalagens, placas e cartões e a empresa decidiu concentrar as respostas em uma única caixa. O procedimento de registro convencional da Meta exige liberar primeiro o número que já está em uso no WhatsApp, com exclusão da conta anterior. Essa etapa é diferente da autorização de coexistência no aplicativo. Antes de autorizar qualquer exclusão, combine como guardar o que precisa ser consultado e quem assume os pedidos em andamento. [Registro convencional de um número comercial](https://developers.facebook.com/documentation/business-messaging/whatsapp/business-phone-numbers/phone-numbers).
@@ -62,3 +73,5 @@ Se a operação depende do aplicativo, incluam uma resposta enviada pelo celular
 O Hub abre a caixa de atendimento Chatwoot configurada para a empresa. Na implantação, peça para a equipe mostrar onde seu número será conectado e demonstrar o caminho escolhido com você. A presença da caixa no Hub, por si só, não confirma a elegibilidade do número para coexistência nem a transferência do histórico.
 
 Experimente a [triagem de um pedido pelo WhatsApp](/automacao-whatsapp/) e veja [como acompanhar a oportunidade no CRM para WhatsApp](/crm-para-whatsapp/). Na passagem para o comercial, a equipe confere o pedido, prepara a proposta e responde ao cliente.
+
+Se ainda está decidindo quais conversas automatizar, veja [quando vale a pena usar um agente de IA no WhatsApp e como testar durante uma semana](/blog/agente-ia-whatsapp-vale-a-pena/).
