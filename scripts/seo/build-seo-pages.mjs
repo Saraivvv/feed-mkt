@@ -37,11 +37,11 @@ const pages = [
   {
     slug: "ia-para-pequenas-empresas",
     type: "hub",
-    lastmod: "2026-10-22",
+    lastmod: "2026-11-29",
     title: "Agência de IA para pequenas empresas | Feed",
     h1: "IA para pequenas empresas, sem projeto inflado",
     eyebrow: "Serviço",
-    updated: "Atualizado em outubro de 2026.",
+    updated: "Atualizado em 29/11/2026.",
     description:
       "A Feed ajuda pequenas e médias empresas a destravar atendimento, follow-up e operação com automação. IA entra quando faz sentido. Ribeirão Preto e todo o Brasil.",
     intro:
@@ -51,6 +51,20 @@ const pages = [
     primaryCta: "Quero o diagnóstico",
     primaryHref: "/diagnostico/",
     sections: [
+      {
+        h2: "Como pequenas empresas usam IA?",
+        stacked: true,
+        paragraphs: ["Pequenas empresas usam IA para esclarecer dúvidas frequentes, reunir dados para um orçamento e preparar rascunhos de conteúdo para revisão. Escolha uma tarefa repetitiva e compare o resultado com o trabalho que a equipe já faz. No atendimento comercial, preço e fechamento continuam com uma pessoa."],
+        ordered: true,
+        list: ["Comece por uma demanda frequente.","Revise respostas com a equipe responsável.","Observe quais pedidos precisam de intervenção."],
+      },
+      {
+        h2: "Como posso criar IA para minha empresa?",
+        stacked: true,
+        paragraphs: ["Para criar uma solução de IA para sua empresa, comece com uma tarefa específica e exemplos reais sem dados pessoais. Defina a resposta esperada e quando uma pessoa deve assumir. Com a Feed, o diagnóstico serve para decidir o que implantar, quais informações serão necessárias e como testar antes de ampliar o uso."],
+        ordered: true,
+        list: ["Descreva um problema de cada vez.","Separe exemplos comuns e exceções.","Defina quem revisa o resultado."],
+      },
       {
         h2: "Pra quem é",
         paragraphs: ["Pro dono ou gestor de PME que virou o gargalo da própria operação. Sinais comuns:"],
@@ -128,7 +142,7 @@ const pages = [
         name: "Agência de IA para pequenas empresas | Feed",
         inLanguage: "pt-BR",
         about: { "@id": `${SITE}/ia-para-pequenas-empresas/#service` },
-        dateModified: "2026-10-22",
+        dateModified: "2026-11-29",
       },
       {
         "@context": "https://schema.org",
@@ -273,7 +287,7 @@ const pages = [
   {
     slug: "agencia-de-ia-ribeirao-preto",
     type: "local",
-    lastmod: "2026-11-28",
+    lastmod: "2026-11-29",
     title: "Agência de IA em Ribeirão Preto e região | Feed",
     h1: "Agência de IA em Ribeirão Preto para quem quer resultado, não hype.",
     eyebrow: "Ribeirão Preto e região",
@@ -307,6 +321,13 @@ const pages = [
       ["Quanto custa começar?", "Depende do gargalo. O preço é personalizado e sai numa proposta. O que compõe o valor está no guia de custos, e o diagnóstico gratuito ajuda a escolher o primeiro projeto."],
     ],
     extraSections: [
+      {
+        h2: "O que é uma agência de IA?",
+        stacked: true,
+        paragraphs: ["Uma agência de IA ajuda empresas a aplicar inteligência artificial em tarefas do dia a dia. A Feed trabalha com pequenas e médias empresas, identifica onde o atendimento ou a operação trava e implanta soluções com a equipe. Um exemplo é organizar a triagem de pedidos que chegam pelo WhatsApp antes da negociação."],
+        ordered: true,
+        list: ["Identifique uma tarefa que se repete.","Mostre como a equipe resolve o pedido hoje.","Combine quais decisões continuam com as pessoas."],
+      },
       {
         h2: "Quem atende e onde",
         paragraphs: [
@@ -384,12 +405,12 @@ const pages = [
   {
     slug: "quanto-custa",
     type: "pricing",
-    lastmod: "2026-10-20",
+    lastmod: "2026-11-29",
     llmsLabel: "Como funciona o preço",
     title: "Quanto custa automação e IA para pequena empresa | Feed",
     h1: "Quanto custa contratar a Feed para destravar a sua operação",
     eyebrow: "Preço",
-    updated: "Atualizado em outubro de 2026.",
+    updated: "Atualizado em 29/11/2026.",
     description:
       "Na Feed, o preço é personalizado. Veja o que compõe o valor, quando a IA entra como adicional e como sair com uma proposta feita para a sua empresa.",
     intro:
@@ -402,6 +423,14 @@ const pages = [
     secondaryHref: "/agentes-de-ia/",
     serviceName: "Automação de atendimento e processos para pequenas empresas, com preço personalizado",
     sections: [
+      {
+        h2: "Quanto custa um agente de IA para WhatsApp?",
+        stacked: true,
+        paragraphs: ["Na Feed, o preço de um agente de IA para WhatsApp é definido em proposta depois do diagnóstico. O valor depende das perguntas que o agente vai atender, das conexões necessárias com os sistemas da empresa e do acompanhamento após a implantação. A equipe continua responsável por informar preços e fechar negócios."],
+        ordered: true,
+        list: ["Separe exemplos de perguntas recorrentes.","Liste os sistemas que a equipe consulta.","Confira implantação e acompanhamento na proposta."],
+        after: ["Veja [como definir o escopo de um bot para WhatsApp Business](/automacao-whatsapp/) ou [agende uma conversa para avaliar o preço](/agendar/)."],
+      },
       {
         eyebrow: "Sem tabela",
         h2: "Por que não tem tabela de preço aqui",
@@ -750,6 +779,9 @@ function renderSection(section) {
       ? `<${ordered ? "ol" : "ul"} class="prose-list">${list.map((item) => `<li><span>${inline(item)}</span></li>`).join("")}</${ordered ? "ol" : "ul"}>`
       : "";
   const paras = (list) => (list || []).map((item) => `<p>${inline(item)}</p>`).join("");
+  if (section.stacked) return `<section class="decision answer-section prose-body">
+    <h2>${esc(section.h2)}</h2>${paras(section.paragraphs)}${items(section.list, section.ordered)}${paras(section.after)}
+  </section>`;
   return `<section class="decision prose">
         <div>${section.eyebrow ? `
           <p class="eyebrow">${esc(section.eyebrow)}</p>` : ""}
@@ -939,7 +971,7 @@ function renderHead(page) {
     <meta name="twitter:description" content="${esc(page.description)}" />
     <meta name="twitter:image" content="${SITE}/og-image.png" />
     <script type="application/ld+json">
-${JSON.stringify(pageSchema(page), null, 2)}
+${JSON.stringify([...pageSchema(page), ...(["automacao-whatsapp", "crm-para-whatsapp", "agencia-de-ia-ribeirao-preto"].includes(page.slug) ? [{ "@context": "https://schema.org", "@type": "WebPage", url: canonical, name: page.title, dateModified: page.lastmod }] : [])], null, 2)}
     </script>
   </head>`;
 }
@@ -1163,6 +1195,9 @@ h2 { font-size: clamp(1.55rem, 3vw, 2.2rem); line-height: 1.05; }
   border-radius: 8px;
   background: var(--surface-2);
 }
+.decision.answer-section { display: block; }
+.answer-section h2 { margin: 0 0 16px; }
+.answer-section p { max-width: 72ch; }
 ol { margin: 0; padding: 0; list-style: none; counter-reset: step; display: grid; gap: 16px; }
 ol li {
   counter-increment: step;

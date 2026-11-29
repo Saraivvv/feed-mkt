@@ -4,7 +4,7 @@ slug: agente-ia-whatsapp-vale-a-pena
 seoTitle: "Agente de IA no WhatsApp: quando vale a pena e como testar"
 description: "Compare regra, chatbot e agente em dois pedidos de orçamento. Veja o que medir por uma semana para decidir se a triagem ajuda sua equipe."
 date: 2026-07-21
-dateModified: 2026-11-28
+dateModified: 2026-11-29
 publishAt: 2026-07-21
 keyword: agente de IA no WhatsApp
 category: Automação de atendimento
@@ -98,6 +98,24 @@ Se a primeira resposta veio rápido, mas os pedidos continuaram sem dono, revise
 **Quem atualiza as respostas quando muda uma condição de venda?** Combine uma pessoa responsável pela informação e uma forma de avisar quem mantém o atendimento. Peça para ver como uma alteração chega à conversa e faça uma pergunta de teste. Uma resposta antiga sobre retirada ou prazo pode dar trabalho à equipe mesmo quando o restante da triagem funciona bem.
 
 **O que acontece se o cliente pedir uma pessoa logo de saída?** Inclua esse pedido no ensaio. Observe se o atendimento explica como a equipe assume e se alguém consegue localizar a pendência depois. Fora do horário, a mensagem precisa indicar quando haverá atendimento humano. A Feed atende de segunda a sexta, das 9h às 17h. Cada empresa deve usar o próprio horário e combinar quem cuida das mensagens acumuladas na abertura.
+
+## Como ativar agente de IA do WhatsApp?
+
+Para ativar um agente no WhatsApp da empresa, comece pelo número que a equipe usa e confirme quem pode autorizar a conexão. Na implantação com a Feed, você revisa as respostas, indica quem recebe a conversa quando a IA precisa de ajuda e testa exemplos antes de liberar o atendimento.
+
+1. Identifique quem administra o número comercial.
+2. Revise respostas com quem atende clientes.
+3. Teste a passagem da conversa para a equipe.
+
+## Como fazer um agente de IA para WhatsApp?
+
+Para fazer um agente de IA para WhatsApp, escolha uma tarefa que sua equipe consiga explicar com exemplos, como identificar o serviço procurado e a cidade do cliente. Reúna as orientações aprovadas pela empresa e ensaie casos em que faltam informações. Combine quem assume pedidos de preço, negociação ou fechamento.
+
+1. Escolha uma tarefa de triagem.
+2. Separe exemplos sem dados pessoais.
+3. Defina quem responde às exceções.
+
+Veja também [como fazer um chatbot no WhatsApp Business](/automacao-whatsapp/).
 
 ## O que combinar antes da implantação
 

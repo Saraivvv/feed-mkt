@@ -126,6 +126,9 @@ h2 { font-size: clamp(1.55rem, 3vw, 2.2rem); line-height: 1.05; }
   border-radius: 8px;
   background: var(--surface-2);
 }
+.decision.answer-section { display: block; }
+.answer-section h2 { margin: 0 0 16px; }
+.answer-section p { max-width: 72ch; }
 ol { margin: 0; padding: 0; list-style: none; counter-reset: step; display: grid; gap: 16px; }
 ol li {
   counter-increment: step;
