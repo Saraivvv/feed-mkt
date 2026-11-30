@@ -61,7 +61,8 @@ export function linksPage(links, noAr) {
     <style>
 @font-face{font-family:Barlow;src:url(/diagnostico/assets/barlow-700.woff2) format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:Barlow;src:url(/diagnostico/assets/barlow-800.woff2) format("woff2");font-weight:800;font-display:swap}
-:root{--ink:#0a0a09;--paper:#f4f5f0;--orange:#ffa300;font:700 17px/1.3 Barlow,Arial,sans-serif;color:var(--ink)}
+@font-face{font-family:Reserva;src:local("Arial Bold"),local("Roboto Bold"),local("Arial-BoldMT");font-weight:700 800;size-adjust:93%;ascent-override:107%;descent-override:21%;line-gap-override:0%}
+:root{--ink:#0a0a09;--paper:#f4f5f0;--orange:#ffa300;font:700 17px/1.3 Barlow,Reserva,Arial,sans-serif;color:var(--ink)}
 *,*::before,*::after{box-sizing:border-box}
 html{background:#ef7200}
 body,h1,p,ul{margin:0}
