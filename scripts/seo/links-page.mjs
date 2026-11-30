@@ -101,7 +101,7 @@ li a:active{transform:scale(.985)}
 @media(min-width:620px) and (max-width:959px){main{max-width:560px;padding-top:34px}h1{font-size:46px}.frase{margin:18px 0 28px}}
 @media(min-width:960px){
  main{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,480px);grid-template-rows:auto 1fr;column-gap:clamp(40px,6vw,90px);padding:30px 0}
- .logo{grid-column:1/-1;margin:0}.logo img{width:118px}
+ .logo{grid-column:1/-1;margin:0 0 0 -12px}.logo img{width:118px}
  .frase{align-self:center;text-align:left;margin:0}
  .kicker{font-size:13px}h1{font-size:clamp(36px,3.85vw,56px);margin-top:16px}
  nav{align-self:center}
