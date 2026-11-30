@@ -2,6 +2,7 @@ import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, write
 import { basename, dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { linksPage } from './seo/links-page.mjs';
+import { clientesPage } from './seo/clientes-page.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const out = join(root, 'dist');
@@ -23,6 +24,8 @@ writeFileSync(join(out, 'index.html'), html);
 mkdirSync(join(out, 'diagnostico'), { recursive: true });
 cpSync(join(chat, 'assets'), join(out, 'diagnostico/assets'), { recursive: true });
 cpSync(join(chat, 'index.html'), join(out, 'diagnostico/index.html'));
+mkdirSync(join(out, 'clientes'));
+writeFileSync(join(out, 'clientes/index.html'), clientesPage(html));
 // Links da bio do Instagram: só entra o destaque cuja página já existe neste build.
 const noAr = (caminho) => existsSync(join(out, caminho, 'index.html'));
 const { links } = JSON.parse(readFileSync(join(root, 'data/links.json'), 'utf8'));
