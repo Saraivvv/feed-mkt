@@ -1,0 +1,41 @@
+{
+  "_comoAtualizar": "Toda semana: cole a página nova como PRIMEIRO item de links, com id novo, destaque true, título, url e data. Ela aparece sozinha quando estiver no ar; até lá vale o próximo item com destaque. O UTM entra sozinho. Pode apagar o item com destaque mais antigo, desde que sobre um já publicado.",
+  "links": [
+    {
+      "id": "novo",
+      "titulo": "Como dividir o WhatsApp entre dois ou mais atendentes",
+      "url": "/blog/dividir-whatsapp-entre-atendentes/",
+      "destaque": true,
+      "data": "2026-12-03"
+    },
+    {
+      "id": "novo",
+      "titulo": "Feed Hub, da Feed, ou CRM genérico para vender pelo WhatsApp?",
+      "url": "/comparativo-crm-whatsapp/",
+      "destaque": true,
+      "data": "2026-11-29"
+    },
+    { "id": "agendar", "titulo": "Agendar uma conversa", "url": "/agendar/" },
+    {
+      "id": "whatsapp",
+      "titulo": "Falar no WhatsApp",
+      "detalhe": "(16) 99294-8473, seg a sex, 9h às 17h",
+      "url": "https://wa.me/5516992948473"
+    },
+    { "id": "feed-hub", "titulo": "Conheça o Feed Hub, da Feed", "url": "/feed-hub/" },
+    { "id": "caso-foajupe", "titulo": "Caso Foajupe", "url": "/cases/foajupe/" },
+    { "id": "blog", "titulo": "Blog", "url": "/blog/" },
+    {
+      "id": "app-android",
+      "titulo": "Google Play",
+      "detalhe": "Feed Hub no Android",
+      "url": "https://play.google.com/store/apps/details?id=com.agenciafeed.hub"
+    },
+    {
+      "id": "app-iphone",
+      "titulo": "App Store",
+      "detalhe": "Feed Hub no iPhone",
+      "url": "https://apps.apple.com/br/app/feed-hub/id6836615831"
+    }
+  ]
+}

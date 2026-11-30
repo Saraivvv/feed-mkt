@@ -1,6 +1,7 @@
 import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { basename, dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { linksPage } from './seo/links-page.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const out = join(root, 'dist');
@@ -22,6 +23,11 @@ writeFileSync(join(out, 'index.html'), html);
 mkdirSync(join(out, 'diagnostico'), { recursive: true });
 cpSync(join(chat, 'assets'), join(out, 'diagnostico/assets'), { recursive: true });
 cpSync(join(chat, 'index.html'), join(out, 'diagnostico/index.html'));
+// Links da bio do Instagram: só entra o destaque cuja página já existe neste build.
+const noAr = (caminho) => existsSync(join(out, caminho, 'index.html'));
+const { links } = JSON.parse(readFileSync(join(root, 'data/links.json'), 'utf8'));
+mkdirSync(join(out, 'links'));
+writeFileSync(join(out, 'links/index.html'), linksPage(links, noAr));
 // C-370: a tag de métricas do Hub entra em toda página publicada, inclusive nos posts novos do blog.
 const TAG = '<script defer src="https://hub.agenciafeed.com/t.js" data-hub="fh_e71ab0bbbca4d238e9901887"></script>';
 let marcadas = 0;

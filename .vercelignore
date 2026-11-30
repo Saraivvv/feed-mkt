@@ -11,6 +11,8 @@ scripts/*
 !scripts/build-site.mjs
 !scripts/seo
 !scripts/seo/**
+!data
+!data/links.json
 !public
 !public/**
 !conceitos
