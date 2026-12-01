@@ -4,6 +4,7 @@ import { fileURLToPath } from "node:url";
 import { whatsappPage, whatsappBody } from "./whatsapp-service.mjs";
 import { crmPage, crmBody } from "./crm-whatsapp.mjs";
 import { fatos, fatosBody } from "./feed-fatos.mjs";
+import { feedHubBody, feedHubHead } from "./feed-hub-page.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const PUBLIC_DIR = join(ROOT, "public");
@@ -528,72 +529,16 @@ const pages = [
   {
     slug: "feed-hub",
     type: "service",
-    lastmod: "2026-11-28",
+    stylesheet: "/feed-hub/filme.css",
+    themeColor: "#FFA300",
+    lastmod: "2026-12-01",
     llmsLabel: "Feed Hub, o app da Feed",
     relatedLabel: "Feed Hub: o app onde a equipe atende, vende e aprova",
     breadcrumbName: "Feed Hub",
     title: "Feed Hub: app de atendimento, funil e aprovações | Feed",
-    h1: "Feed Hub: o app onde a sua equipe atende, vende e aprova",
-    eyebrow: "Produto",
-    updated: "Publicado em novembro de 2026.",
+    h1: "Feed Hub: Sua equipe atende, vende e aprova pelo celular.",
     description:
       "O Feed Hub é o app da Feed para Android e iPhone: a equipe atende o WhatsApp, acompanha o funil de vendas, aprova posts e orçamentos e recebe avisos no celular.",
-    intro:
-      "O Feed Hub é o app onde a sua equipe atende, vende e aprova tudo o que a Feed instala. Está no Google Play desde 09/11/2026 e na App Store, para iPhone e iPad.",
-    answer:
-      "O Feed Hub é o app da Feed para Android e iPhone. Nele, a equipe atende o WhatsApp, acompanha o funil de vendas, aprova posts e orçamentos e recebe avisos no celular.",
-    answerNote: "Disponível no Google Play e na App Store. O acesso é para empresas clientes, com conta criada pela Feed.",
-    primaryCta: "Quero o diagnóstico",
-    primaryHref: "/diagnostico/",
-    secondaryCta: "Ver no Google Play",
-    secondaryHref: "https://play.google.com/store/apps/details?id=com.agenciafeed.hub",
-    sections: [
-      {
-        h2: "O que a equipe faz no Feed Hub",
-        list: [
-          "**Atende o WhatsApp.** O Agente de IA responde na hora e, quando a conversa pede gente, passa para a equipe com o resumo anotado. Veja [atendimento no WhatsApp](/automacao-whatsapp/).",
-          "**Acompanha o funil de vendas.** A conversa vira oportunidade numa etapa do funil. Quem sumiu ganha acompanhamento automático, e a proposta sai em PDF, pelo celular.",
-          "**Aprova posts e orçamentos.** A peça chega para aprovação. Aprovou, a Feed publica.",
-          "**Recebe aviso no celular.** Chegou cliente, tem post para aprovar ou um contato esfriou: o aviso chega na hora.",
-        ],
-        figures: [
-          { src: "/assets/tela-inicio.webp", width: 1080, height: 2430, alt: "Tela de Início do Feed Hub, com dados de demonstração", caption: "Início: o que precisa de você. Dados de demonstração." },
-          { src: "/assets/tela-atendimento.webp", width: 1080, height: 2430, alt: "Feed Hub no celular, com dados de demonstração: a cliente pergunta no WhatsApp e o Agente responde", caption: "Atendimento. Dados de demonstração." },
-          { src: "/assets/tela-funil.webp", width: 1080, height: 2430, alt: "Tela Funil do Feed Hub, com dados de demonstração", caption: "Funil de vendas. Dados de demonstração." },
-          { src: "/assets/tela-aprovar.webp", width: 1080, height: 2430, alt: "Tela Aprovar do Feed Hub, com dados de demonstração", caption: "Aprovação de posts. Dados de demonstração." },
-        ],
-      },
-      {
-        h2: "Para quem é",
-        paragraphs: [
-          "[Veja como acompanhar um orçamento no CRM para WhatsApp](/crm-para-whatsapp/).",
-          "O Feed Hub é para a equipe das empresas atendidas pela Feed. Ele acompanha o que a Feed instala: atendimento, funil de vendas e redes sociais.",
-          "Cada cliente recebe a plataforma com a própria marca, no navegador e no app. O acesso é para empresas clientes, com conta criada pela Feed.",
-        ],
-      },
-      {
-        h2: "O que mais a plataforma reúne",
-        list: [
-          "CRM com funil de vendas.",
-          "Instagram: aprovação de posts e agendamento.",
-          "Métricas do site, solicitações e financeiro.",
-          "Área de IA, com Agentes que ajudam a equipe em tarefas do dia a dia. Veja [agentes de IA](/agentes-de-ia/).",
-        ],
-      },
-      {
-        h2: "Quem já usa",
-        paragraphs: [
-          "A operação da Foajupe roda com a Feed, com funil e CRM no Feed Hub e proposta em PDF. [Ver o caso Foajupe](/cases/foajupe/).",
-        ],
-      },
-      {
-        h2: "Como começar",
-        paragraphs: [
-          "O Feed Hub acompanha o que a Feed instala na sua empresa. O caminho começa pelo Diagnóstico do Gargalo. Preço e escopo saem numa proposta, depois de uma conversa com o Guilherme. Veja o que compõe o valor em [quanto custa](/quanto-custa/).",
-          "O app está no [Google Play](https://play.google.com/store/apps/details?id=com.agenciafeed.hub) e na [App Store](https://apps.apple.com/br/app/feed-hub/id6836615831).",
-        ],
-      },
-    ],
     faqs: [
       ["O que é o Feed Hub?", "O Feed Hub é o app da Feed para Android e iPhone, disponível no Google Play e na App Store. Nele, a equipe atende o WhatsApp, acompanha o funil de vendas, aprova posts e orçamentos e recebe avisos no celular."],
       ["O Feed Hub tem versão para iPhone?", "Sim. O app está na App Store, para iPhone e iPad, e no Google Play, para Android."],
@@ -612,7 +557,7 @@ const pages = [
         about: { "@id": `${SITE}/#feed-hub` },
         publisher: { "@id": `${SITE}/#organization` },
         datePublished: "2026-11-28",
-        dateModified: "2026-11-28",
+        dateModified: "2026-12-01",
       },
       {
         "@context": "https://schema.org",
@@ -630,11 +575,6 @@ const pages = [
         mainEntityOfPage: `${SITE}/feed-hub/`,
         publisher: { "@id": `${SITE}/#organization` },
       },
-    ],
-    related: ["automacao-whatsapp", "agentes-de-ia", "cases/foajupe", "quanto-custa"],
-    relatedPosts: [
-      ["/blog/crm-ia-pequena-empresa/", "CRM com IA para pequena empresa: o que realmente importa"],
-      ["/blog/follow-up-automatico-sem-parecer-robo/", "Follow-up automático sem parecer robô"],
     ],
   },
   {
@@ -750,16 +690,6 @@ function inline(value) {
     .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, '<a href="$2">$1</a>');
 }
 
-function renderFigures(figures) {
-  if (!figures || !figures.length) return "";
-  return `<div class="shots">${figures
-    .map(
-      (f) =>
-        `<figure><img src="${f.src}" alt="${esc(f.alt)}" width="${f.width}" height="${f.height}" loading="lazy" decoding="async" /><figcaption>${esc(f.caption)}</figcaption></figure>`
-    )
-    .join("")}</div>`;
-}
-
 function renderQuote(section) {
   const logo = section.logo
     ? `<img class="client-logo" src="${section.logo.src}" alt="${esc(section.logo.alt)}" width="${section.logo.width}" height="${section.logo.height}" loading="lazy" decoding="async" />`
@@ -788,7 +718,7 @@ function renderSection(section) {
           <h2>${esc(section.h2)}</h2>
         </div>
         <div class="prose-body">
-          ${renderQuote(section)}${paras(section.paragraphs)}${items(section.list, section.ordered)}${paras(section.after)}${items(section.list2, section.ordered)}${paras(section.closing)}${renderFigures(section.figures)}
+          ${renderQuote(section)}${paras(section.paragraphs)}${items(section.list, section.ordered)}${paras(section.after)}${items(section.list2, section.ordered)}${paras(section.closing)}
         </div>
       </section>`;
 }
@@ -958,7 +888,7 @@ function renderHead(page) {
     <meta name="description" content="${esc(page.description)}" />
     <link rel="canonical" href="${canonical}" />
     <meta name="robots" content="index, follow" />
-    <meta name="theme-color" content="#070707" />
+    <meta name="theme-color" content="${page.themeColor || "#070707"}" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Feed" />
     <meta property="og:locale" content="pt_BR" />
@@ -972,7 +902,8 @@ function renderHead(page) {
     <meta name="twitter:image" content="${SITE}/og-image.png" />
     <script type="application/ld+json">
 ${JSON.stringify([...pageSchema(page), ...(["automacao-whatsapp", "crm-para-whatsapp", "agencia-de-ia-ribeirao-preto"].includes(page.slug) ? [{ "@context": "https://schema.org", "@type": "WebPage", url: canonical, name: page.title, dateModified: page.lastmod }] : [])], null, 2)}
-    </script>
+    </script>${page.slug === "feed-hub" ? `
+    ${feedHubHead}` : ""}
   </head>`;
 }
 
@@ -980,6 +911,7 @@ function renderPage(page) {
   if (page === fatos) return renderHead(page) + fatosBody;
   if (page.slug === "automacao-whatsapp") return renderHead(page) + whatsappBody(page, esc, inline);
   if (page.slug === "crm-para-whatsapp") return renderHead(page) + crmBody(page, esc);
+  if (page.slug === "feed-hub") return renderHead(page) + feedHubBody(page, esc, inline);
   const related = page.related
     .map((slug) => {
       const item = pages.find((p) => p.slug === slug);
@@ -1277,10 +1209,6 @@ ol li::before {
   .cards, .faq-grid { grid-template-columns: 1fr; }
   .cards article { min-height: 0; }
 }
-.shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 18px; margin-top: 28px; }
-.shots figure { margin: 0; }
-.shots img { display: block; width: 100%; height: auto; border-radius: 18px; border: 1px solid var(--line); background: var(--surface); }
-.shots figcaption { margin-top: 10px; color: var(--muted); font-size: 0.86rem; line-height: 1.4; }
 .quote { margin: 0 0 22px; padding: 22px 24px; border-left: 3px solid var(--orange); border-radius: 0 14px 14px 0; background: var(--surface); }
 .quote p { margin: 0; color: var(--white); font-size: 1.18rem; line-height: 1.5; }
 .quote footer { margin-top: 12px; color: var(--muted); font-size: 0.92rem; }
