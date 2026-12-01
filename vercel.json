@@ -25,7 +25,7 @@
       "statusCode": 301
     },
     {
-      "source": "/:pagina(agencia-de-ia-ribeirao-preto|agencia-de-marketing-bebedouro|agendar|agentes-de-ia|automacao-whatsapp|crm-para-whatsapp|blog|diagnostico|diagnostico-ia-empresa|feed-hub|ia-para-pequenas-empresas|quanto-custa)",
+      "source": "/:pagina(agencia-de-ia-ribeirao-preto|agencia-de-marketing-bebedouro|agendar|agentes-de-ia|automacao-whatsapp|clientes|crm-para-whatsapp|blog|diagnostico|diagnostico-ia-empresa|feed-hub|ia-para-pequenas-empresas|links|quanto-custa)",
       "destination": "/:pagina/",
       "statusCode": 308
     },
