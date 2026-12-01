@@ -3,14 +3,15 @@
   "links": [
     {
       "id": "novo",
-      "titulo": "Como dividir o WhatsApp entre dois ou mais atendentes",
+      "titulo": "Como dividir o WhatsApp entre atendentes",
       "url": "/blog/dividir-whatsapp-entre-atendentes/",
       "destaque": true,
       "data": "2026-12-03"
     },
     {
-      "id": "novo",
+      "id": "comparativo-crm-whatsapp",
       "titulo": "Feed Hub ou CRM genérico para vender pelo WhatsApp?",
+      "manterNaLista": true,
       "url": "/comparativo-crm-whatsapp/",
       "destaque": true,
       "data": "2026-11-29"

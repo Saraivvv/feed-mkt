@@ -19,10 +19,11 @@ export function escolheLinks(links, noAr) {
   const publicado = (l) => !l.caminho || noAr(l.caminho);
   const novo = prontos.find((l) => l.destaque && publicado(l));
   if (!novo) throw new Error("data/links.json: nenhum item com destaque está no ar.");
-  const resto = prontos.filter((l) => !l.destaque);
+  const resto = prontos.filter((l) => !l.destaque || (l !== novo && l.manterNaLista && publicado(l)))
+    .map((l) => l.destaque ? { ...l, destaque: false } : l);
   const quebrado = resto.find((l) => !publicado(l));
   if (quebrado) throw new Error(`data/links.json: ${quebrado.url} não existe no site.`);
-  return [novo, ...resto];
+  return [{ ...novo, id: "novo" }, ...resto];
 }
 
 const SETA = '<svg class="seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';

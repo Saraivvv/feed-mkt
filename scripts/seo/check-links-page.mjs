@@ -18,6 +18,9 @@ assert.throws(() => escolheLinks(links, () => false), /destaque/);
 assert.throws(() => escolheLinks(links, (c) => c !== "/agendar/"), /agendar/);
 
 const html = linksPage(links, () => true);
+for (const item of destaques.slice(1).filter((l) => l.manterNaLista)) {
+  assert.equal(escolheLinks(links, () => true).find((l) => l.url === item.url)?.destaque, false);
+}
 assert.ok(!/feed hub, da feed/i.test(html), "o nome é só Feed Hub (dono, 30/11/2026)");
 assert.equal(html.match(/<h1/g).length, 1);
 assert.match(html, /content="noindex, follow"/);
