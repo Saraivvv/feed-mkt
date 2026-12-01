@@ -5,15 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="shortcut icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;500;700;800;900&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="/seo-pages.css" />
+    <link rel="stylesheet" href="/feed-hub/filme.css" />
     <title>Feed Hub: app de atendimento, funil e aprovações | Feed</title>
     <meta name="description" content="O Feed Hub é o app da Feed para Android e iPhone: a equipe atende o WhatsApp, acompanha o funil de vendas, aprova posts e orçamentos e recebe avisos no celular." />
     <link rel="canonical" href="https://agenciafeed.com/feed-hub/" />
     <meta name="robots" content="index, follow" />
-    <meta name="theme-color" content="#070707" />
+    <meta name="theme-color" content="#FFA300" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Feed" />
     <meta property="og:locale" content="pt_BR" />
@@ -41,7 +38,7 @@
       "@id": "https://agenciafeed.com/#organization"
     },
     "datePublished": "2026-11-28",
-    "dateModified": "2026-11-28"
+    "dateModified": "2026-12-01"
   },
   {
     "@context": "https://schema.org",
@@ -129,125 +126,217 @@
   }
 ]
     </script>
+    <link rel="preload" href="/diagnostico/assets/barlow-800.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/diagnostico/assets/barlow-500.woff2" as="font" type="font/woff2" crossorigin />
+    <script>
+/* O filme só liga com WebGL2, por http e sem pedido de movimento reduzido. Nos outros casos a página é a mesma, em seções comuns. */
+(function(d){d.classList.add('js');if(window.WebGL2RenderingContext&&location.protocol!=='file:'&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&window.CSS&&CSS.supports('clip-path','circle(1px at 1px 1px)'))d.classList.add('cine')})(document.documentElement)
+    </script>
   </head>
-  <body>
-    <main class="shell">
-      <header class="top">
-        <a class="brand" href="/" aria-label="Feed"><img src="/brand/feed-logo-simples-branca.png" alt="Feed" /></a>
-        <nav aria-label="Navegação principal">
-          <a href="/ia-para-pequenas-empresas/">IA para PMEs</a>
-          <a href="/feed-hub/">Feed Hub</a>
-          <a href="/blog/">Blog</a>
-          <a href="/#contato">Contato</a>
-        </nav>
-      </header>
+<body>
+<svg class="sprite" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 26"><path fill="#2FB6FF" d="M1.2.9 13.6 13 1.2 25.1c-.5-.3-.8-.9-.8-1.6V2.5c0-.7.3-1.3.8-1.6z"/><path fill="#31D07C" d="M17.8 8.8 13.6 13 1.2.9c.4-.2.9-.2 1.3.1l15.3 7.8z"/><path fill="#FF4A4A" d="M17.8 17.2 2.5 25c-.4.3-.9.3-1.3.1L13.6 13l4.2 4.2z"/><path fill="#FFC928" d="m22.6 14.3-4.8 2.9-4.2-4.2 4.2-4.2 4.8 2.7c1 .6 1 2.2 0 2.8z"/></symbol>
+  <symbol id="i-maca" viewBox="0 0 24 24"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></symbol>
+  <symbol id="i-seta" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="2" d="M2 8h11M9 4l4 4-4 4"/></symbol>
+</svg>
 
-      <section class="hero">
-        <div>
-          <p class="eyebrow">Produto</p>
-          <h1>Feed Hub: o app onde a sua equipe atende, vende e aprova</h1>
-          <p class="updated">Publicado em novembro de 2026.</p>
-          <p class="intro">O Feed Hub é o app onde a sua equipe atende, vende e aprova tudo o que a Feed instala. Está no Google Play desde 09/11/2026 e na App Store, para iPhone e iPad.</p>
-          <div class="actions">
-            <a class="button" href="/diagnostico/">Quero o diagnóstico</a>
-            <a class="text-link" href="https://play.google.com/store/apps/details?id=com.agenciafeed.hub" target="_blank" rel="noopener">Ver no Google Play</a>
-          </div>
-        </div>
-        <aside class="answer-box">
-          <span>Resposta curta</span>
-          <p>O Feed Hub é o app da Feed para Android e iPhone. Nele, a equipe atende o WhatsApp, acompanha o funil de vendas, aprova posts e orçamentos e recebe avisos no celular.</p>
-          <small>Disponível no Google Play e na App Store. O acesso é para empresas clientes, com conta criada pela Feed.</small>
-        </aside>
-      </section>
+<main>
+<!-- O FILME: um aparelho só, sete cenas, um pedido só (Lia Ventora, dados de demonstração) -->
+<div class="filme" id="filme">
+<div class="palco">
 
-      <section class="decision prose">
-        <div>
-          <h2>O que a equipe faz no Feed Hub</h2>
+  <section class="cap c0 laranja" id="topo" aria-label="Abertura">
+    <div class="fundo"><span class="grade"></span><span class="vinheta"></span></div>
+    <header class="topo">
+      <a class="marca" href="/" aria-label="Feed, ir para o site"><img src="/assets/logo-preta.svg" alt="Feed" width="98" height="33"></a>
+      <a class="pilula" href="https://wa.me/5516992948473" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Falar no WhatsApp</a>
+    </header>
+    <div class="cap-in">
+      <div class="cap-txt">
+        <h1 data-in style="--d:.05s"><img class="assinatura" src="/assets/feed-hub.svg" alt="Feed Hub:" width="500" height="91"><span class="frase">Sua equipe atende, vende e aprova <mark>pelo celular.</mark></span></h1>
+        <p class="sub" data-in style="--d:.16s">O app onde a equipe atende o WhatsApp, acompanha o funil, aprova posts e orçamentos e recebe aviso. Para Android e iPhone.</p>
+        <div class="acoes" data-in style="--d:.26s">
+          <a class="btn btn-preto" href="/diagnostico/">Quero o diagnóstico</a>
+          <a class="btn btn-linha" href="/agendar/">Agendar uma conversa</a>
         </div>
-        <div class="prose-body">
-          <ul class="prose-list"><li><span><strong>Atende o WhatsApp.</strong> O Agente de IA responde na hora e, quando a conversa pede gente, passa para a equipe com o resumo anotado. Veja <a href="/automacao-whatsapp/">atendimento no WhatsApp</a>.</span></li><li><span><strong>Acompanha o funil de vendas.</strong> A conversa vira oportunidade numa etapa do funil. Quem sumiu ganha acompanhamento automático, e a proposta sai em PDF, pelo celular.</span></li><li><span><strong>Aprova posts e orçamentos.</strong> A peça chega para aprovação. Aprovou, a Feed publica.</span></li><li><span><strong>Recebe aviso no celular.</strong> Chegou cliente, tem post para aprovar ou um contato esfriou: o aviso chega na hora.</span></li></ul><div class="shots"><figure><img src="/assets/tela-inicio.webp" alt="Tela de Início do Feed Hub, com dados de demonstração" width="1080" height="2430" loading="lazy" decoding="async" /><figcaption>Início: o que precisa de você. Dados de demonstração.</figcaption></figure><figure><img src="/assets/tela-atendimento.webp" alt="Feed Hub no celular, com dados de demonstração: a cliente pergunta no WhatsApp e o Agente responde" width="1080" height="2430" loading="lazy" decoding="async" /><figcaption>Atendimento. Dados de demonstração.</figcaption></figure><figure><img src="/assets/tela-funil.webp" alt="Tela Funil do Feed Hub, com dados de demonstração" width="1080" height="2430" loading="lazy" decoding="async" /><figcaption>Funil de vendas. Dados de demonstração.</figcaption></figure><figure><img src="/assets/tela-aprovar.webp" alt="Tela Aprovar do Feed Hub, com dados de demonstração" width="1080" height="2430" loading="lazy" decoding="async" /><figcaption>Aprovação de posts. Dados de demonstração.</figcaption></figure></div>
-        </div>
-      </section>
+      </div>
+      <div class="vaga" data-nosnippet><div class="fone"><div class="tela"><noscript><img src="/assets/tela-atendimento.webp" width="1080" height="2430" alt="Feed Hub no celular, com dados de demonstração: a cliente pergunta no WhatsApp e o Agente responde"></noscript></div><noscript><img class="moldura" src="/assets/fone.webp" width="760" height="1638" alt=""></noscript></div></div>
+    </div>
+  </section>
 
-      <section class="decision prose">
-        <div>
-          <h2>Para quem é</h2>
-        </div>
-        <div class="prose-body">
-          <p><a href="/crm-para-whatsapp/">Veja como acompanhar um orçamento no CRM para WhatsApp</a>.</p><p>O Feed Hub é para a equipe das empresas atendidas pela Feed. Ele acompanha o que a Feed instala: atendimento, funil de vendas e redes sociais.</p><p>Cada cliente recebe a plataforma com a própria marca, no navegador e no app. O acesso é para empresas clientes, com conta criada pela Feed.</p>
-        </div>
-      </section>
+  <section class="cap c1 preto e" aria-labelledby="c1-t">
+    <div class="fundo"><span class="grade"></span></div>
+    <div class="cap-in">
+      <div class="cap-txt">
+        <p class="trecho"><b>01</b><span>Atende o WhatsApp</span></p>
+        <h2 id="c1-t">A cliente chama. O Agente responde <mark>na hora.</mark></h2>
+        <p class="sub">Sábado, 22:47. O Agente de IA tira a dúvida e pergunta o que falta, sem fila. Veja o <a href="/automacao-whatsapp/">atendimento no WhatsApp</a>.</p>
+        <small class="demo">Dados de demonstração</small>
+      </div>
+      <div class="vaga" data-nosnippet><div class="fone"><div class="tela"><noscript><img src="/assets/tela-atendimento.webp" width="1080" height="2430" loading="lazy" alt="Conversa de demonstração: a cliente Lia pergunta por cadernos e o Agente responde"></noscript></div><noscript><img class="moldura" src="/assets/fone.webp" width="760" height="1638" alt="" loading="lazy"></noscript></div></div>
+    </div>
+  </section>
 
-      <section class="decision prose">
-        <div>
-          <h2>O que mais a plataforma reúne</h2>
-        </div>
-        <div class="prose-body">
-          <ul class="prose-list"><li><span>CRM com funil de vendas.</span></li><li><span>Instagram: aprovação de posts e agendamento.</span></li><li><span>Métricas do site, solicitações e financeiro.</span></li><li><span>Área de IA, com Agentes que ajudam a equipe em tarefas do dia a dia. Veja <a href="/agentes-de-ia/">agentes de IA</a>.</span></li></ul>
-        </div>
-      </section>
+  <section class="cap c2 papel" aria-labelledby="c2-t">
+    <div class="fundo"><span class="grade"></span></div>
+    <div class="cap-in">
+      <div class="cap-txt">
+        <p class="trecho"><b>02</b><span>Passa para a equipe</span></p>
+        <h2 id="c2-t">Pediu gente? O resumo <mark>já está pronto.</mark></h2>
+        <p class="sub">Quando a conversa pede gente, o Agente passa para a sua equipe com tudo anotado. Ninguém pergunta de novo.</p>
+        <small class="demo">Dados de demonstração</small>
+      </div>
+      <div class="vaga" data-nosnippet><div class="fone"></div></div>
+    </div>
+  </section>
 
-      <section class="decision prose">
-        <div>
-          <h2>Quem já usa</h2>
-        </div>
-        <div class="prose-body">
-          <p>A operação da Foajupe roda com a Feed, com funil e CRM no Feed Hub e proposta em PDF. <a href="/cases/foajupe/">Ver o caso Foajupe</a>.</p>
-        </div>
-      </section>
+  <section class="cap c3 laranja e" aria-labelledby="c3-t">
+    <div class="fundo"><span class="grade"></span><span class="vinheta"></span></div>
+    <div class="cap-in">
+      <div class="cap-txt">
+        <p class="trecho"><b>03</b><span>Acompanha o funil</span></p>
+        <h2 id="c3-t">A conversa vira <mark>oportunidade.</mark></h2>
+        <p class="sub">Cada uma numa etapa do funil. Quem sumiu ganha acompanhamento automático, e a proposta sai em PDF, pelo celular. Veja o <a href="/crm-para-whatsapp/">CRM para WhatsApp</a>.</p>
+        <small class="demo">Dados de demonstração</small>
+      </div>
+      <div class="vaga" data-nosnippet><div class="fone"><div class="tela"><noscript><img src="/assets/tela-funil.webp" width="1080" height="2430" loading="lazy" alt="Tela Funil do Feed Hub, com dados de demonstração"></noscript></div><noscript><img class="moldura" src="/assets/fone.webp" width="760" height="1638" alt="" loading="lazy"></noscript></div></div>
+    </div>
+  </section>
 
-      <section class="decision prose">
-        <div>
-          <h2>Como começar</h2>
-        </div>
-        <div class="prose-body">
-          <p>O Feed Hub acompanha o que a Feed instala na sua empresa. O caminho começa pelo Diagnóstico do Gargalo. Preço e escopo saem numa proposta, depois de uma conversa com o Guilherme. Veja o que compõe o valor em <a href="/quanto-custa/">quanto custa</a>.</p><p>O app está no <a href="https://play.google.com/store/apps/details?id=com.agenciafeed.hub">Google Play</a> e na <a href="https://apps.apple.com/br/app/feed-hub/id6836615831">App Store</a>.</p>
-        </div>
-      </section>
+  <section class="cap c4 preto" aria-labelledby="c4-t">
+    <div class="fundo"><span class="grade"></span></div>
+    <div class="cap-in">
+      <div class="cap-txt">
+        <p class="trecho"><b>04</b><span>Aprova posts e orçamentos</span></p>
+        <h2 id="c4-t">A peça chega. <mark>Você aprova.</mark></h2>
+        <p class="sub">Posts e orçamentos chegam para aprovação, no celular. Aprovou, a Feed publica.</p>
+        <small class="demo">Dados de demonstração</small>
+      </div>
+      <div class="vaga" data-nosnippet><div class="fone"><div class="tela"><noscript><img src="/assets/tela-aprovar.webp" width="1080" height="2430" loading="lazy" alt="Tela Aprovar do Feed Hub, com dados de demonstração"></noscript></div><noscript><img class="moldura" src="/assets/fone.webp" width="760" height="1638" alt="" loading="lazy"></noscript></div></div>
+    </div>
+  </section>
 
-      <section class="faq">
-        <p class="eyebrow">Perguntas frequentes</p>
-        <div class="faq-grid">
-          <article><h2>O que é o Feed Hub?</h2><p>O Feed Hub é o app da Feed para Android e iPhone, disponível no Google Play e na App Store. Nele, a equipe atende o WhatsApp, acompanha o funil de vendas, aprova posts e orçamentos e recebe avisos no celular.</p></article>
-          <article><h2>O Feed Hub tem versão para iPhone?</h2><p>Sim. O app está na App Store, para iPhone e iPad, e no Google Play, para Android.</p></article>
-          <article><h2>Preciso ficar olhando o app o dia todo?</h2><p>Não. O Hub avisa no celular quando chega cliente, quando tem post para aprovar ou quando um contato esfriou.</p></article>
-          <article><h2>O Agente de IA responde sozinho?</h2><p>Ele responde na hora e, quando a conversa pede gente, passa para a sua equipe com o resumo pronto.</p></article>
-          <article><h2>Quanto custa?</h2><p>O preço é personalizado e sai numa proposta, depois de uma conversa sobre o seu caso. Veja o que compõe o valor em <a href="/quanto-custa/">quanto custa</a>.</p></article>
-        </div>
-      </section>
+  <section class="cap c5 papel e" aria-labelledby="c5-t">
+    <div class="fundo"><span class="grade"></span></div>
+    <div class="cap-in">
+      <div class="cap-txt">
+        <p class="trecho"><b>05</b><span>Recebe aviso no celular</span></p>
+        <h2 id="c5-t">Não precisa ficar olhando. <mark>O Hub avisa.</mark></h2>
+        <p class="sub">Chegou cliente, tem post para aprovar ou um contato esfriou: o aviso chega na hora.</p>
+        <small class="demo">Dados de demonstração</small>
+      </div>
+      <div class="vaga" data-nosnippet><div class="fone"><div class="tela"><noscript><img src="/assets/tela-bloqueio.webp" width="1080" height="2430" loading="lazy" alt="Tela de bloqueio do celular, onde chegam os avisos do Feed Hub"></noscript></div><noscript><img class="moldura" src="/assets/fone.webp" width="760" height="1638" alt="" loading="lazy"></noscript></div></div>
+    </div>
+  </section>
 
-      <section class="related">
-        <div>
-          <p class="eyebrow">Continue pelo cluster</p>
-          <h2>Páginas e guias relacionados</h2>
+  <section class="cap c6 laranja" aria-labelledby="c6-t">
+    <div class="fundo"><span class="grade"></span><span class="vinheta"></span></div>
+    <div class="cap-in">
+      <div class="cap-txt">
+        <p class="trecho"><b>06</b><span>No navegador e no app</span></p>
+        <h2 id="c6-t">E chega com <mark>a sua marca.</mark></h2>
+        <p class="sub">Cada cliente recebe a plataforma com a própria marca, no navegador e no app.</p>
+        <div class="acoes lojas">
+          <a class="play" href="https://play.google.com/store/apps/details?id=com.agenciafeed.hub" target="_blank" rel="noopener" aria-label="Feed Hub no Google Play"><svg aria-hidden="true"><use href="#i-play"/></svg><span><small>Disponível no</small><b>Google Play</b></span></a>
+          <a class="play" href="https://apps.apple.com/br/app/feed-hub/id6836615831" target="_blank" rel="noopener" aria-label="Feed Hub na App Store"><svg aria-hidden="true"><use href="#i-maca"/></svg><span><small>Baixar na</small><b>App Store</b></span></a>
         </div>
-        <div class="related-links">
-          <a href="/automacao-whatsapp/">Atendimento no WhatsApp que responde rápido sem parecer robô</a><a href="/agentes-de-ia/">Agentes de IA treinados no contexto da sua empresa</a><a href="/cases/foajupe/">Caso Foajupe: o que a Feed montou</a><a href="/quanto-custa/">Quanto custa contratar a Feed para destravar a sua operação</a>
-          <a href="/blog/crm-ia-pequena-empresa/">CRM com IA para pequena empresa: o que realmente importa</a>
-          <a href="/blog/follow-up-automatico-sem-parecer-robo/">Follow-up automático sem parecer robô</a>
-          <a href="/blog/">Todos os artigos do blog</a>
-        </div>
-      </section>
+      </div>
+      <div class="vaga" data-nosnippet><div class="fone"><div class="tela"><noscript><img src="/assets/tela-inicio.webp" width="1080" height="2430" loading="lazy" alt="Tela de Início do Feed Hub com a marca de demonstração Lume de Papel"></noscript></div><noscript><img class="moldura" src="/assets/fone.webp" width="760" height="1638" alt="" loading="lazy"></noscript></div></div>
+    </div>
+  </section>
 
-      <aside class="cta">
-        <h2>Quer saber onde a sua empresa trava?</h2>
-        <p>Comece pelo Diagnóstico do Gargalo. Você conversa com o Tuiê, vê o resultado antes de deixar contato e depois conversa com o Guilherme sobre o seu caso.</p>
-        <a class="button" href="/diagnostico/">Quero o diagnóstico</a>
-      </aside>
+  <div class="ator" aria-hidden="true"></div>
+</div>
+</div>
 
-      <footer class="site-nap">
-        <a href="/a-feed/">A Feed em fatos</a>
-        <address>
-          <strong>Feed, marketing e IA</strong><br />
-          Interior de São Paulo, região de Ribeirão Preto e Bebedouro. Atendimento remoto em todo o Brasil.<br />
-          <a href="tel:+5516992948473">(16) 99294-8473</a>
-          <span aria-hidden="true"> · </span>
-          <a href="https://wa.me/5516992948473" target="_blank" rel="noopener">WhatsApp</a>
-          <span aria-hidden="true"> · </span>
-          <a href="mailto:emailmkt@agenciafeed.com">emailmkt@agenciafeed.com</a>
-        </address>
-        <p class="nap-legal">FEED MARKETING E COMUNICAÇÃO · CNPJ 53.877.987/0001-93</p>
-      </footer>
-    </main>
-  </body>
+<!-- O QUE MAIS REÚNE, E PARA QUEM É -->
+<section class="reune preto" id="plataforma" aria-labelledby="reune-t">
+  <div class="fundo"><span class="grade"></span></div>
+  <div class="wrap">
+    <div class="reune-cab">
+      <p class="kicker">A plataforma inteira</p>
+      <h2 id="reune-t">Tem mais <mark>na plataforma.</mark></h2>
+    </div>
+    <ol class="rol">
+      <li><b>CRM</b><span>Com funil de vendas.</span></li>
+      <li><b>Instagram</b><span>Aprovação de posts e agendamento.</span></li>
+      <li><b>Métricas do site</b><span>Mais as solicitações e o financeiro.</span></li>
+      <li><b>Área de IA</b><span>Com Agentes que ajudam a equipe em tarefas do dia a dia. Veja <a href="/agentes-de-ia/">agentes de IA</a>.</span></li>
+    </ol>
+    <div class="quem">
+      <h3>Para quem é</h3>
+      <p>Para a equipe das empresas atendidas pela Feed. O Feed Hub acompanha o que a Feed instala: atendimento, funil de vendas e redes sociais.</p>
+      <p>O acesso é para empresas clientes, com conta criada pela Feed.</p>
+      <div class="acoes">
+        <a class="link-seta" href="/clientes/">Quem já roda com a Feed<svg aria-hidden="true"><use href="#i-seta"/></svg></a>
+        <a class="link-seta" href="/quanto-custa/">Quanto custa<svg aria-hidden="true"><use href="#i-seta"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PERGUNTAS -->
+<section class="perguntas papel" id="perguntas" aria-labelledby="faq-t">
+  <div class="wrap">
+    <p class="kicker">Perguntas frequentes</p>
+    <h2 id="faq-t">Antes de <mark>perguntar.</mark></h2>
+    <div class="faq">
+      <details><summary><h3>O que é o Feed Hub?</h3><i></i></summary><p>O Feed Hub é o app da Feed para Android e iPhone, disponível no Google Play e na App Store. Nele, a equipe atende o WhatsApp, acompanha o funil de vendas, aprova posts e orçamentos e recebe avisos no celular.</p></details><details><summary><h3>O Feed Hub tem versão para iPhone?</h3><i></i></summary><p>Sim. O app está na App Store, para iPhone e iPad, e no Google Play, para Android.</p></details><details><summary><h3>Preciso ficar olhando o app o dia todo?</h3><i></i></summary><p>Não. O Hub avisa no celular quando chega cliente, quando tem post para aprovar ou quando um contato esfriou.</p></details><details><summary><h3>O Agente de IA responde sozinho?</h3><i></i></summary><p>Ele responde na hora e, quando a conversa pede gente, passa para a sua equipe com o resumo pronto.</p></details><details><summary><h3>Quanto custa?</h3><i></i></summary><p>O preço é personalizado e sai numa proposta, depois de uma conversa sobre o seu caso. Veja o que compõe o valor em <a href="/quanto-custa/">quanto custa</a>.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- FECHO -->
+<section class="final laranja" id="comecar" aria-labelledby="final-t">
+  <div class="fundo"><span class="grade"></span><span class="vinheta"></span></div>
+  <div class="wrap">
+    <p class="kicker centro">Como começar</p>
+    <h2 id="final-t">Quer saber onde a sua <mark>empresa trava?</mark></h2>
+    <p class="sub">Comece pelo Diagnóstico do Gargalo. Você conversa com o Tuiê, vê o resultado antes de deixar contato e depois conversa com o Guilherme sobre o seu caso.</p>
+    <div class="acoes">
+      <a class="btn btn-preto" href="/diagnostico/">Quero o diagnóstico</a>
+      <a class="btn btn-linha" href="/agendar/">Agendar uma conversa</a>
+    </div>
+    <div class="acoes lojas">
+      <a class="play" href="https://play.google.com/store/apps/details?id=com.agenciafeed.hub" target="_blank" rel="noopener" aria-label="Feed Hub no Google Play"><svg aria-hidden="true"><use href="#i-play"/></svg><span><small>Disponível no</small><b>Google Play</b></span></a>
+      <a class="play" href="https://apps.apple.com/br/app/feed-hub/id6836615831" target="_blank" rel="noopener" aria-label="Feed Hub na App Store"><svg aria-hidden="true"><use href="#i-maca"/></svg><span><small>Baixar na</small><b>App Store</b></span></a>
+    </div>
+    <p class="mini">O Feed Hub acompanha o que a Feed instala na sua empresa. Preço e escopo saem numa proposta.</p>
+  </div>
+</section>
+</main>
+
+<footer class="rodape" aria-label="Rodapé Feed">
+  <div class="wrap">
+    <div>
+      <img class="logo" src="/assets/logo-branca.png" alt="Feed" width="112" height="37" loading="lazy">
+      <p style="margin-top:18px">Feed Marketing e Comunicação • CNPJ 53.877.987/0001-93</p>
+      <address>Ribeirão Preto e região, interior de São Paulo. Atendimento remoto em todo o Brasil.</address>
+      <nav class="rodape-links" aria-label="Contato"><a href="tel:+5516992948473">(16) 99294-8473</a><a href="https://wa.me/5516992948473" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:emailmkt@agenciafeed.com">emailmkt@agenciafeed.com</a><a href="/a-feed/">A Feed em fatos</a></nav>
+      <small>© 2026 FEED MKT. Todos os direitos reservados.</small>
+    </div>
+    <nav class="rodape-seo" aria-label="Continue por aqui">
+      <a href="/automacao-whatsapp/">Automação de WhatsApp</a>
+      <a href="/crm-para-whatsapp/">CRM para WhatsApp</a>
+      <a href="/agentes-de-ia/">Agentes de IA</a>
+      <a href="/clientes/">Clientes</a>
+      <a href="/quanto-custa/">Quanto custa</a>
+      <a href="/agendar/">Agendar</a>
+      <a href="/ia-para-pequenas-empresas/">IA para PMEs</a>
+      <a href="/blog/">Blog</a>
+      <a href="/blog/crm-ia-pequena-empresa/">CRM com IA na pequena empresa</a>
+      <a href="/blog/follow-up-automatico-sem-parecer-robo/">Follow-up sem parecer robô</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+/* sem o filme (movimento reduzido, sem WebGL ou o 3D falhou): as telas voltam como imagem dentro da moldura */
+window.semFilme=function(){var d=document.documentElement;d.classList.remove('cine');document.querySelectorAll('.fone noscript').forEach(function(n){n.outerHTML=n.textContent});document.querySelectorAll('.cap').forEach(function(c){c.style.cssText=''})};
+if(!document.documentElement.classList.contains('cine'))semFilme();
+</script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script src="/feed-hub/filme.js" defer onerror="semFilme()"></script>
+</body>
 </html>
