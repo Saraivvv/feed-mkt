@@ -22,7 +22,7 @@ readingPromise:
   - "Escolher como a equipe vai acessar o número"
   - "Definir quem responde e quem cobre cada turno"
   - "Revisar os pedidos que ficaram esperando"
-status: scheduled
+status: published
 ---
 
 Para dividir o WhatsApp entre dois ou mais atendentes, use o mesmo número, organize a ordem de chegada e escolha uma pessoa para responder por cada conversa até a conclusão ou a troca de turno. No Feed Hub, a equipe acompanha as conversas na caixa compartilhada e as oportunidades no funil de vendas.
