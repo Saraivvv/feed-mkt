@@ -238,7 +238,10 @@ function renderPost(template, post, posts = []) {
   const promiseItems = list(post.readingPromise)
     .map((item) => `<li>${esc(item)}</li>`)
     .join("\n");
-  const promiseBlock = promiseItems
+  const directAnswer = post.answerBelowTitle === "true"
+    ? `\n        <div class="post-body"><p>${esc(post.heroSummary)}</p></div>`
+    : "";
+  const promiseBlock = promiseItems && !directAnswer
     ? `<section class="post-brief" aria-label="Resumo do guia">
           <div>
             <span class="brief-label">Resposta rápida</span>
@@ -269,6 +272,7 @@ function renderPost(template, post, posts = []) {
     .replaceAll("{{JSON_LD}}", jsonLdPost(post))
     .replaceAll("{{EYEBROW}}", esc(post.keyword || "Blog da Feed"))
     .replaceAll("{{POST_TITLE}}", esc(post.title))
+    .replaceAll("{{DIRECT_ANSWER}}", directAnswer)
     .replaceAll("{{POST_DATE_ISO}}", post.date)
     .replaceAll("{{POST_DATE_HUMAN}}", dataHumana(post.date))
     .replaceAll("{{READING_TIME}}", String(post.readingTime))
@@ -2153,21 +2157,36 @@ function main() {
   );
 
   const posts = [];
+  const preview = process.argv.includes("--preview-scheduled");
+  const scheduled = [];
   for (const file of files) {
     const raw = readFileSync(join(SRC_DIR, file), "utf8");
     const { meta, body } = parseFrontmatter(raw, file);
-    if (meta.status !== "published") {
+    if (meta.status !== "published" && !(preview && meta.status === "scheduled")) {
       const label = meta.status === "scheduled" ? "agendado" : "rascunho";
       console.log(`(${label}, ignorado) ${file}`);
       continue;
     }
-    posts.push({
+    const collection = meta.status === "scheduled" ? scheduled : posts;
+    collection.push({
       ...meta,
       html: renderMarkdown(body),
       sections: extractSections(body),
       readingTime: tempoLeitura(body),
       faq: extractFaq(body),
     });
+  }
+
+  if (preview) {
+    for (const post of scheduled) {
+      if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(post.slug)) throw new Error(`Slug de prévia inválido: ${post.slug}`);
+      const dir = join(ROOT, "dist", "blog", post.slug);
+      mkdirSync(dir, { recursive: true });
+      const html = renderPost(template, post, posts).replace('content="index, follow"', 'content="noindex, nofollow"');
+      writeFileSync(join(dir, "index.html"), html, "utf8");
+      console.log(`Prévia: /blog/${post.slug}/`);
+    }
+    return;
   }
 
   if (posts.length === 0) {
