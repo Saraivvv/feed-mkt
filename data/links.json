@@ -2,8 +2,16 @@
   "_comoAtualizar": "Toda semana: cole a página nova como PRIMEIRO item de links, com id novo, destaque true, título, url e data. Ela aparece sozinha quando estiver no ar; até lá vale o próximo item com destaque. O UTM entra sozinho. Pode apagar o item com destaque mais antigo, desde que sobre um já publicado.",
   "links": [
     {
-      "id": "novo",
+      "id": "whatsapp-para-negocios-de-veiculos",
+      "titulo": "WhatsApp na compra e venda de veículos",
+      "url": "/blog/whatsapp-para-negocios-de-veiculos/",
+      "destaque": true,
+      "data": "2026-12-10"
+    },
+    {
+      "id": "dividir-whatsapp-entre-atendentes",
       "titulo": "Como dividir o WhatsApp entre atendentes",
+      "manterNaLista": true,
       "url": "/blog/dividir-whatsapp-entre-atendentes/",
       "destaque": true,
       "data": "2026-12-03"
