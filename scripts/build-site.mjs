@@ -44,3 +44,7 @@ ${fecha}`));
 }
 console.log(`Tag do Hub em ${marcadas} páginas.`);
 console.log('Site aprovado e diagnóstico Tuiê preparados em dist/; páginas e blog preservados.');
+if (process.env.VERCEL_ENV === 'preview') {
+  const { execFileSync } = await import('node:child_process');
+  execFileSync(process.execPath, [join(root, 'scripts/blog/build-blog.mjs'), '--preview-scheduled'], { stdio: 'inherit' });
+}

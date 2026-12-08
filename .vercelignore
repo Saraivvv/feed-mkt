@@ -9,6 +9,14 @@ api/*.check.mjs
 !scripts
 scripts/*
 !scripts/build-site.mjs
+!scripts/blog
+!scripts/blog/build-blog.mjs
+!scripts/blog/template.html
+!marketing
+marketing/*
+!marketing/blog
+marketing/blog/*
+!marketing/blog/*.md
 !scripts/seo
 !scripts/seo/**
 !data
