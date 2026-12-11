@@ -45,6 +45,7 @@ Razão social: Feed Marketing e Comunicação (CNPJ 53.877.987/0001-93).
 
 ## Guias do blog
 
+- Como organizar o WhatsApp de uma loja que compra e vende veículos?: https://agenciafeed.com/blog/whatsapp-para-negocios-de-veiculos/
 - Como dividir o WhatsApp entre dois ou mais atendentes?: https://agenciafeed.com/blog/dividir-whatsapp-entre-atendentes/
 - Posso manter meu número ao automatizar o WhatsApp?: https://agenciafeed.com/blog/manter-numero-automatizar-whatsapp/
 - Automação de agendamento: como encher a agenda sem encher o time de trabalho: https://agenciafeed.com/blog/automacao-agendamento-clinicas-servicos/

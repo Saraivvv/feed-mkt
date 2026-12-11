@@ -25,7 +25,7 @@ readingPromise:
   - "Identificar o veículo e a intenção do cliente"
   - "Preparar o pedido de avaliação"
   - "Combinar o retorno entre vendedor e avaliador"
-status: scheduled
+status: published
 ---
 
 ## O que perguntar quando chega a primeira mensagem?
