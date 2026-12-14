@@ -287,69 +287,167 @@ const pages = [
   },
   {
     slug: "agencia-de-ia-ribeirao-preto",
+    includeFaqSchema: false,
     type: "local",
-    lastmod: "2026-11-29",
+    lastmod: "2026-12-17",
     title: "Agência de IA em Ribeirão Preto e região | Feed",
-    h1: "Agência de IA em Ribeirão Preto para quem quer resultado, não hype.",
-    eyebrow: "Ribeirão Preto e região",
-    description:
-      "Agência de IA em Ribeirão Preto e região: automação de atendimento no WhatsApp, agentes de IA e operação organizada, com diagnóstico gratuito.",
-    intro:
-      "A Feed ajuda empresas de Ribeirão Preto e cidades vizinhas a usarem IA onde ela paga a conta: atendimento, follow-up e operação. O trabalho é remoto na maior parte do tempo, presencial quando o projeto pede, sempre com escopo enxuto e retorno mensurável.",
+    "h1": "Agência de IA em Ribeirão Preto para quem quer resultado, não hype.",
+    eyebrow: "Ribeirão Preto, SP",
+    updated: "Atualizada em dezembro de 2026.",
+    description: "Agência de IA de Ribeirão Preto que atende à distância: atendimento no WhatsApp, agentes de IA e o Feed Hub, da Feed. Diagnóstico gratuito.",
+    intro: "A Feed atende à distância, sem escritório físico, em Ribeirão Preto, SP. Ajuda pequenas e médias empresas a organizar o atendimento no WhatsApp e a acompanhar pedidos que ainda dependem de uma resposta. As conversas são marcadas, a proposta registra o combinado e a equipe acompanha o trabalho pelo Feed Hub, da Feed.",
+    answer: "Agência de IA de Ribeirão Preto, sem escritório físico, que atende empresas da região e de todo o Brasil à distância.",
+    answerNote: "O que combinar antes de contratar está nesta página, em cinco pontos.",
     primaryCta: "Pedir diagnóstico gratuito",
+    primaryHref: "/diagnostico/",
     secondaryCta: "Ver guia de custos",
     secondaryHref: "/quanto-custa/",
-    serviceName:
-      "Consultoria e implementação de IA para empresas de Ribeirão Preto e região",
+    serviceName: "Consultoria e implementação de IA para empresas de Ribeirão Preto e região",
     bulletsTitle: "O que a Feed resolve para empresas da região",
     bullets: [
       "IA aplicada onde a empresa perde tempo ou venda, com um projeto pequeno e medido antes de qualquer expansão.",
       "Atendimento no WhatsApp que responde rápido, qualifica o lead e passa para humano quando precisa.",
-      "Follow-up automático para parar de perder orçamento por esquecimento.",
-      "Organização de CRM, agenda, planilhas e base de conhecimento para a IA responder certo.",
+      "Acompanhamento de orçamentos para a equipe saber com quem precisa retomar a conversa.",
+      "Organização das informações que a equipe consulta para responder às perguntas mais frequentes."
     ],
     decisionTitle: "Como a Feed começa um projeto na região",
     decisions: [
       "Diagnóstico gratuito da operação, sem compromisso.",
       "Escolha do gargalo com mais impacto no caixa e mais fácil de medir.",
       "Implementação enxuta conectada ao que a empresa já usa.",
-      "Medição de tempo economizado, velocidade de resposta e vendas recuperadas.",
-    ],
-    faqs: [
-      ["A Feed atende presencialmente em Ribeirão Preto?", "A maior parte do trabalho é remota, o que deixa o projeto mais ágil e barato. Quando o projeto pede presença, a Feed vai até a empresa na região."],
-      ["Vocês atendem empresas fora de Ribeirão Preto?", "Sim. A base é na região de Ribeirão Preto e Bebedouro, e o atendimento remoto cobre todo o Brasil. Cidades vizinhas são atendidas normalmente."],
-      ["Minha empresa é pequena, ainda vale usar IA?", "Vale quando existe um gargalo real com repetição e impacto em venda. A Feed começa pequeno justamente para a PME não gastar errado."],
-      ["Quanto custa começar?", "Depende do gargalo. O preço é personalizado e sai numa proposta. O que compõe o valor está no guia de custos, e o diagnóstico gratuito ajuda a escolher o primeiro projeto."],
+      "Escolha de uma medida para acompanhar, como o tempo entre a chegada do pedido e a primeira resposta."
     ],
     extraSections: [
       {
-        h2: "O que é uma agência de IA?",
+        "h2": "O que é uma agência de IA?",
         stacked: true,
-        paragraphs: ["Uma agência de IA ajuda empresas a aplicar inteligência artificial em tarefas do dia a dia. A Feed trabalha com pequenas e médias empresas, identifica onde o atendimento ou a operação trava e implanta soluções com a equipe. Um exemplo é organizar a triagem de pedidos que chegam pelo WhatsApp antes da negociação."],
+        paragraphs: [
+          "Uma agência de IA ajuda empresas a aplicar inteligência artificial em tarefas do dia a dia. A Feed trabalha com pequenas e médias empresas, identifica onde o atendimento ou a operação trava e implanta soluções com a equipe. Um exemplo é organizar a triagem de pedidos que chegam pelo WhatsApp antes da negociação."
+        ],
         ordered: true,
-        list: ["Identifique uma tarefa que se repete.","Mostre como a equipe resolve o pedido hoje.","Combine quais decisões continuam com as pessoas."],
+        list: [
+          "Identifique uma tarefa que se repete.",
+          "Mostre como a equipe resolve o pedido hoje.",
+          "Combine quais decisões continuam com as pessoas."
+        ]
       },
       {
-        h2: "Quem atende e onde",
+        "h2": "Como a Feed atende à distância?",
+        stacked: true,
         paragraphs: [
-          "A Feed Marketing e Comunicação é uma agência de dois sócios: Guilherme cuida da operação e da IA; Roseane, do administrativo.",
-          "O atendimento é presencial em Ribeirão Preto, Bebedouro, Barretos, Jaboticabal, Sertãozinho e região, quando faz sentido. Para o resto do Brasil, é remoto.",
+          "A Feed não tem escritório físico. A equipe fica em Ribeirão Preto e atende empresas da cidade, da região e de todo o Brasil à distância. As conversas são marcadas, a proposta registra o combinado por escrito e o dia a dia acontece no [Feed Hub, da Feed](/feed-hub/), no navegador ou no celular."
         ],
+        list: [
+          "**Conversa marcada.** A primeira dura 30 minutos. Você [pede pelo site](/agendar/) e a Feed chama por e-mail em até 1 dia útil para acertar o horário.",
+          "**Combinado por escrito.** A proposta traz problema, entrega, limites, prazo e valor antes de o trabalho começar.",
+          "**Dia a dia no Feed Hub, da Feed.** Você pode acompanhar conversas do WhatsApp, consultar a etapa de cada oportunidade no funil e revisar os posts que aguardam sua aprovação.",
+          "**Atendimento humano com horário.** De segunda a sexta, das 9h às 17h, no horário de São Paulo, pelo telefone e WhatsApp (16) 99294-8473."
+        ],
+        after: [
+          "Pense em um pedido de orçamento que chegou pelo WhatsApp enquanto a loja estava cheia. Antes de discutir IA, reconstrua o caminho desse pedido com quem cuida do balcão. Quem leu a mensagem? Que informação faltou? Quem ficou de responder? Esse exemplo ajuda a escolher o primeiro ajuste e dá à equipe uma referência para avaliar o atendimento depois."
+        ]
       },
       {
-        h2: "Uma operação que já roda com a Feed",
+        "h2": "O que combinar antes de contratar uma agência que atende à distância?",
+        stacked: true,
         paragraphs: [
-          "A Foajupe compra carro ou caminhão com pendência: financiamento em aberto, multa ou restrição. Para ela, a Feed montou marca e manual, site, Agente de IA no WhatsApp, funil e CRM no [Feed Hub](/feed-hub/), redes sociais e material para TV.",
-          "[Ver o caso Foajupe](/cases/foajupe/).",
+          "Combine cinco pontos por escrito: quem é a pessoa de contato, em que horário ela responde, como você aprova o que será publicado, o que será entregue e em que data, e o que continua sendo decisão sua. Atender à distância funciona quando esse combinado está claro. Veja como a Feed responde a cada um."
         ],
+        ordered: true,
+        list: [
+          "**Quem é a pessoa de contato.** Peça um nome. Na Feed, a conversa sobre o seu caso é com o Guilherme, que cuida da operação e da IA.",
+          "**Em que horário ela responde.** Na Feed, o atendimento humano é de segunda a sexta, das 9h às 17h, no horário de São Paulo.",
+          "**Como você aprova o que será publicado.** No Feed Hub, da Feed, você revisa o post antes da publicação. Combine quem pode aprovar o texto e a imagem e quem assume essa tarefa quando a pessoa responsável estiver fora.",
+          "**O que será entregue e em que data.** Na Feed, entrega, limites e prazo vêm escritos na proposta, junto com o valor.",
+          "**O que continua sendo decisão sua.** Na Feed, a IA não toma decisão que é da pessoa: não passa preço nem fecha negócio. Uma pessoa assume a negociação."
+        ],
+        after: [
+          "Ao receber uma proposta, experimente lê-la junto com a pessoa que vai usar o atendimento no dia a dia. Se alguém perguntar “o que faço quando um cliente pede desconto?”, vocês conseguem encontrar a resposta? Vale esclarecer esse ponto antes de começar. Façam a mesma leitura para um pedido fora do horário e para um cliente que quer falar diretamente com alguém da equipe.",
+          "A lista vale para qualquer fornecedor. Para comparar propostas, veja também [como escolher fornecedor de IA](/blog/como-escolher-fornecedor-ia/)."
+        ]
       },
+      {
+        "h2": "Quem atende e onde",
+        paragraphs: [
+          "A Feed Marketing e Comunicação tem duas pessoas. Guilherme Saraiva cuida da operação e da IA. Roseane cuida do administrativo. A equipe fica em Ribeirão Preto, SP, e atende à distância empresas da região e de todo o Brasil. Você pode falar com uma pessoa pelo WhatsApp ou por telefone durante o horário de atendimento."
+        ]
+      },
+      {
+        "h2": "Uma operação que já roda com a Feed",
+        quote: {
+          text: "A gente se fala pouco sobre o trabalho, porque roda tudo perfeitamente.",
+          cite: "Adriano, dono da Foajupe"
+        },
+        paragraphs: [
+          "A Foajupe compra carro ou caminhão com pendência: financiamento em aberto, multa ou restrição. Para ela, a Feed montou marca e manual, site, Agente de IA no WhatsApp, funil e CRM no [Feed Hub, da Feed](/feed-hub/), redes sociais e material para TV.",
+          "No caso publicado, a Foajupe mostra como o atendimento comercial se liga ao restante do trabalho. O funil e o CRM ficam no Feed Hub, da Feed, e a proposta sai em PDF. Para quem está escolhendo uma agência, vale observar quais partes desse exemplo fazem sentido para a própria equipe.",
+          "No depoimento, o Adriano conta que tinha vontade de fazer muita coisa e não sabia por onde começar. O áudio e a transcrição estão no [caso Foajupe](/cases/foajupe/)."
+        ]
+      },
+      {
+        "h2": "Qual é o próximo passo?",
+        stacked: true,
+        paragraphs: [
+          "Comece pelo [Diagnóstico do Gargalo](/diagnostico/), gratuito e feito pela internet. Você conversa com o Tuiê, o assistente de IA da Feed, e vê o resultado antes de deixar contato. Depois, conversa com o Guilherme sobre o seu caso. Se fizer sentido seguir, recebe uma proposta com problema, entrega, limites, prazo e valor."
+        ],
+        after: [
+          "Para aproveitar a conversa, leve um exemplo recente de atendimento que ficou pela metade. Pode ser uma dúvida que ninguém soube responder ou um orçamento que o cliente precisou cobrar. Conte em que ponto a conversa parou, o que a equipe fez em seguida e o que você gostaria de conseguir acompanhar. Dá para explicar a situação sem compartilhar o nome, o telefone ou as mensagens do cliente.",
+          "Prefere falar com uma pessoa antes? [Peça uma conversa de 30 minutos](/agendar/) ou chame no WhatsApp (16) 99294-8473, de segunda a sexta, das 9h às 17h."
+        ]
+      }
     ],
-    related: ["feed-hub", "ia-para-pequenas-empresas", "automacao-whatsapp", "agentes-de-ia"],
+    faqs: [
+      [
+        "A Feed tem escritório físico em Ribeirão Preto?",
+        "Não. A equipe fica em Ribeirão Preto e atende à distância. O contato é pelo telefone e WhatsApp (16) 99294-8473, de segunda a sexta, das 9h às 17h, e o dia a dia acontece no Feed Hub, da Feed."
+      ],
+      [
+        "O que vale levar para a primeira conversa?",
+        "Escolha um pedido real que costuma dar trabalho e anote por onde ele chega, quem responde e qual informação faz falta. Com esse exemplo, fica mais fácil discutir uma entrega que ajude sua equipe e decidir como avaliar se ela resolveu o problema."
+      ],
+      [
+        "O que combinar antes de contratar uma agência que atende à distância?",
+        "Cinco pontos, por escrito: quem é a pessoa de contato, em que horário ela responde, como você aprova o que será publicado, o que será entregue e em que data, e o que continua sendo decisão sua."
+      ],
+      [
+        "Vocês atendem empresas fora de Ribeirão Preto?",
+        "Sim. A equipe fica em Ribeirão Preto, SP, e atende empresas de todo o Brasil à distância. O horário de atendimento humano segue o de São Paulo."
+      ],
+      [
+        "Minha empresa é pequena, ainda vale usar IA?",
+        "Vale quando existe um gargalo real com repetição e impacto em venda. A Feed começa pequeno justamente para a PME não gastar errado."
+      ],
+      [
+        "Quanto custa começar?",
+        "Depende do gargalo. O preço é personalizado e sai numa proposta. O que compõe o valor está no guia de custos, e o diagnóstico gratuito ajuda a escolher o primeiro projeto."
+      ]
+    ],
+    introQuestion: "Como a Feed atende uma empresa de Ribeirão Preto, SP?",
+    related: [
+      "feed-hub",
+      "cases/foajupe",
+      "ia-para-pequenas-empresas",
+      "automacao-whatsapp",
+      "agentes-de-ia"
+    ],
     relatedPosts: [
-      ["/blog/ia-para-pme-guia-pratico/", "IA para PME: guia prático para começar"],
-      ["/quanto-custa/", "Quanto custa automação e IA para pequena empresa"],
-      ["/blog/automacao-whatsapp-pequena-empresa/", "Automação de WhatsApp: quando vale a pena"],
-    ],
+      [
+        "/blog/como-escolher-fornecedor-ia/",
+        "Como escolher fornecedor de IA sem cair em promessa vazia"
+      ],
+      [
+        "/blog/ia-para-pme-guia-pratico/",
+        "IA para PME: guia prático para começar"
+      ],
+      [
+        "/quanto-custa/",
+        "Quanto custa automação e IA para pequena empresa"
+      ],
+      [
+        "/blog/automacao-whatsapp-pequena-empresa/",
+        "Automação de WhatsApp: quando vale a pena"
+      ]
+    ]
   },
   {
     slug: "agencia-de-marketing-bebedouro",
@@ -851,7 +949,7 @@ function pageSchema(page) {
         audienceType: "Pequenas e médias empresas",
       },
     },
-    {
+    ...(page.includeFaqSchema === false ? [] : [{
       "@context": "https://schema.org",
       "@type": "FAQPage",
       mainEntity: page.faqs.map(([q, a]) => ({
@@ -859,7 +957,7 @@ function pageSchema(page) {
         name: q,
         acceptedAnswer: { "@type": "Answer", text: a },
       })),
-    },
+    }]),
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
@@ -936,7 +1034,7 @@ function renderPage(page) {
           <p class="eyebrow">${esc(page.eyebrow)}</p>
           <h1>${esc(page.h1)}</h1>${page.updated ? `
           <p class="updated">${esc(page.updated)}</p>` : ""}
-          <p class="intro">${esc(page.intro)}</p>
+          ${page.introQuestion ? `<h2>${esc(page.introQuestion)}</h2>` : ""}<p class="intro">${esc(page.intro)}</p>
           <div class="actions">
             <a class="button" href="${page.primaryHref || "/diagnostico/"}">${esc(page.primaryCta)}</a>${page.secondaryHref ? `
             <a class="text-link" href="${page.secondaryHref}"${page.secondaryHref.startsWith("http") ? ' target="_blank" rel="noopener"' : ""}>${esc(page.secondaryCta)}</a>` : ""}
