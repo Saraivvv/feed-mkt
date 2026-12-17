@@ -1,0 +1,766 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="canonical" href="https://agenciafeed.com/checklist-whatsapp/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta
+      name="description"
+      content="Checklist gratuito da Feed para donos de comércio e prestadores de serviço: 5 sinais de que a sua empresa está perdendo pedido no WhatsApp e o que ajustar hoje."
+    />
+    <meta property="og:title" content="5 sinais de que você está perdendo pedido no WhatsApp | Feed" />
+    <meta
+      property="og:description"
+      content="Checklist gratuito para conferir no WhatsApp da sua empresa. Cada sinal vem com uma ação simples para aplicar no mesmo dia."
+    />
+    <meta property="og:type" content="website" />
+    <title>5 sinais de que você está perdendo pedido no WhatsApp | Feed</title>
+    <style>
+      :root {
+        --black: #070707;
+        --panel: #111111;
+        --white: #f4f5f0;
+        --cream: #ece9e2;
+        --sand: #ded9ce;
+        --orange: #ffa300;
+        --gray: #53565a;
+        --soft: rgba(244, 245, 240, 0.76);
+        --line: rgba(244, 245, 240, 0.12);
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        background: var(--black);
+      }
+      body {
+        margin: 0;
+        min-width: 320px;
+        min-height: 100vh;
+        color: var(--white);
+        background: var(--black);
+        font-family: "Barlow", system-ui, "Segoe UI", Arial, sans-serif;
+        font-size: 16px;
+        line-height: 1.5;
+        -webkit-font-smoothing: antialiased;
+        display: flex;
+        flex-direction: column;
+      }
+      a {
+        color: inherit;
+      }
+      .wrap {
+        width: 100%;
+        max-width: 1120px;
+        margin: 0 auto;
+        padding: 0 clamp(20px, 5vw, 48px);
+      }
+
+      /* ---- Topo ---- */
+      header.top {
+        padding: clamp(20px, 4vw, 32px) 0 0;
+      }
+      header.top .wrap {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+      }
+      .mark {
+        display: inline-flex;
+        line-height: 0;
+      }
+      .mark svg {
+        width: 34px;
+        height: auto;
+        display: block;
+      }
+      .tag {
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--orange);
+        border: 1px solid rgba(255, 163, 0, 0.38);
+        border-radius: 999px;
+        padding: 7px 14px;
+        white-space: nowrap;
+      }
+
+      /* ---- Conteúdo ---- */
+      main {
+        flex: 1;
+        padding: clamp(28px, 5vw, 56px) 0 48px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+        gap: clamp(32px, 5vw, 72px);
+        align-items: start;
+      }
+      h1 {
+        margin: 0 0 18px;
+        font-weight: 800;
+        font-size: clamp(2.05rem, 5.2vw, 3.3rem);
+        line-height: 1.04;
+        letter-spacing: -0.015em;
+        text-wrap: balance;
+      }
+      h1 .hl {
+        color: var(--orange);
+      }
+      .lede {
+        margin: 0;
+        max-width: 46ch;
+        font-size: clamp(1.02rem, 1.5vw, 1.14rem);
+        line-height: 1.55;
+        color: var(--soft);
+      }
+
+      /* Quadro de conversas paradas (ilustração em texto, sem imagem) */
+      .board {
+        margin: 30px 6px 0 0;
+        background: var(--white);
+        color: var(--black);
+        border-radius: 12px;
+        box-shadow: 6px 6px 0 var(--orange);
+        padding: 16px;
+        max-width: 520px;
+      }
+      .board-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        padding: 0 2px 12px;
+        font-size: 0.86rem;
+        font-weight: 700;
+      }
+      .board-head .count {
+        font-size: 10px;
+        font-weight: 800;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        background: var(--orange);
+        border-radius: 999px;
+        padding: 4px 10px;
+        white-space: nowrap;
+      }
+      .chat {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        background: var(--cream);
+        border: 1px solid var(--sand);
+        border-radius: 9px;
+        padding: 11px 12px;
+      }
+      .chat + .chat {
+        margin-top: 8px;
+      }
+      .chat b {
+        display: block;
+        font-size: 0.9rem;
+        font-weight: 700;
+        line-height: 1.25;
+      }
+      .chat span.msg {
+        display: block;
+        font-size: 0.82rem;
+        line-height: 1.3;
+        color: var(--gray);
+      }
+      .chat .stamp {
+        flex: 0 0 auto;
+        font-size: 9.5px;
+        font-weight: 800;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--white);
+        background: var(--black);
+        border-radius: 5px;
+        padding: 5px 8px;
+        text-align: center;
+        max-width: 108px;
+        line-height: 1.25;
+      }
+
+      .points {
+        list-style: none;
+        margin: 30px 0 0;
+        padding: 0;
+        display: grid;
+        gap: 12px;
+        max-width: 46ch;
+      }
+      .points li {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        font-weight: 500;
+        line-height: 1.4;
+        color: rgba(244, 245, 240, 0.92);
+      }
+      .points svg {
+        flex: 0 0 auto;
+        margin-top: 3px;
+      }
+
+      /* ---- Cartão do formulário ---- */
+      .card {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        padding: clamp(22px, 3.2vw, 34px);
+      }
+      .card h2 {
+        margin: 0 0 6px;
+        font-size: 1.36rem;
+        font-weight: 800;
+        letter-spacing: -0.01em;
+        line-height: 1.2;
+      }
+      .card p.sub {
+        margin: 0 0 22px;
+        font-size: 0.96rem;
+        color: var(--soft);
+      }
+      .field {
+        margin-bottom: 15px;
+      }
+      .field label {
+        display: block;
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: rgba(244, 245, 240, 0.72);
+        margin-bottom: 7px;
+      }
+      .field input {
+        width: 100%;
+        min-height: 48px;
+        padding: 12px 14px;
+        font-family: inherit;
+        font-size: 1rem;
+        font-weight: 500;
+        color: var(--white);
+        background: var(--black);
+        border: 1px solid rgba(244, 245, 240, 0.2);
+        border-radius: 9px;
+        transition: border-color 0.16s ease, box-shadow 0.16s ease;
+      }
+      .field input::placeholder {
+        color: rgba(244, 245, 240, 0.34);
+        font-weight: 400;
+      }
+      .field input:focus-visible,
+      .consent input:focus-visible,
+      button.submit:focus-visible,
+      a.download:focus-visible,
+      a:focus-visible {
+        outline: 2px solid var(--orange);
+        outline-offset: 2px;
+      }
+      .field input:focus {
+        border-color: var(--orange);
+      }
+      .field input:disabled {
+        opacity: 0.55;
+      }
+
+      .consent {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        margin: 18px 0 4px;
+        padding: 14px;
+        border: 1px solid var(--line);
+        border-radius: 9px;
+        cursor: pointer;
+      }
+      .consent input {
+        flex: 0 0 auto;
+        width: 22px;
+        height: 22px;
+        margin: 1px 0 0;
+        accent-color: var(--orange);
+        cursor: pointer;
+      }
+      .consent span {
+        font-size: 0.93rem;
+        line-height: 1.45;
+        color: rgba(244, 245, 240, 0.9);
+      }
+      .legal {
+        margin: 10px 0 0;
+        font-size: 0.82rem;
+        line-height: 1.45;
+        color: rgba(244, 245, 240, 0.6);
+      }
+      .legal a {
+        color: var(--white);
+        text-underline-offset: 3px;
+      }
+
+      button.submit,
+      a.download {
+        display: block;
+        width: 100%;
+        min-height: 52px;
+        margin-top: 18px;
+        padding: 15px 20px;
+        font-family: inherit;
+        font-size: 1.04rem;
+        font-weight: 800;
+        text-align: center;
+        text-decoration: none;
+        color: var(--black);
+        background: var(--orange);
+        border: none;
+        border-radius: 9px;
+        cursor: pointer;
+        transition: background 0.16s ease;
+      }
+      button.submit:hover:not(:disabled),
+      a.download:hover {
+        background: #ffb42e;
+      }
+      button.submit:disabled {
+        cursor: wait;
+        opacity: 0.75;
+      }
+
+      .error-msg {
+        display: none;
+        margin: 14px 0 0;
+        padding: 11px 14px;
+        font-size: 0.9rem;
+        line-height: 1.4;
+        color: #ffd9d4;
+        background: rgba(209, 60, 40, 0.16);
+        border: 1px solid rgba(209, 60, 40, 0.45);
+        border-radius: 9px;
+        font-weight: 500;
+      }
+      .error-msg.show {
+        display: block;
+      }
+
+      /* ---- Depois do envio ---- */
+      .done {
+        display: none;
+      }
+      .done.show {
+        display: block;
+      }
+      .done h2 {
+        font-size: 1.5rem;
+      }
+      .done p {
+        margin: 0;
+        color: var(--soft);
+      }
+      .about {
+        margin-top: 24px;
+        padding-top: 20px;
+        border-top: 1px solid var(--line);
+      }
+      .about h3 {
+        margin: 0 0 8px;
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--orange);
+      }
+      .about p + p {
+        margin-top: 10px;
+      }
+      .about strong {
+        color: var(--white);
+        font-weight: 700;
+      }
+      /* Campo pendente: só existe na prévia. Sai (ou vira texto final) antes de publicar. */
+      .pending {
+        margin-top: 14px;
+        padding: 11px 13px;
+        font-size: 0.88rem;
+        line-height: 1.4;
+        color: var(--white);
+        border: 1px dashed var(--orange);
+        border-radius: 9px;
+      }
+      .pending b {
+        display: inline-block;
+        margin-right: 6px;
+        font-size: 10px;
+        font-weight: 800;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--black);
+        background: var(--orange);
+        border-radius: 4px;
+        padding: 2px 7px;
+        vertical-align: 1px;
+      }
+      .next {
+        margin-top: 18px;
+        font-size: 0.94rem;
+      }
+      .next a {
+        color: var(--white);
+        font-weight: 700;
+        text-underline-offset: 3px;
+      }
+
+      footer {
+        padding: 22px 0 30px;
+        font-size: 12.5px;
+        line-height: 1.6;
+        color: rgba(244, 245, 240, 0.5);
+        text-align: center;
+      }
+      footer a {
+        color: rgba(244, 245, 240, 0.72);
+        text-underline-offset: 3px;
+      }
+
+      .sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+        white-space: nowrap;
+      }
+
+      @media (max-width: 880px) {
+        .grid {
+          grid-template-columns: 1fr;
+          gap: 28px;
+        }
+        /* No celular o formulário sobe para logo depois do título. */
+        .col-text {
+          display: contents;
+        }
+        .intro {
+          order: 1;
+        }
+        .col-form {
+          order: 2;
+        }
+        .extra {
+          order: 3;
+        }
+        .board {
+          margin-top: 4px;
+        }
+      }
+      @media (max-width: 400px) {
+        .tag {
+          font-size: 10px;
+          letter-spacing: 0.1em;
+          padding: 6px 11px;
+        }
+        .chat {
+          flex-wrap: wrap;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * {
+          transition: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="top">
+      <div class="wrap">
+        <a class="mark" href="/" aria-label="Feed, página inicial">
+          <svg viewBox="0 0 1366 1496" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Símbolo da Feed">
+            <path
+              fill="#FFA300"
+              d="M305.66,169.17l0,1023.35c0,87.329 70.795,158.124 158.125,158.124l121.186,0l3.81,-383.129l226.755,0l0,81.355l222.14,-220.787l-223.698,-224.237l0,78.997l-227.481,0l0,108.821l-224.548,-223.117l226.607,-225.265l0,108.207l278.688,-0.946c156.277,-21.355 248.098,-110.435 261.628,-281.374l-823.213,0Z"
+            />
+          </svg>
+        </a>
+        <span class="tag">Checklist gratuito</span>
+      </div>
+    </header>
+
+    <main>
+      <div class="wrap grid">
+        <div class="col-text">
+          <div class="intro">
+            <h1>5 sinais de que você está <span class="hl">perdendo pedido</span> no WhatsApp</h1>
+            <p class="lede">
+              Um checklist prático para donos de comércio e prestadores de serviço. Você abre o
+              WhatsApp da empresa, olha as conversas dos últimos 7 dias e marca o que aparece por lá.
+            </p>
+          </div>
+
+          <div class="extra">
+            <div class="board" role="img" aria-label="Exemplo de três conversas paradas no WhatsApp de uma empresa">
+              <div class="board-head">
+                <span>WhatsApp da empresa · Últimos 7 dias</span>
+                <span class="count">3 paradas</span>
+              </div>
+              <div class="chat">
+                <div>
+                  <b>Cliente novo · Orçamento</b>
+                  <span class="msg">"Boa noite, quanto fica o serviço?"</span>
+                </div>
+                <span class="stamp">Sem resposta até 9h</span>
+              </div>
+              <div class="chat">
+                <div>
+                  <b>Pedido de preço</b>
+                  <span class="msg">Foi só o valor. Nenhuma mensagem depois.</span>
+                </div>
+                <span class="stamp">Visualizou e sumiu</span>
+              </div>
+              <div class="chat">
+                <div>
+                  <b>Orçamento em aberto</b>
+                  <span class="msg">Empurrado para baixo por outras conversas.</span>
+                </div>
+                <span class="stamp">Esquecido na rolagem</span>
+              </div>
+            </div>
+
+            <ul class="points">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M20 6 9 17l-5-5" stroke="#FFA300" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                Você confere nas suas conversas reais, em cerca de 5 minutos
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M20 6 9 17l-5-5" stroke="#FFA300" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                Cada sinal vem com uma ação simples para aplicar no mesmo dia
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M20 6 9 17l-5-5" stroke="#FFA300" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                PDF gratuito, liberado assim que você envia o formulário
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-form">
+          <div class="card">
+            <form id="capture" novalidate>
+              <!-- Campo-armadilha contra robô: gente não vê nem preenche. -->
+              <div
+                aria-hidden="true"
+                style="position:absolute;left:-9999px;top:-9999px;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none"
+              >
+                <label for="site">Não preencha este campo</label>
+                <input type="text" id="site" name="site" tabindex="-1" autocomplete="off" />
+              </div>
+
+              <h2>Baixe o checklist grátis</h2>
+              <p class="sub">Preencha os 4 campos e o download aparece na hora.</p>
+
+              <div class="field">
+                <label for="nome">Seu nome</label>
+                <input type="text" id="nome" name="nome" autocomplete="name" maxlength="100" placeholder="Como podemos te chamar" required />
+              </div>
+              <div class="field">
+                <label for="empresa">Empresa</label>
+                <input type="text" id="empresa" name="empresa" autocomplete="organization" maxlength="120" placeholder="Nome da empresa" required />
+              </div>
+              <div class="field">
+                <label for="cidade">Cidade</label>
+                <input type="text" id="cidade" name="cidade" autocomplete="address-level2" maxlength="80" placeholder="Cidade e estado" required />
+              </div>
+              <div class="field">
+                <label for="whatsapp">WhatsApp com DDD</label>
+                <input type="tel" id="whatsapp" name="whatsapp" autocomplete="tel-national" inputmode="tel" maxlength="20" placeholder="(00) 00000-0000" required />
+              </div>
+
+              <label class="consent" for="aceite">
+                <input type="checkbox" id="aceite" name="aceite" required />
+                <span id="aceite-texto">Aceito receber contato da Feed pelo WhatsApp informado acima.</span>
+              </label>
+              <p class="legal">
+                Usamos seus dados só para liberar o checklist e, se fizer sentido, falar com você
+                sobre o atendimento da sua empresa. Você pode pedir para sair quando quiser. Veja a
+                <a href="/privacidade.html" target="_blank" rel="noopener">política de privacidade</a>.
+              </p>
+
+              <button type="submit" class="submit" id="btn">Quero o checklist</button>
+              <div class="error-msg" id="err" role="alert"></div>
+            </form>
+
+            <div class="done" id="done" aria-live="polite">
+              <h2 id="done-title" tabindex="-1">Pronto. Seu checklist está liberado.</h2>
+              <p>O arquivo é um PDF. Abra no celular ou imprima para marcar à mão.</p>
+              <a class="download" id="download" href="#" download>Baixar o checklist (PDF)</a>
+
+              <div class="about">
+                <h3>Quem é a Feed</h3>
+                <p>
+                  A Feed é uma agência de IA aplicada para pequenas e médias empresas, de Ribeirão
+                  Preto (SP), com atendimento remoto.
+                </p>
+                <p>
+                  Se a gente entrar em contato, é <strong>uma pessoa da Feed</strong>, pelo WhatsApp
+                  que você informou, em <strong>dia útil, das 9h às 17h</strong> (horário de São
+                  Paulo). Não é mensagem automática.
+                </p>
+                <p class="pending" data-pendente="prazo-de-contato">
+                  <b>Pendente</b>Prazo de contato: a confirmar com o Guilherme antes de publicar.
+                </p>
+                <p class="next">
+                  Quer olhar onde a sua operação trava?
+                  <a href="/diagnostico/">Conheça o diagnóstico da Feed</a>.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        Feed · IA aplicada para pequenas e médias empresas · Ribeirão Preto (SP)<br />
+        <a href="/a-feed/">A Feed em fatos</a> · <a href="/privacidade.html">Privacidade</a>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var loadedAt = Date.now();
+        var MIN_FILL_MS = 1200;
+        var form = document.getElementById("capture");
+        var btn = document.getElementById("btn");
+        var err = document.getElementById("err");
+        var done = document.getElementById("done");
+        var doneTitle = document.getElementById("done-title");
+        var download = document.getElementById("download");
+        var hp = document.getElementById("site");
+        var campos = {
+          nome: document.getElementById("nome"),
+          empresa: document.getElementById("empresa"),
+          cidade: document.getElementById("cidade"),
+          whatsapp: document.getElementById("whatsapp"),
+          aceite: document.getElementById("aceite"),
+        };
+
+        function digitos(v) {
+          return (v || "").replace(/\D/g, "");
+        }
+        // Máscara brasileira simples: (16) 99999-9999 ou (16) 3333-4444.
+        function mascara(v) {
+          var d = digitos(v);
+          if (d.length > 11 && d.indexOf("55") === 0) d = d.slice(2);
+          d = d.slice(0, 11);
+          if (d.length < 3) return d.length ? "(" + d : "";
+          if (d.length < 7) return "(" + d.slice(0, 2) + ") " + d.slice(2);
+          if (d.length < 11) return "(" + d.slice(0, 2) + ") " + d.slice(2, 6) + "-" + d.slice(6);
+          return "(" + d.slice(0, 2) + ") " + d.slice(2, 7) + "-" + d.slice(7);
+        }
+        campos.whatsapp.addEventListener("input", function () {
+          campos.whatsapp.value = mascara(campos.whatsapp.value);
+        });
+
+        function showError(msg, campo) {
+          err.textContent = msg;
+          err.classList.add("show");
+          if (campo) campo.focus();
+        }
+        function travar(sim) {
+          btn.disabled = sim;
+          Object.keys(campos).forEach(function (k) {
+            campos[k].disabled = sim;
+          });
+          btn.textContent = sim ? "Enviando..." : "Quero o checklist";
+        }
+
+        download.addEventListener("click", function () {
+          if (window.feedTrack) window.feedTrack("checklist_baixado", { pagina: location.pathname });
+        });
+
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+          err.classList.remove("show");
+          err.textContent = "";
+
+          var nome = campos.nome.value.trim();
+          var empresa = campos.empresa.value.trim();
+          var cidade = campos.cidade.value.trim();
+          var fone = digitos(campos.whatsapp.value);
+
+          if (nome.length < 2) return showError("Escreva seu nome, por favor.", campos.nome);
+          if (!empresa) return showError("Escreva o nome da sua empresa, por favor.", campos.empresa);
+          if (!cidade) return showError("Escreva a sua cidade, por favor.", campos.cidade);
+          if (fone.length < 10 || fone.length > 11) {
+            return showError("Confira o WhatsApp: precisa do DDD e do número.", campos.whatsapp);
+          }
+          if (!campos.aceite.checked) {
+            return showError("Para liberar o checklist, marque a caixa aceitando o contato da Feed pelo WhatsApp.", campos.aceite);
+          }
+
+          travar(true);
+
+          function enviar() {
+            fetch("/api/checklist", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({
+                nome: nome,
+                empresa: empresa,
+                cidade: cidade,
+                whatsapp: campos.whatsapp.value,
+                aceite: true,
+                site: hp ? hp.value : "",
+                pageUrl: window.location.href,
+              }),
+            })
+              .then(function (res) {
+                return res.json().then(function (data) {
+                  return { ok: res.ok, data: data || {} };
+                });
+              })
+              .then(function (r) {
+                // Só libera o download com resposta positiva de verdade.
+                if (!r.ok || !r.data.download) throw new Error(r.data.error || "Falha no envio");
+                if (window.feedTrack) window.feedTrack("checklist_enviado", { pagina: location.pathname });
+                download.href = r.data.download;
+                form.style.display = "none";
+                done.classList.add("show");
+                doneTitle.focus();
+              })
+              .catch(function (falha) {
+                travar(false);
+                var msg = falha && /^(Confira|Escreva|Marque|Muitas)/.test(falha.message || "")
+                  ? falha.message
+                  : "Não deu para enviar agora. Tente de novo em instantes, por favor.";
+                showError(msg);
+              });
+          }
+
+          // Envio instantâneo demais é robô: segura até o tempo mínimo desde a abertura.
+          setTimeout(enviar, Math.max(0, MIN_FILL_MS - (Date.now() - loadedAt)));
+        });
+      })();
+    </script>
+  </body>
+</html>
