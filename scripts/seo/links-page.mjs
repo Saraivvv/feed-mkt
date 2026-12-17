@@ -14,16 +14,19 @@ export function comUtm(url) {
 }
 
 // Um destaque só: o primeiro da lista que já está publicado. Link interno quebrado derruba o build.
+// Item com fixoNoTopo fica acima do destaque e não entra na troca semanal.
 export function escolheLinks(links, noAr) {
   const prontos = links.map((l) => ({ ...l, ...comUtm(l.url) }));
   const publicado = (l) => !l.caminho || noAr(l.caminho);
-  const novo = prontos.find((l) => l.destaque && publicado(l));
+  const fixos = prontos.filter((l) => l.fixoNoTopo).map((l) => ({ ...l, destaque: false }));
+  const semana = prontos.filter((l) => !l.fixoNoTopo);
+  const novo = semana.find((l) => l.destaque && publicado(l));
   if (!novo) throw new Error("data/links.json: nenhum item com destaque está no ar.");
-  const resto = prontos.filter((l) => !l.destaque || (l !== novo && l.manterNaLista && publicado(l)))
+  const resto = semana.filter((l) => !l.destaque || (l !== novo && l.manterNaLista && publicado(l)))
     .map((l) => l.destaque ? { ...l, destaque: false } : l);
-  const quebrado = resto.find((l) => !publicado(l));
+  const quebrado = [...fixos, ...resto].find((l) => !publicado(l));
   if (quebrado) throw new Error(`data/links.json: ${quebrado.url} não existe no site.`);
-  return [{ ...novo, id: "novo" }, ...resto];
+  return [...fixos, { ...novo, id: "novo" }, ...resto];
 }
 
 const SETA = '<svg class="seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
