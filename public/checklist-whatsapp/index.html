@@ -391,28 +391,20 @@
         color: var(--white);
         font-weight: 700;
       }
-      /* Campo pendente: só existe na prévia. Sai (ou vira texto final) antes de publicar. */
-      .pending {
+      .contact {
         margin-top: 14px;
         padding: 11px 13px;
-        font-size: 0.88rem;
-        line-height: 1.4;
+        font-size: 0.94rem;
+        line-height: 1.45;
         color: var(--white);
-        border: 1px dashed var(--orange);
+        border: 1px solid rgba(255, 163, 0, 0.4);
         border-radius: 9px;
       }
-      .pending b {
-        display: inline-block;
-        margin-right: 6px;
-        font-size: 10px;
-        font-weight: 800;
-        letter-spacing: 0.1em;
-        text-transform: uppercase;
-        color: var(--black);
-        background: var(--orange);
-        border-radius: 4px;
-        padding: 2px 7px;
-        vertical-align: 1px;
+      .contact a {
+        color: var(--orange);
+        font-weight: 700;
+        white-space: nowrap;
+        text-underline-offset: 3px;
       }
       .next {
         margin-top: 18px;
@@ -621,11 +613,13 @@
                 </p>
                 <p>
                   Se a gente entrar em contato, é <strong>uma pessoa da Feed</strong>, pelo WhatsApp
-                  que você informou, em <strong>dia útil, das 9h às 17h</strong> (horário de São
-                  Paulo). Não é mensagem automática.
+                  que você informou. Não é mensagem automática.
                 </p>
-                <p class="pending" data-pendente="prazo-de-contato">
-                  <b>Pendente</b>Prazo de contato: a confirmar com o Guilherme antes de publicar.
+                <p class="contact">
+                  Se quiser conversar sobre o atendimento do seu WhatsApp, chame a Feed:
+                  <a href="https://wa.me/5516992948473" target="_blank" rel="noopener">(16) 99294-8473</a>.
+                  Atendimento humano de <strong>segunda a sexta, das 9h às 17h</strong> (horário de
+                  São Paulo).
                 </p>
                 <p class="next">
                   Quer olhar onde a sua operação trava?
