@@ -8,7 +8,15 @@
       "fixoNoTopo": true
     },
     {
+      "id": "agencia-de-ia-ribeirao-preto",
+      "titulo": "Agência de IA em Ribeirão Preto: como atendemos à distância",
+      "url": "/agencia-de-ia-ribeirao-preto/",
+      "destaque": true,
+      "data": "2026-12-17"
+    },
+    {
       "id": "whatsapp-para-negocios-de-veiculos",
+      "manterNaLista": true,
       "titulo": "WhatsApp na compra e venda de veículos",
       "url": "/blog/whatsapp-para-negocios-de-veiculos/",
       "destaque": true,
