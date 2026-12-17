@@ -1,6 +1,12 @@
 {
-  "_comoAtualizar": "Toda semana: cole a página nova como PRIMEIRO item de links, com id novo, destaque true, título, url e data. Ela aparece sozinha quando estiver no ar; até lá vale o próximo item com destaque. O UTM entra sozinho. Pode apagar o item com destaque mais antigo, desde que sobre um já publicado.",
+  "_comoAtualizar": "Toda semana: cole a página nova como PRIMEIRO item de links, com id novo, destaque true, título, url e data. Ela aparece sozinha quando estiver no ar; até lá vale o próximo item com destaque. O UTM entra sozinho. Pode apagar o item com destaque mais antigo, desde que sobre um já publicado. O item com fixoNoTopo aparece sempre acima de todos na página, em qualquer posição desta lista: não apague nem mude na troca semanal.",
   "links": [
+    {
+      "id": "checklist-whatsapp",
+      "titulo": "Checklist grátis: 5 sinais no WhatsApp",
+      "url": "/checklist-whatsapp/",
+      "fixoNoTopo": true
+    },
     {
       "id": "agencia-de-ia-ribeirao-preto",
       "titulo": "Agência de IA em Ribeirão Preto: como atendemos à distância",
