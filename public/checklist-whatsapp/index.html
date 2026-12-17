@@ -23,6 +23,7 @@
       content="Checklist gratuito para conferir no WhatsApp da sua empresa. Cada sinal vem com uma ação simples para aplicar no mesmo dia."
     />
     <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://agenciafeed.com/og-image.png" />
     <title>5 sinais de que você está perdendo pedido no WhatsApp | Feed</title>
     <style>
       :root {
@@ -661,7 +662,7 @@
         function digitos(v) {
           return (v || "").replace(/\D/g, "");
         }
-        // Máscara brasileira simples: (16) 99999-9999 ou (16) 3333-4444.
+        // Máscara brasileira simples: (DD) 9XXXX-XXXX ou (DD) XXXX-XXXX.
         function mascara(v) {
           var d = digitos(v);
           if (d.length > 11 && d.indexOf("55") === 0) d = d.slice(2);
