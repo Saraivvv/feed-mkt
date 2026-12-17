@@ -2,7 +2,15 @@
   "_comoAtualizar": "Toda semana: cole a página nova como PRIMEIRO item de links, com id novo, destaque true, título, url e data. Ela aparece sozinha quando estiver no ar; até lá vale o próximo item com destaque. O UTM entra sozinho. Pode apagar o item com destaque mais antigo, desde que sobre um já publicado.",
   "links": [
     {
+      "id": "agencia-de-ia-ribeirao-preto",
+      "titulo": "Agência de IA em Ribeirão Preto: como atendemos à distância",
+      "url": "/agencia-de-ia-ribeirao-preto/",
+      "destaque": true,
+      "data": "2026-12-17"
+    },
+    {
       "id": "whatsapp-para-negocios-de-veiculos",
+      "manterNaLista": true,
       "titulo": "WhatsApp na compra e venda de veículos",
       "url": "/blog/whatsapp-para-negocios-de-veiculos/",
       "destaque": true,
